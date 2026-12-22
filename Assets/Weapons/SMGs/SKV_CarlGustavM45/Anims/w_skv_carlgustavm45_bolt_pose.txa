@@ -1,0 +1,26 @@
+$animation "" {
+ #version 1.0
+ #fps 30
+ #numFrames 3
+ $node "w_bolt" {
+  $keys t q {
+   $frame 0 {
+    #t 0.001 0.0661996 0.1990664
+    #q 0 0 0 1
+   }
+   $frame 1 {
+    #t 0.001 0.0661996 0.1190664
+   }
+   $frame 2 {
+    #t 0.001 0.0661996 0.1590664
+   }
+   $frame 3 {
+    #t 0.001 0.0661996 0.1990664
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "724_Weapon_Bolt"
+  #custProp "sourceFile" "SKV_CarlGustavM45.blend"
+ }
+}

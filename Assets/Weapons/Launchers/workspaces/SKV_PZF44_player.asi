@@ -1,0 +1,211 @@
+AnimSetInstanceSource "{6C5DAE7A3391B14F}" {
+ Template "{ECE13DFFEBC0108E}Assets/Weapons/Launchers/workspaces/RPG7.ast"
+ Lines {
+  AnimSetInstanceSource_Line "Reload.Erc.ReloadInsertRocket" {
+   Resource "{28968AA707B03746}Assets/Weapons/Launchers/RPG7/anims/anm/p_rpg_erc_rpg7_reload.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.ReloadInsertRocket" {
+   Resource "{AA05396D66C68565}Assets/Weapons/Launchers/RPG7/anims/anm/p_rpg_pne_rpg7_reload.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Fire" {
+   Resource "{D01029D922207861}Assets/Weapons/Launchers/SKV_PZF44/Anims/p_skv_pzf44_fire.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Fire" {
+   Resource "{D01029D922207861}Assets/Weapons/Launchers/SKV_PZF44/Anims/p_skv_pzf44_fire.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.IdleRas" {
+   Resource "{16DD4FC272B7EB20}Assets/Weapons/Launchers/SKV_PZF44/Anims/p_skv_pzf44_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.IdleRas" {
+   Resource "{16DD4FC272B7EB20}Assets/Weapons/Launchers/SKV_PZF44/Anims/p_skv_pzf44_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Trigger" {
+   Resource "{16DD4FC272B7EB20}Assets/Weapons/Launchers/SKV_PZF44/Anims/p_skv_pzf44_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Trigger" {
+   Resource "{16DD4FC272B7EB20}Assets/Weapons/Launchers/SKV_PZF44/Anims/p_skv_pzf44_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Sight" {
+   Resource "{768429E2ED21F003}Assets/Weapons/Launchers/RPG7/anims/anm/p_rpg7_sight_zeroing.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Sight" {
+   Resource "{768429E2ED21F003}Assets/Weapons/Launchers/RPG7/anims/anm/p_rpg7_sight_zeroing.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Finger_trigger_in" {
+   Resource "{8923972FD62D5A95}Assets/Weapons/Launchers/SKV_PZF44/Anims/p_skv_pzf44_finger401_in.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Finger_trigger_in" {
+   Resource "{8923972FD62D5A95}Assets/Weapons/Launchers/SKV_PZF44/Anims/p_skv_pzf44_finger401_in.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Finger_trigger_out" {
+   Resource "{9B9D3D579A68CDF9}Assets/Weapons/Launchers/SKV_PZF44/Anims/p_skv_pzf44_finger401_out.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Finger_trigger_out" {
+   Resource "{9B9D3D579A68CDF9}Assets/Weapons/Launchers/SKV_PZF44/Anims/p_skv_pzf44_finger401_out.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Idle_finger" {
+   Resource "{E3B80A858B3214DF}Assets/Weapons/Launchers/SKV_PZF44/Anims/p_skv_pzf44_finger401_pose.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Idle_finger" {
+   Resource "{E3B80A858B3214DF}Assets/Weapons/Launchers/SKV_PZF44/Anims/p_skv_pzf44_finger401_pose.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.ReloadRemoveRocket" {
+   Resource "{C4E0C8FC29EB02FA}Assets/Weapons/Launchers/RPG7/anims/anm/p_rpg7_erc_unload_action.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.ReloadRemoveRocket" {
+   Resource "{8C89A88ECB4CB7C6}Assets/Weapons/Launchers/RPG7/anims/anm/p_rpg7_pne_unload_action.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.IdleLow" {
+   Resource "{995541727C5815F6}Assets/Weapons/Launchers/SKV_PZF44/Anims/p_skv_pzf44_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.IdleLow" {
+   Resource "{995541727C5815F6}Assets/Weapons/Launchers/SKV_PZF44/Anims/p_skv_pzf44_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Cro.LeftInspectionIn" {
+   Resource "{9DBB267FB2E7D213}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_cro_left_in_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Cro.LeftInspectionOut" {
+   Resource "{C4515F8964864FF8}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_cro_left_out_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Cro.LeftInspectionLoop" {
+   Resource "{AAEEC2DED6B5ADF1}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_cro_left_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Erc.LeftInspectionIn" {
+   Resource "{4E724D0E6E13FED1}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_erc_left_in_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Erc.LeftInspectionOut" {
+   Resource "{80E993436D2B0640}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_erc_left_out_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Erc.LeftInspectionLoop" {
+   Resource "{802C5A424A34C634}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_erc_left_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Pne.LeftInspectionIn" {
+   Resource "{CCE1FEC40F654CF2}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_pne_left_in_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Pne.LeftInspectionOut" {
+   Resource "{60417F35357F3CAB}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_pne_left_out_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Pne.LeftInspectionLoop" {
+   Resource "{6A6FCF468482A9FA}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_pne_left_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.CroRas.LeftInspectionIn" {
+   Resource "{9DBB267FB2E7D213}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_cro_left_in_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.CroRas.LeftInspectionLoop" {
+   Resource "{AAEEC2DED6B5ADF1}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_cro_left_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.CroRas.LeftInspectionOut" {
+   Resource "{C4515F8964864FF8}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_cro_left_out_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Cro.Left2Right" {
+   Resource "{F2A24DC33E349228}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_cro_left_to_right.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.CroRas.Left2Right" {
+   Resource "{F2A24DC33E349228}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_cro_left_to_right.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Cro.Right2Left" {
+   Resource "{C392860A0977BF7D}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_cro_right_to_left.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.CroRas.Right2Left" {
+   Resource "{C392860A0977BF7D}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_cro_right_to_left.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.ErcRas.LeftInspectionIn" {
+   Resource "{4E724D0E6E13FED1}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_erc_left_in_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.ErcRas.LeftInspectionLoop" {
+   Resource "{802C5A424A34C634}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_erc_left_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.ErcRas.LeftInspectionOut" {
+   Resource "{80E993436D2B0640}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_erc_left_out_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Erc.Left2Right" {
+   Resource "{D958E39A7753E7D8}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_erc_left_to_right.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.ErcRas.Left2Right" {
+   Resource "{D958E39A7753E7D8}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_erc_left_to_right.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Erc.Right2Left" {
+   Resource "{E86828534010CA8D}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_erc_right_to_left.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.ErcRas.Right2Left" {
+   Resource "{E86828534010CA8D}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_erc_right_to_left.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.PneRas.LeftInspectionIn" {
+   Resource "{CCE1FEC40F654CF2}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_pne_left_in_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.PneRas.LeftInspectionLoop" {
+   Resource "{6A6FCF468482A9FA}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_pne_left_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.PneRas.LeftInspectionOut" {
+   Resource "{60417F35357F3CAB}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_pne_left_out_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Pne.Left2Right" {
+   Resource "{913183E895F452E4}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_pne_left_to_right.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.PneRas.Left2Right" {
+   Resource "{913183E895F452E4}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_pne_left_to_right.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Pne.Right2Left" {
+   Resource "{A0014821A2B77FB1}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_pne_right_to_left.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.PneRas.Right2Left" {
+   Resource "{A0014821A2B77FB1}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_pne_right_to_left.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Cro.RightInspectionLoop" {
+   Resource "{8AD1D29DADCF70A3}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_cro_right_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.CroRas.RightInspectionLoop" {
+   Resource "{8AD1D29DADCF70A3}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_cro_right_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Cro.RightInspectionOut" {
+   Resource "{4694F202B8A0A02D}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_cro_right_out_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.CroRas.RightInspectionOut" {
+   Resource "{4694F202B8A0A02D}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_cro_right_out_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Erc.RightInspectionLoop" {
+   Resource "{93B4B0A342360AE5}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_erc_right_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.ErcRas.RightInspectionLoop" {
+   Resource "{93B4B0A342360AE5}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_erc_right_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Erc.RightInspectionOut" {
+   Resource "{6D6E5C5BF1C7D5DD}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_erc_right_out_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.ErcRas.RightInspectionOut" {
+   Resource "{6D6E5C5BF1C7D5DD}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_erc_right_out_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Pne.RightInspectionLoop" {
+   Resource "{2723AD1A0D952E41}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_pne_right_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.PneRas.RightInspectionLoop" {
+   Resource "{2723AD1A0D952E41}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_pne_right_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Pne.RightInspectionOut" {
+   Resource "{25073C29136060E1}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_pne_right_out_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.PneRas.RightInspectionOut" {
+   Resource "{25073C29136060E1}Assets/Weapons/Launchers/RPG7/anims/anm/p_RPG7_weapon_inspection_pne_right_out_ras.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.IKOffset" {
+   Resource "{AFD2439D997533CD}Assets/Weapons/Launchers/SKV_PZF44/Anims/p_skv_pzf44_offset.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.IKOffset" {
+   Resource "{AFD2439D997533CD}Assets/Weapons/Launchers/SKV_PZF44/Anims/p_skv_pzf44_offset.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Switch_Mode_On" {
+   Resource "{A028680083257039}Assets/Weapons/Launchers/RPG7/anims/anm/p_rpg7_erc_modes_on.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Switch_Mode_On" {
+   Resource "{A028680083257039}Assets/Weapons/Launchers/RPG7/anims/anm/p_rpg7_erc_modes_on.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Switch_Mode_Off" {
+   Resource "{914A19AAB64C67D2}Assets/Weapons/Launchers/RPG7/anims/anm/p_rpg7_erc_modes_off.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Switch_Mode_Off" {
+   Resource "{914A19AAB64C67D2}Assets/Weapons/Launchers/RPG7/anims/anm/p_rpg7_erc_modes_off.anm"
+  }
+ }
+ RBF AnimSetInstanceSourceRBFArray "{59F4D6C54F09345D}" {
+ }
+}

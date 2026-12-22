@@ -1,0 +1,29 @@
+$animation "" {
+ #version 2
+ #fps 30
+ #numFrames 2
+ $node "w_hammer" {
+  $keys t q {
+   $frame 0 {
+    #t 0 0.0192172 -0.0283424
+   }
+   $frame 1 {
+    #q -0.57392931 0 -0 0.81890494
+   }
+   $frame 2 {
+   }
+  }
+  $node "w_trigger" {
+   $keys t q {
+    $frame 0 2 {
+     #t -0 0.0197285 0.0431448
+     #q 0.43511894 -0 0 0.90037298
+    }
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "700_Pistol_Idle"
+  #custProp "sourceFile" "Testing.blend"
+ }
+}

@@ -1,0 +1,41 @@
+GenericEntity : "{F9E1A46E3ABA116F}Prefabs/Weapons/Core/Magazine_Base.et" {
+ ID "CA6BE4D6BB2D1077"
+ components {
+  SKV_MagazineInventoryComponent "{51EED12B803954CC}" {
+   Attributes SCR_ItemAttributeCollection "{51EED12B86960275}" {
+    ItemDisplayName UIInfo "{51FEE38527BFEA5B}" {
+     Name "Mag M/56 - 9x19 (36rnd)"
+     Description "36-round 9x19 mm magazine for the MP M/56."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6AFC591F63D1BE2A}" {
+     Weight 0.23
+     SizeSetupStrategy Manual
+     ItemDimensions 10 10 10
+     ItemVolume 200
+     RestingUP Left
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{76B165B23CA9ABBC}" {
+      CameraPreset Left
+      CameraOrbitAngles -25 25 0
+      CameraDistanceToItem 1
+      FOV 12
+     }
+    }
+   }
+   WbPlacementFromAttributes 0
+   WeightPerAmmo 0.012
+  }
+  MagazineComponent "{CA6BE4D6B4DAFD69}" {
+   MagazineWell MagazineWellSKV_CarlGustavM45 "{6AFC693C06951662}" {
+   }
+   AmmoConfig "{BC69F995CEEF2196}Configs/Weapons/Ammo/Ammo_9x19.conf"
+   AmmoMapping {
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   }
+  }
+  MeshObject "{CA6BE4D6A23F8EF0}" {
+   Object "{0776F7A35BBF30F3}Assets/Weapons/SMGs/SKV_CarlGustavM45/SKV_CarlGustavM45_Magazine.xob"
+  }
+ }
+}

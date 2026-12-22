@@ -1,0 +1,16 @@
+$animation "" {
+ #version 1.0
+ #fps 30
+ #numFrames 4
+ $node "w_trigger" {
+  $keys q {
+   $frame 0 4 {
+    #q 0.12963414 0 0 0.99156189
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "721_Weapon_Trigger"
+  #custProp "sourceFile" "SKV_PZF44_v7.blend"
+ }
+}

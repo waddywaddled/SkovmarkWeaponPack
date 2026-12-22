@@ -1,0 +1,227 @@
+GenericEntity : "{911D6C8DC7BA2D63}Prefabs/Weapons/Core/Rifle_Base.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponSoundComponent "{5A8685198A9AEEDD}" {
+   Filenames {
+    "{B11577EE99AA9F34}Sounds/Weapons/Rifles/M21/Weapons_Rifles_M21_Shot.acp" "{F6F479AE77E7A573}Sounds/Weapons/Rifles/M21/Weapons_Rifles_M21_Handling.acp" "{68E023371FDD3B12}Sounds/Weapons/_SharedData/Drop/Weapons_Drop_Rifle_WoodMetal.acp" "{A84D9F22F2C0D9CE}Sounds/Weapons/_SharedData/PickUp/Weapons_PickUp_Rifle_WoodMetal.acp" "{332983CC95EE1E1E}Sounds/Weapons/_SharedData/Melee/Weapons_Melee_Rifle.acp" "{D8F675F3468362E2}Sounds/Weapons/_SharedData/Weapons_Sights_Actions.acp" "{10C1421961C34D26}Sounds/Weapons/_SharedData/Weapons_Deployment.acp" "{523E3BE2CD3A1EF9}Sounds/Weapons/MachineGuns/SKV_KgM21/SKV_KgM21_Bipod.acp"
+   }
+  }
+  MeshObject "{CFBAA4B701F95D69}" {
+   Object "{E2B9E3F6E7096267}Assets/Weapons/MachineGuns/SKV_KgM21/SKV_KgM21.xob"
+  }
+  RigidBody "{6AFC20EF863B1E76}" {
+   Mass 8.7
+   SimState None
+   ModelGeometry 1
+  }
+  SCR_MeleeWeaponProperties "{6AFCAC6ADE1EDBE8}" {
+  }
+  SCR_WeaponAttachmentsStorageComponent "{51F080D5CE45A1A2}" {
+   Attributes SCR_ItemAttributeCollection "{51F080D5C64F12C5}" {
+    ItemDisplayName WeaponUIInfo "{5222CB07CFF6712A}" {
+     Name "MG M/59"
+     Description "Browning automatic rifle (BAR), chambered in 7.62x51 mm. Takes the 20-round GV M/63-68 magazine."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6AFC20A0B26D4F67}" {
+     Weight 8.7
+     SizeSetupStrategy Volume
+     ItemVolume 4000
+     RestingUP Left
+    }
+    ItemAnimationAttributes ItemAnimationAttributes "{5284960E1D29F45C}" {
+     AnimationInstance "{0350283642830782}anims/workspaces/player/player_main_rifle.asi"
+     AnimationIKPose "{BA38CF10CC783202}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_ik.anm"
+    }
+    CustomAttributes {
+     AimingModifierAttributes "{566C7D15A071B88E}" {
+      DeploymentPoints {
+       PivotPointInfoItem "{499995B9B5797B9B}" {
+        "Point info" DeploymentPointInfo dp {
+         PivotID "Scene_Root"
+         Offset 0 0.023 0.4
+        }
+        SystemIdentifier 2
+        StabilizationPoints {
+         DeploymentPointInfo BipodLeft {
+          PivotID "w_bipodleg_left"
+          Offset 0.001 0.009 0.29
+         }
+         DeploymentPointInfo BipodRight {
+          PivotID "w_bipodleg_right"
+          Offset -0.001 0.009 0.29
+         }
+        }
+       }
+       PivotPointInfoItem "{6B26F77CCD144056}" {
+        "Point info" DeploymentPointInfo Scene_Root {
+         Offset 0 0.023 0.447
+        }
+        StabilizationSize 0.05 0.18 0.5
+       }
+      }
+     }
+    }
+   }
+  }
+  SCR_WeaponStatsManagerComponent "{6AFC0935A6BB82C6}" {
+  }
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    SightsComponent "{BB23A637957CFFF8}" {
+     SightsPosition PointInfo "{BB23A63796688E69}" {
+      PivotID "eye"
+      Offset 0 0 0
+     }
+     SightsRanges {
+      SightRangeInfo "{6BBD36F92BFC4D83}" {
+       Range 0 100
+      }
+      SightRangeInfo "{6BFE6C8937F9DD12}" {
+       Range 0 200
+      }
+      SightRangeInfo "{6B1F05C244EDD4FD}" {
+       Range 0 300
+      }
+      SightRangeInfo "{6BFF56A7EC302A79}" {
+       Range 0 400
+      }
+      SightRangeInfo "{6B1EF776437A2CB3}" {
+       Range 0 500
+      }
+      SightRangeInfo "{6B8D2D88EF30ED4C}" {
+       Range 0 600
+      }
+     }
+     SightsPointFront PointInfo "{6AFC02F254249165}" {
+      Offset 0 0.092 0.737
+     }
+     SightsPointRear PointInfo "{6AFCC5BBA69D4062}" {
+      Offset 0 0.092 -0.022
+     }
+    }
+    MuzzleComponent "{CA6BE4D6B867541F}" {
+     components {
+      CaseEjectingEffectComponent "{5122AAD190FCA21D}" {
+       ParticleEffect "{6A0F068A792EA37C}Particles/Weapon/Casing_762x51.ptc"
+      }
+      SCR_MuzzleEffectComponent "{C9B3271BB22CDB68}" {
+       ParticleEffect "{8EAE237E5528D237}Particles/Weapon/Muzzle_M21.ptc"
+       EffectPosition EntitySlotInfo "{C9B3271BB85B5D32}" {
+        PivotID "barrel_muzzle"
+        Offset 0 0 0
+       }
+      }
+     }
+     FireModes {
+      BaseFireMode "{B80A64F4A8EF8333}" : "{A512F292D96BCB9F}Prefabs/Weapons/Core/Configs/FireModes/FireMode_Auto.conf" {
+       RoundsPerMinute 500
+      }
+      BaseFireMode "{6B60FC621E3B4AE9}" : "{D5D52E848DBCAA53}Prefabs/Weapons/Core/Configs/FireModes/FireMode_Single.conf" {
+       RoundsPerMinute 500
+      }
+     }
+     MagazineWell MagazineWellSKV_LAR "{6AFC67AB3976A4AC}" {
+     }
+     DispersionDiameter 0.3
+     DispersionRange 200
+     WeaponAimModifiers {
+      RecoilWeaponAimModifier "{55349E9229B55D9A}" {
+       LinearData RecoilData "{58789524E765774D}" {
+        "Curve X" {
+         0 0.5 0.03 0.58 0.09 0.45 0.2 0.51 1 0.5
+        }
+        "Curve Y" {
+         0 0.5 0.03 0.65 0.09 0.52 0.2 0.5 1 0.5
+        }
+        "Curve Z" {
+         0 0.5 0.012 0.85 0.035 0.98 0.06 0.8 0.085 0.6 0.13 0.52 0.3 0.5 1 0.5
+        }
+        "Curve Magnitudes" 1 1 1
+        "Curve Mins" -0.002 -0.003 -0.036
+        "Curve Maxs" 0.002 0.004 -0.03
+        "Base Recoil Scale" 3
+        "Deployment Multiplier" 0.5 0.5 0.5
+        "Bipod Deployment Multiplier" 0.4 0.4 0.4
+       }
+       AngularData RecoilData "{58789524E7CAB55F}" {
+        "Curve X" {
+         0 0.5 0.02 0.44 0.06 0.55 0.12 0.48 0.22 0.5 1 0.5
+        }
+        "Curve Y" {
+         0 0.5 0.04 0.85 0.085 0.95 0.16 0.72 0.27 0.56 0.42 0.5 1 0.5
+        }
+        "Curve Z" {
+         0 0.5 0.035 0.66 0.06 0.8 0.12 0.6 0.25 0.5 1 0.5
+        }
+        "Curve Magnitudes" 1 1 1
+        "Curve Mins" -1.5 2.1 -1.5
+        "Curve Maxs" 1.5 2.55 1.5
+        "Deployment Multiplier" 0.467 0.467 0.467
+        "Bipod Deployment Multiplier" 0.367 0.367 0.367
+       }
+       TurnOffsetData RecoilData "{58789524E0951484}" {
+        "Curve X" {
+         0 0.5 0.03 0.75 0.06 1 0.095 0.72 0.125 0.54 0.16 0.5 1 0.5
+        }
+        "Curve Y" {
+         0 0.5 0.03 0.98 0.1 0.6 0.22 0.5 1 0.5
+        }
+        "Curve Magnitudes" 1 1 0
+        "Curve Mins" -2.25 9 0
+        "Curve Maxs" 3.75 12.75 0
+        "Base Recoil Scale" 3
+        "Deployment Multiplier" 0.4 0.4 0.4
+        "Bipod Deployment Multiplier" 0.3 0.3 0.3
+       }
+      }
+     }
+     "LEFT HAND TARGET" DeploymentPointInfo lht {
+      PivotID "snap_hand_left"
+      Offset 0 -0.02 -0.12
+     }
+     RIGHT_HAND_TARGET DeploymentPointInfo rht {
+      PivotID "snap_hand_right"
+     }
+     BUTSTOCK_TRANSFORMATION DeploymentPointInfo bt {
+      PivotID "Scene_Root"
+      Offset 0 -0.02 -0.32
+     }
+     MagazinePosition InventoryStorageSlot "{B80A64F4C834E9CB}" {
+      PivotID "slot_magazine"
+      ChildPivotID "snap_weapon"
+     }
+     MagazineTemplate "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et"
+    }
+    WeaponAnimationComponent "{60B4EA76EB15F6E0}" {
+     AnimGraph "{A35D93138E597399}Assets/Weapons/MachineGuns/SKV_KgM21/workspaces/SKV_KgM21.agr"
+     AnimInstance "{F3CDF82A84782A5D}Assets/Weapons/Rifles/workspaces/SKV_KgM21_weapon.asi"
+     AlwaysActive 1
+     AnimInjection AnimationAttachmentInfo "{6AFCC154E72FBB67}" {
+      AnimGraph "{A35D93138E597399}Assets/Weapons/MachineGuns/SKV_KgM21/workspaces/SKV_KgM21.agr"
+      AnimInstance "{0893691B1C794EB1}Assets/Weapons/Rifles/workspaces/SKV_KgM21_player.asi"
+      BindingName "Weapon"
+     }
+     BindWithInjection 1
+    }
+   }
+   UIInfo WeaponUIInfo "{CC3BA6A2C42F09F4}" {
+    Name "MG M/59"
+   }
+  }
+  ActionsManagerComponent "{A29AE67FF4D82B0F}" {
+   ActionContexts {
+    UserActionContext "{5956E32BAAADE657}" {
+     Position PointInfo "{5956E329E6B11261}" {
+      PivotID "w_bipodleg_left"
+     }
+    }
+    UserActionContext "{5A1E58F7B04F9BE5}" {
+     Position PointInfo "{2A1CB9C81EEF19B0}" {
+      PivotID "slot_magazine"
+      Offset 0 -0.06 0
+     }
+    }
+   }
+  }
+ }
+}

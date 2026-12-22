@@ -1,0 +1,22 @@
+$animation "" {
+ #version 2
+ #fps 30
+ #numFrames 3
+ $node "w_slide" {
+  $keys t {
+   $frame 0 1 {
+    #t -0 0.0348784 0.0097715
+   }
+   $frame 2 {
+    #t 0 0.0348784 -0.0168761
+   }
+   $frame 3 {
+    #t 0 0.0348784 -0.0014804
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "736_Pistol_Slide"
+  #custProp "sourceFile" "Testing.blend"
+ }
+}

@@ -1,0 +1,33 @@
+GenericEntity : "{F9E1A46E3ABA116F}Prefabs/Weapons/Core/Magazine_Base.et" {
+ ID "CA6BE4D6BB2D1077"
+ components {
+  SKV_MagazineInventoryComponent "{51EED12B803954CC}" {
+   Attributes SCR_ItemAttributeCollection "{51EED12B86960275}" {
+    ItemDisplayName UIInfo "{51FEE38527BFEA5B}" {
+     Name "MG M/59 drum magazine"
+     Description "40-round 7.62x51 mm drum magazine for the MG M/59."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6AFC591F63D1BE2A}" {
+     Weight 0.9
+     SizeSetupStrategy Manual
+     ItemDimensions 10 15 10
+     ItemVolume 900
+     RestingUP Left
+    }
+   }
+   WbPlacementFromAttributes 0
+   WeightPerAmmo 0.024
+  }
+  MagazineComponent "{CA6BE4D6B4DAFD69}" {
+   MagazineWell MagazineWellSKV_KgM21 "{6AFC693C06951662}" {
+   }
+   AmmoConfig "{533A763E304771D9}Configs/Weapons/Ammo/Ammo_762x51.conf"
+   AmmoMapping {
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   }
+  }
+  MeshObject "{CA6BE4D6A23F8EF0}" {
+   Object "{C0A9A336C4867319}Assets/Weapons/MachineGuns/SKV_KgM21/SKV_KgM21_Magazine.xob"
+  }
+ }
+}

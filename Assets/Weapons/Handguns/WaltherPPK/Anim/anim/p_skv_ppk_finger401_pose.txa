@@ -1,0 +1,37 @@
+$animation "" {
+ #version 1.0
+ #fps 30
+ #numFrames 0
+ $node "RightHandIndex1" {
+  $keys q {
+   $frame 0 {
+    #q -0.00049812091 -0.10830475 0.07434193 0.99133402
+   }
+  }
+  $node "RightHandIndex2" {
+   $keys q {
+    $frame 0 {
+     #q -0.031182973 -0.0058611082 0.16419232 0.98591793
+    }
+   }
+   $node "RightHandIndex3" {
+    $keys q {
+     $frame 0 {
+      #q -0.38434768 0.017911904 0.0072853691 0.92298591
+     }
+    }
+    $node "RightHandIndex4" {
+     $keys q {
+      $frame 0 {
+       #q -0.35947999 3.1156022e-05 -5.1992403e-05 0.93315279
+      }
+     }
+    }
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "401_RIndexABS"
+  #custProp "sourceFile" "ppk_sup1.blend"
+ }
+}

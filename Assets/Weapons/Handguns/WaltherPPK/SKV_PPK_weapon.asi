@@ -1,0 +1,103 @@
+AnimSetInstanceSource "{5D8AE7A659E7718B}" {
+ Template "{18F60A9C02AA456B}Assets/Weapons/Handguns/workspaces/PM.ast"
+ Lines {
+  AnimSetInstanceSource_Line "Reload.Erc.Fire" {
+   Resource "{1A9DCFB3C25D4B56}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_fire.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Fire" {
+   Resource "{1A9DCFB3C25D4B56}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_fire.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.FireLast" {
+   Resource "{4214673582EDCC30}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_fire_last.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.FireLast" {
+   Resource "{4214673582EDCC30}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_fire_last.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Idle" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Idle" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Reload_InsertMag" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Reload_InsertMag" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Reload_RemoveMag" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Reload_RemoveMag" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.ReloadActionBolt" {
+   Resource "{CDCF37AB2182BFCB}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_pst_erc_PPK_reloadAction_Closed.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.ReloadActionBolt" {
+   Resource "{CDCF37AB2182BFCB}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_pst_erc_PPK_reloadAction_Closed.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.ReloadActionSlideRelease" {
+   Resource "{E2782FDE12F99FC9}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_pst_erc_PPK_reloadAction_Open.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.ReloadActionSlideRelease" {
+   Resource "{E2782FDE12F99FC9}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_pst_erc_PPK_reloadAction_Open.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Trigger" {
+   Resource "{2E161FB75FB67F90}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_trigger.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Trigger" {
+   Resource "{2E161FB75FB67F90}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_trigger.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Finger_trigger_in" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Finger_trigger_in" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Finger_trigger_out" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Finger_trigger_out" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Idle_finger" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Idle_finger" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Safety" {
+   Resource "{339C3F81FD647763}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_safety.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Safety" {
+   Resource "{339C3F81FD647763}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_safety.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Cocked" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Cocked" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Switch_Mode_Off" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Switch_Mode_Off" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Switch_Mode_On" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Switch_Mode_On" {
+   Resource "{C4DF4FC44D1557D8}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.SlidePose" {
+   Resource "{997B1512EB95339D}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_slide_pose.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.SlidePose" {
+   Resource "{997B1512EB95339D}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_slide_pose.anm"
+  }
+ }
+ RBF AnimSetInstanceSourceRBFArray "{59EAF1483300C4F3}" {
+ }
+}

@@ -1,0 +1,8 @@
+GameProject {
+ ID "SkovmarkWeaponsPack"
+ GUID "6AEB520BBF23BED9"
+ TITLE "SkovmarkWeaponsPack"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+}

@@ -1,0 +1,73 @@
+AnimSetInstanceSource "{5D8AE7A6790915B2}" {
+ Template "{ECE13DFFEBC0108E}Assets/Weapons/Launchers/workspaces/RPG7.ast"
+ Lines {
+  AnimSetInstanceSource_Line "Reload.Erc.ReloadInsertRocket" {
+   Resource "{9E75217629BE6B58}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_erc_reload_action.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.ReloadInsertRocket" {
+   Resource "{D61C4104CB19DE64}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_pne_reload_action.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Fire" {
+   Resource "{F5C9880FACFC77E6}Assets/Weapons/Launchers/SKV_PZF44/Anims/w_skv_pzf44_fire.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Fire" {
+   Resource "{F5C9880FACFC77E6}Assets/Weapons/Launchers/SKV_PZF44/Anims/w_skv_pzf44_fire.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.IdleRas" {
+   Resource "{BE6F78C270C65E85}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.IdleRas" {
+   Resource "{BE6F78C270C65E85}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Trigger" {
+   Resource "{BE6F78C270C65E85}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Trigger" {
+   Resource "{BE6F78C270C65E85}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Sight" {
+   Resource "{6D3F1A2B8C4E5D75}Assets/Weapons/Launchers/SKV_PZF44/Anims/w_skv_pzf44_sight_zeroing.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Sight" {
+   Resource "{6D3F1A2B8C4E5D75}Assets/Weapons/Launchers/SKV_PZF44/Anims/w_skv_pzf44_sight_zeroing.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Finger_trigger_in" {
+   Resource "{D1A0DE6C5BA44A1E}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_finger_trigger_in.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Finger_trigger_in" {
+   Resource "{D1A0DE6C5BA44A1E}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_finger_trigger_in.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Finger_trigger_out" {
+   Resource "{2CBC7AC07446C441}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_finger_trigger_out.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Finger_trigger_out" {
+   Resource "{2CBC7AC07446C441}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_finger_trigger_out.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Idle_finger" {
+   Resource "{BE6F78C270C65E85}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Idle_finger" {
+   Resource "{BE6F78C270C65E85}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.ReloadRemoveRocket" {
+   Resource "{5658E674687616C1}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_erc_unload_action.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.ReloadRemoveRocket" {
+   Resource "{1E3186068AD1A3FD}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_pne_unload_action.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.IdleLow" {
+   Resource "{BE6F78C270C65E85}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.IdleLow" {
+   Resource "{BE6F78C270C65E85}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Sight_Close" {
+   Resource "{17386BEE72BCB14D}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_sight_close.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Sight_Close" {
+   Resource "{17386BEE72BCB14D}Assets/Weapons/Launchers/RPG7/anims/anm/w_rpg7_sight_close.anm"
+  }
+ }
+ RBF AnimSetInstanceSourceRBFArray "{59F4D6C54F0956F5}" {
+ }
+}

@@ -1,0 +1,24 @@
+$animation "" {
+ #version 1.0
+ #fps 30
+ #numFrames 1
+ $node "w_bolt" {
+  $keys t q {
+   $frame 0 1 {
+    #t 0.001 0.0661996 0.1990664
+    #q 0 0 0 1
+   }
+  }
+ }
+ $node "w_trigger" {
+  $keys q {
+   $frame 0 1 {
+    #q 0 0 0 1
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "701_Rifle_Idle"
+  #custProp "sourceFile" "SKV_CarlGustavM45.blend"
+ }
+}

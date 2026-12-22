@@ -1,0 +1,64 @@
+GenericEntity : "{06B68C58B72EAAC6}Prefabs/Items/Equipment/Backpacks/Backpack_ALICE_Medium.et" {
+ coords 1261.865 38.076 2824.512
+}
+$grp GenericEntity : "{31BAE03DDC9F1F88}Prefabs/Weapons/SMGs/SKV_SMG_CarlGustavM45.et" {
+ {
+  coords 1254.199 38.076 2817.545
+ }
+ {
+  coords 1264.705 38.076 2821.488
+ }
+ {
+  coords 1265.519 38.076 2822.266
+ }
+}
+GenericEntity : "{33D31C7B4B0568CE}Prefabs/Weapons/MachineGuns/SKV_MG_KgM21.et" {
+ coords 1264.408 38.197 2822.884
+}
+$grp GenericEntity : "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et" {
+ {
+  coords 1257.814 38.076 2816.011
+ }
+ {
+  coords 1201.382 38 2833.954
+ }
+ {
+  coords 1201.614 38 2833.65
+ }
+}
+$grp GenericEntity : "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et" {
+ {
+  coords 1264.99 38.197 2823.584
+ }
+ {
+  coords 1264.865 38.197 2823.243
+ }
+ {
+  coords 1264.885 38.197 2822.952
+ }
+}
+$grp GenericEntity : "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" {
+ {
+  coords 1199.619 38.012 2836.629
+ }
+ {
+  coords 1199.789 38.012 2836.197
+ }
+ {
+  coords 1199.991 38.012 2835.593
+ }
+}
+Vehicle S1203_cargo_base1 : "{D7663936ABF75FB1}Prefabs/Vehicles/Wheeled/S1203/S1203_cargo_base.et" {
+ coords 1188.434 38 2830.592
+}
+$grp Projectile : "{D90B304CF4F0BF60}Prefabs/Weapons/Ammo/SKV_Ammo_Rocket_PZF44.et" {
+ {
+  coords 1259.527 38.076 2823.039
+ }
+ {
+  coords 1260.158 38.076 2823.216
+ }
+}
+GenericEntity : "{DF5B69578357B867}Prefabs/Weapons/Launchers/SKV_Launcher_PZF44.et" {
+ coords 1262.298 38.076 2820.35
+}

@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{0F5BBF2F51803780}Assets/Weapons/Rifles/SKV_LAR_LateF/Textures/SKV_LAR_LateF_Gun_BCR.edds"
+ NMOMap "{7CA0E091AD03980E}Assets/Weapons/Rifles/SKV_LAR_LateF/Textures/SKV_LAR_LateF_Gun_NMO.edds"
+}

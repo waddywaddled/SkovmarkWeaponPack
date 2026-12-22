@@ -1,0 +1,37 @@
+$animation "" {
+ #version 2
+ #fps 30
+ #numFrames 3
+ $node "w_slide" {
+  $keys t {
+   $frame 0 1 {
+    #t -0 0.0348784 0.0097715
+   }
+   $frame 2 {
+    #t 0 0.0348784 -0.0076542
+   }
+   $frame 3 {
+    #t 0 0.0348784 -0.0168761
+   }
+  }
+  $node "w_hammer" {
+   $keys q {
+    $frame 0 {
+     #q -0.57392931 0 -0 0.81890494
+    }
+    $frame 1 {
+     #q 0 0 0 1
+    }
+    $frame 2 {
+     #q -0.41841388 0 -0 0.90825647
+    }
+    $frame 3 {
+    }
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "731_Pistol_SlideHammer"
+  #custProp "sourceFile" "Testing.blend"
+ }
+}

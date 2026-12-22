@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{28CA7FBE7D872D6A}Assets/Weapons/Handguns/WaltherPPK/Data/PPK1_walther_ppk_BaseColor.edds"
+ NMOMap "{9CD6A5846C2CE883}Assets/Weapons/Handguns/WaltherPPK/Data/RGB_Alpha.edds"
+}

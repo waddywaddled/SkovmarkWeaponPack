@@ -1,0 +1,115 @@
+$animation "" {
+ #version 1.0
+ #fps 30
+ #numFrames 4
+ $node "RightHandIndex1" {
+  $keys q {
+   $frame 0 {
+    #q -0.00049803167 -0.10830472 0.07434193 0.99133402
+   }
+   $frame 1 {
+    #q -0.00049803167 -0.10830472 0.07434193 0.99133402
+   }
+   $frame 2 {
+    #q -0.00049803167 -0.10830472 0.07434193 0.99133402
+   }
+   $frame 3 {
+    #q -0.00049803167 -0.10830472 0.07434193 0.99133402
+   }
+   $frame 4 {
+    #q -0.00049803167 -0.10830472 0.07434193 0.99133402
+   }
+  }
+  $node "RightHandIndex2" {
+   $keys q {
+    $frame 0 {
+     #q 0.13756357 0.0087319249 0.32590491 0.93529993
+    }
+    $frame 1 {
+     #q 0.16249868 0.012351213 0.32413661 0.93186754
+    }
+    $frame 2 {
+     #q 0.16249868 0.012351213 0.32413661 0.93186754
+    }
+    $frame 3 {
+     #q 0.16249868 0.012351213 0.32413661 0.93186754
+    }
+    $frame 4 {
+     #q 0.16249868 0.012351213 0.32413661 0.93186754
+    }
+   }
+   $node "RightHandIndex3" {
+    $keys q {
+     $frame 0 {
+      #q -0.38437831 0.013774456 0.0055784821 0.92305607
+     }
+     $frame 1 {
+      #q -0.4073033 0.018174479 0.0078876922 0.91307801
+     }
+     $frame 2 {
+      #q -0.4073033 0.018174479 0.0078876922 0.91307801
+     }
+     $frame 3 {
+      #q -0.4073033 0.018174479 0.0078876922 0.91307801
+     }
+     $frame 4 {
+      #q -0.4073033 0.018174479 0.0078876922 0.91307801
+     }
+    }
+    $node "RightHandIndex4" {
+     $keys q {
+      $frame 0 {
+       #q -0.3594802 3.2821292e-05 -5.7392943e-05 0.93315274
+      }
+      $frame 1 {
+       #q -0.49489284 0.00017819338 -0.00035701218 0.86895394
+      }
+      $frame 2 {
+       #q -0.49489284 0.00017819338 -0.00035701218 0.86895394
+      }
+      $frame 3 {
+       #q -0.49489284 0.00017819338 -0.00035701218 0.86895394
+      }
+      $frame 4 {
+       #q -0.49489284 0.00017819338 -0.00035701218 0.86895394
+      }
+     }
+    }
+   }
+  }
+ }
+ $events {
+  #event 1 "Weapon_TriggerPulled" "AnimSrcEventGeneric \"{B830F135675A0177}\" {
+ Name \"Weapon_TriggerPulled\"
+ Comment \"\"
+ MainPathOnly 0
+ UserString \"\"
+ UserInt -1
+}" 0 0 "" 0
+  #event 2 "LoopIn" "AnimSrcEventGeneric \"{60A5DAF8EC702399}\" {
+ Name \"LoopIn\"
+ Comment \"\"
+ MainPathOnly 0
+ UserString \"\"
+ UserInt -1
+}" 0 0 "" 0
+  #event 3 "LoopOut" "AnimSrcEventGeneric \"{1677B93168CC767B}\" {
+ Name \"LoopOut\"
+ Comment \"\"
+ MainPathOnly 0
+ UserString \"\"
+ UserInt -1
+}" 0 0 "" 0
+  #event 4 "Weapon_TriggerReleased" "AnimSrcEventGeneric \"{BE40F5C6C9A4DF4E}\" {
+ Name \"Weapon_TriggerReleased\"
+ Comment \"\"
+ MainPathOnly 0
+ UserString \"\"
+ UserInt -1
+}" 0 0 "" 0
+ }
+ $custProps {
+  #custProp "profile" "401_RIndexABS"
+  #custProp "sourceFile" "pzf_sup3.blend"
+ }
+}

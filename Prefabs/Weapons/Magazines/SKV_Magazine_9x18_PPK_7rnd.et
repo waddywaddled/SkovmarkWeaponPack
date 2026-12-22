@@ -1,0 +1,24 @@
+GenericEntity : "{9B5AA2C731485ACA}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Base.et" {
+ ID "2654C25286FA788E"
+ components {
+  SKV_MagazineInventoryComponent "{51EED12B803954CC}" {
+   Attributes SCR_ItemAttributeCollection "{51EED12B86960275}" {
+    ItemDisplayName UIInfo "{51FEE38527BFEA5B}" {
+     Name "Walther PPK magazine"
+     Description "7-round magazine for the Walther PPK."
+    }
+   }
+  }
+  SCR_MagazineComponent "{CA6BE4D6B4DAFD69}" {
+   MagazineWell MagazineWellSKV_PPK "{23A9A08580C069C7}" {
+   }
+   MaxAmmo 7
+   AmmoMapping {
+    0 0 0 0 0 0 0
+   }
+  }
+  MeshObject "{CA6BE4D6A23F8EF0}" {
+   Object "{AA665A35ECC501ED}Assets/Weapons/Handguns/SKV_PPK/SKV_PPK_Magazine.xob"
+  }
+ }
+}

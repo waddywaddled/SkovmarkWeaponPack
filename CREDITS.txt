@@ -1,0 +1,11 @@
+Skovmark Weapons Pack - credits
+
+The Carl Gustav m/45 player hold, reload and racking animations (p_skv_carlgustavm45_*) and the weapon magazine animations (w_skv_carlgustavm45_mag_*) are
+adapted from "Sample Mod - New Weapon" in the Arma Reforger Samples by Bohemia Interactive,
+under the Arma Public License (APL): attribution, non-commercial, Arma only.
+https://www.bohemia.net/community/licenses/arma-public-license
+The Kg m/21, Madsen LAR and Panzerfaust 44 player and weapon animations (incl. p_skv_pzf44_ik) (p_skv_kgm21_*, p_skv_lar_*, w_skv_kgm21_mag_*, w_skv_lar_mag_*) are adapted from the same sample.
+Changes: hand and arm positions, magazine path, finger poses and timing were refitted
+to each weapon. Bohemia Interactive does not endorse this mod.
+
+The Panzerfaust 44 model and textures (pnz44_rocket_launcher_PACK) are a third-party asset used under its licence, which the mod team confirmed allows use in a distributed game mod. It uses the Arma Reforger RPG-7 animations, sounds and PGO-7 reticle by Bohemia Interactive (referenced, not copied).

@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{11528FD9EE730043}Assets/Weapons/Grenades/SKV_Grenade_01/Textures/SKV_Grenade_01_BlueSteel_BCR.edds"
+ NMOMap "{384F711DCD0AE435}Assets/Weapons/Grenades/SKV_Grenade_01/Textures/SKV_Grenade_01_BlueSteel_NMO.edds"
+}

@@ -1,0 +1,29 @@
+$animation "" {
+ #version 1.0
+ #fps 30
+ #numFrames 3
+ $node "w_bolt" {
+  $keys t q {
+   $frame 0 {
+    #t 0 0.0581 0.1272
+    #q 0 0 0 1
+   }
+   $frame 1 {
+    #t 0 0.0581 0.0392
+    #q 0 0 0 1
+   }
+   $frame 2 {
+    #t 0 0.0581 0.0772
+    #q 0 0 0 1
+   }
+   $frame 3 {
+    #t 0 0.0581 0.1272
+    #q 0 0 0 1
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "703_Rifle_Bolt"
+  #custProp "sourceFile" "SKV_LAR.blend"
+ }
+}

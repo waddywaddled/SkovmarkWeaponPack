@@ -1,0 +1,19 @@
+$animation "" {
+ #version 2
+ #fps 30
+ #numFrames 1
+ $node "w_fire_mode" {
+  $keys q {
+   $frame 0 {
+    #q 0.70859319 -0 0 0.70561725
+   }
+   $frame 1 {
+    #q 1 0 0 0.00000036
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "734_Pistol_safety"
+  #custProp "sourceFile" "Testing.blend"
+ }
+}

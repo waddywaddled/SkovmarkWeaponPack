@@ -1,0 +1,32 @@
+$animation "" {
+ #version 1.0
+ #fps 30
+ #numFrames 1
+ $node "w_bolt" {
+  $keys t q {
+   $frame 0 1 {
+    #t 0 0.0581 0.1272
+    #q 0 0 0 1
+   }
+  }
+ }
+ $node "w_charging_handle" {
+  $keys t q {
+   $frame 0 1 {
+    #t 0.0305 0.0538 0.1667
+    #q 0 0 0 1
+   }
+  }
+ }
+ $node "w_trigger" {
+  $keys q {
+   $frame 0 1 {
+    #q 0 0 0 1
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "701_Rifle_Idle"
+  #custProp "sourceFile" "SKV_LAR.blend"
+ }
+}

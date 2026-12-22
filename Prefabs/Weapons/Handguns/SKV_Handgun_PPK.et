@@ -1,0 +1,49 @@
+GenericEntity : "{C0F7DD85A86B2900}Prefabs/Weapons/Handguns/PM/Handgun_PM.et" {
+ ID "BF5DD0F401C4963A"
+ components {
+  MeshObject "{CFBAA4B701F95D69}" {
+   Object "{0E8463BF1249B50E}Assets/Weapons/Handguns/WaltherPPK/Walther PPK.xob"
+  }
+  SCR_WeaponAttachmentsStorageComponent "{51F080D5CE45A1A2}" {
+   Attributes SCR_ItemAttributeCollection "{51F080D5C64F12C5}" {
+    ItemDisplayName WeaponUIInfo "{5222CB0701437228}" {
+     Name "Walther PPK"
+     Description "German compact pistol with a 7-round magazine."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.59
+    }
+    ItemAnimationAttributes ItemAnimationAttributes "{5284960F659FDDA7}" {
+     AnimationIKPose "{6E4817AE6B5A0969}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/p_skv_ppk_ik.anm"
+    }
+   }
+  }
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    SightsComponent "{BB23A637957CFFF8}" {
+     SightsPointFront PointInfo "{5EEACA2840F1AFA8}" {
+      Offset 0 0.0598 0.0942
+     }
+     SightsPointRear PointInfo "{5EEACA285E995EB9}" {
+      Offset 0 0.0598 -0.0161
+     }
+    }
+    MuzzleComponent "{50F64C45E7271D47}" {
+     MagazineWell MagazineWellSKV_PPK "{836BDD9C2A9E833D}" {
+     }
+     MagazineTemplate "{346C2F16577EB914}Prefabs/Weapons/Magazines/SKV_Magazine_9x18_PPK_7rnd.et"
+    }
+    WeaponAnimationComponent "{60B4EA76EB15F6E0}" {
+     AnimInstance "{C7A3E1F45B2D6A90}Assets/Weapons/Handguns/WaltherPPK/SKV_PPK_weapon.asi"
+     AnimInjection AnimationAttachmentInfo "{51B2B2E3D520136A}" {
+      AnimInstance "{29ECAA95119B5491}Assets/Weapons/Handguns/WaltherPPK/SKV_PPK_player.asi"
+     }
+    }
+   }
+   UIInfo WeaponUIInfo "{CC3BA6A2C42F09F4}" {
+    Name "Walther PPK"
+    Description "German compact pistol with a 7-round magazine."
+   }
+  }
+ }
+}

@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{DE326E2CF017F609}Assets/Weapons/Launchers/SKV_PZF44/Textures/SKV_PZF44_rocket2_BCR.edds"
+ NMOMap "{E6EAD5BE2960A497}Assets/Weapons/Launchers/SKV_PZF44/Textures/SKV_PZF44_rocket2_NMO.edds"
+}

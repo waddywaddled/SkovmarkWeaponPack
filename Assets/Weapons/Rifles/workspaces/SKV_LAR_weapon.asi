@@ -1,0 +1,91 @@
+AnimSetInstanceSource "{6BECAC1D77FB9FB9}" {
+ Template "{B8895766BD44EE7D}Assets/Weapons/Rifles/workspaces/aks74u.ast"
+ Lines {
+  AnimSetInstanceSource_Line "Reload.Erc.Fire" {
+   Resource "{EBFF2FCEAD9D5F6B}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_fire.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Fire" {
+   Resource "{EBFF2FCEAD9D5F6B}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_fire.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Idle" {
+   Resource "{35BDAFB922D543E5}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Idle" {
+   Resource "{35BDAFB922D543E5}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Reload_InsertMag" {
+   Resource "{8E36B9F9DF5876FD}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_mag_insert.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Reload_InsertMag" {
+   Resource "{8E36B9F9DF5876FD}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_mag_insert.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Reload_RemoveMag" {
+   Resource "{7650851792DA3A8C}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_mag_remove.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Reload_RemoveMag" {
+   Resource "{7650851792DA3A8C}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_mag_remove.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.ReloadActionBolt" {
+   Resource "{5CF46A66D2069495}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_bolt_rack.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.ReloadActionBolt" {
+   Resource "{5CF46A66D2069495}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_bolt_rack.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Trigger" {
+   Resource "{6C7AEEC6D3966917}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_trigger.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Trigger" {
+   Resource "{6C7AEEC6D3966917}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_trigger.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Safety" {
+   Resource "{35BDAFB922D543E5}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Safety" {
+   Resource "{35BDAFB922D543E5}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Sight" {
+   Resource "{A89E92780A2A5BB6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_erc_sight.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Sight" {
+   Resource "{A89E92780A2A5BB6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_erc_sight.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Switch_Mode_Off" {
+   Resource "{5C7B6747A03642C6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_switch_mode_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Switch_Mode_On" {
+   Resource "{5C7B6747A03642C6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_switch_mode_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Switch_Mode_Off" {
+   Resource "{5C7B6747A03642C6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_switch_mode_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Switch_Mode_On" {
+   Resource "{5C7B6747A03642C6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_switch_mode_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Idle_finger" {
+   Resource "{35BDAFB922D543E5}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Idle_finger" {
+   Resource "{35BDAFB922D543E5}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Finger_trigger_in" {
+   Resource "{35BDAFB922D543E5}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Finger_trigger_out" {
+   Resource "{35BDAFB922D543E5}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Finger_trigger_in" {
+   Resource "{35BDAFB922D543E5}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Finger_trigger_out" {
+   Resource "{35BDAFB922D543E5}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.BoltPose" {
+   Resource "{34DD92E3DBE2AB00}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_bolt_pose.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.BoltPose" {
+   Resource "{34DD92E3DBE2AB00}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_bolt_pose.anm"
+  }
+ }
+ RBF AnimSetInstanceSourceRBFArray "{6B879C1EF7D653D3}" {
+ }
+}

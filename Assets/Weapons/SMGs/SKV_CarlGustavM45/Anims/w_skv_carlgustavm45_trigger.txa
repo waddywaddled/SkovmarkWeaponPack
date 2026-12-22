@@ -1,0 +1,16 @@
+$animation "" {
+ #version 1.0
+ #fps 30
+ #numFrames 3
+ $node "w_trigger" {
+  $keys q {
+   $frame 0 3 {
+    #q 0.087155743 0 0 0.9961947
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "721_Weapon_Trigger"
+  #custProp "sourceFile" "SKV_CarlGustavM45.blend"
+ }
+}

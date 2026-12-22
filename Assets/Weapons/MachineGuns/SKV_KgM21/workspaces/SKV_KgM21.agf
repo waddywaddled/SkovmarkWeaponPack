@@ -1,0 +1,1246 @@
+AnimSrcGraphFile {
+ Sheets {
+  AnimSrcGraphSheet Master {
+   Nodes {
+    AnimSrcNodePose SafetyPose {
+     EditorPos -19.9 14.6
+     Source "Reload.Safety"
+     Time "0.0"
+    }
+    AnimSrcNodeSource FireAnim {
+     EditorPos -4.3 6.6
+     Source "Reload.Erc.Fire"
+     Looptype "No Loop"
+    }
+    AnimSrcNodeSource FireEmptyAnim {
+     EditorPos -1.9 6.6
+     Source "Reload.Erc.Trigger"
+     Looptype "No Loop"
+    }
+    AnimSrcNodeSource InsertMagAnim {
+     EditorPos 6.1 21.6
+     Source "Reload.Reload_InsertMag"
+     Looptype "No Loop"
+    }
+    AnimSrcNodeStateMachine MagReloadSTM {
+     EditorPos 12.8 19.9
+     states {
+      AnimSrcNodeState InsertMag {
+       EditorPos 13.2 21.2
+       Child "InsertMagAnim"
+       StartCondition ""
+       TimeStorage "Real Time"
+       IsExit 1
+      }
+      AnimSrcNodeState RemoveMag {
+       EditorPos 17.1 21.2
+       Child "RemoveMagAnim"
+       StartCondition "True"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{51929D50BF560EC3}" {
+       FromState "RemoveMag"
+       ToState "InsertMag"
+       Duration "0.3"
+       StartTime "GetEventTime(anim.Reload.Erc.Reload_InsertMag, \"BlendIn\")"
+       Condition "IsEvent(\"BlendOut\")"
+       BlendFn "S"
+       PostEval 1
+       MotionVecBlend 0x33 0
+      }
+     }
+    }
+    AnimSrcNodeSource RackBoltAnim {
+     EditorPos 18.1 18.7
+     Source "Reload.ReloadActionBolt"
+     Looptype "No Loop"
+     BonesInterpolatedInModelSpace {
+      "RightHandProp"
+     }
+    }
+    AnimSrcNodeGroupSelect ReloadErcCroG {
+     EditorPos 4.3 10.8
+     Child "WeaponReloadSTM"
+     Group "Reload"
+     Column "Erc"
+    }
+    AnimSrcNodeGroupSelect ReloadPneG {
+     EditorPos 7.6 10.8
+     Child "WeaponReloadSTM"
+     Group "Reload"
+     Column "Pne"
+    }
+    AnimSrcNodeSource RemoveMagAnim {
+     EditorPos 16.9 24.3
+     Source "Reload.Reload_RemoveMag"
+     Looptype "No Loop"
+    }
+    AnimSrcNodeStateMachine WeaponReloadSTM {
+     Tags {
+      "TagWeaponReload"
+     }
+     EditorPos 5.7 13.3
+     states {
+      AnimSrcNodeState NoMagReload {
+       EditorPos 4.4 16.2
+       Child "InsertMagAnim"
+       StartCondition "GetCommandI(CMD_Weapon_Reload) == 2"
+       TimeStorage "Real Time"
+       IsExit 1
+      }
+      AnimSrcNodeState NoMagNoBulletReload {
+       EditorPos 8.4 16.2
+       Child "InsertMagAnim"
+       StartCondition "GetCommandI(CMD_Weapon_Reload) == 3 && GetCommandF(CMD_Weapon_Reload) == 0.0"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+      AnimSrcNodeState MagReload {
+       EditorPos 11.2 17
+       Child "MagReloadSTM"
+       StartCondition "GetCommandI(CMD_Weapon_Reload) == 4"
+       TimeStorage Inherit
+       IsExit 1
+      }
+      AnimSrcNodeState MagNoBulletReload {
+       EditorPos 14.4 17.1
+       Child "MagReloadSTM"
+       StartCondition "GetCommandI(CMD_Weapon_Reload) == 5 && GetCommandF(CMD_Weapon_Reload) == 0.0"
+       TimeStorage Inherit
+       IsExit 0
+      }
+      AnimSrcNodeState ReloadActionBolt {
+       Tags {
+        "TagRackBolt"
+       }
+       EditorPos 18.1 16.2
+       Child "RackBoltAnim"
+       StartCondition "GetCommandI(CMD_Weapon_Reload) == 1 && GetCommandF(CMD_Weapon_Reload) == 0.0"
+       TimeStorage "Real Time"
+       IsExit 1
+      }
+      AnimSrcNodeState RemoveMag {
+       EditorPos 16.7 17.1
+       Child "RemoveMagAnim"
+       StartCondition "GetCommandI(CMD_Weapon_Reload) == 6"
+       IsExit 1
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{51929D50BF560FDC}" {
+       FromState "NoMagNoBulletReload"
+       ToState "ReloadActionBolt"
+       Duration "0.3"
+       StartTime ""
+       Condition "RemainingTimeLess(0.1)"
+       BlendFn "S"
+       PostEval 1
+       MotionVecBlend 0x33 0
+      }
+      AnimSrcNodeTransition "{51929D50BF560FCB}" {
+       FromState "MagNoBulletReload"
+       ToState "ReloadActionBolt"
+       Duration "0.3"
+       StartTime ""
+       Condition "RemainingTimeLess(0.1)"
+       BlendFn "S"
+       PostEval 1
+       MotionVecBlend 0x33 0
+      }
+     }
+    }
+    AnimSrcNodeStateMachine WeaponReloadStanceSTM {
+     EditorPos 4.4 6.8
+     states {
+      AnimSrcNodeState Erc_Cro {
+       EditorPos 4.3 8.1
+       Child "ReloadErcCroG"
+       StartCondition "Stance == 0 || Stance == 1"
+       TimeStorage Inherit
+       IsExit 1
+      }
+      AnimSrcNodeState Pne {
+       EditorPos 7.6 8.1
+       Child "ReloadPneG"
+       StartCondition "Stance == 2"
+       TimeStorage Inherit
+       IsExit 1
+      }
+     }
+    }
+    AnimSrcNodeQueue "Queue 1" {
+     EditorPos -2.8 4.5
+     Child "FingerOnTriggerB"
+     QueueItems {
+      AnimSrcNodeQueueItem "{5196ADA7F769B195}" {
+       Child "FireAnim"
+       StartExpr "Firing && HasVariableChanged(Firing) && !Empty"
+       EnqueueMethod InterruptAll
+      }
+      AnimSrcNodeQueueItem "{5196D6D78E2DA956}" {
+       Child "FireEmptyAnim"
+       StartExpr "Firing && HasVariableChanged(Firing) && Empty"
+       EnqueueMethod Enqueue
+      }
+      AnimSrcNodeQueueItem "{5518A9E9CAF869F8}" {
+       Child "ModeIK 2"
+       StartExpr "HasVariableChanged(State)"
+       BlendInTime 0
+       BlendOutTime 0
+       EnqueueMethod InterruptAll
+      }
+      AnimSrcNodeQueueItem "{55B0D52E4D675724}" {
+       Child "BoltClosed"
+       StartExpr "true"
+       InterruptExpr "Firing && HasVariableChanged(Firing) || HasVariableChanged(State)"
+       EnqueueMethod Ignore
+      }
+     }
+    }
+    AnimSrcNodePose SemiPose {
+     EditorPos -17 14.6
+     Source "Reload.Safety"
+     Time "1.0"
+    }
+    AnimSrcNodePose AutoPose {
+     EditorPos -14.4 14.6
+     Source "Reload.Safety"
+     Time "0.5"
+    }
+    AnimSrcNodeBlend MasterControl {
+     EditorPos 2.7 -11.6
+     BlendWeight "1.0"
+     Child0 "IK2 Deployment"
+     Child1 "SightPose"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodePose SightPose {
+     EditorPos 5.2 -9.8
+     Source "Reload.Sight"
+     Time "SightElevation"
+    }
+    AnimSrcNodeStateMachine ModesSTM {
+     Tags {
+      "TagFireModeChange"
+     }
+     EditorPos 13 6.9
+     states {
+      AnimSrcNodeState ModeOn {
+       EditorPos 11.1 8.1
+       Child "Blend 22457"
+       StartCondition "(State != 0  && HasVariableChanged(State, 0)) || (State == -1  && HasVariableChanged(State, 1)) "
+       TimeStorage "Real Time"
+       IsExit 1
+      }
+      AnimSrcNodeState ModeOff {
+       EditorPos 14.7 8.1
+       Child "Blend 13147"
+       StartCondition "(State != -1  && HasVariableChanged(State, -1)) || (State == 0  && HasVariableChanged(State, 1)) "
+       TimeStorage "Real Time"
+       IsExit 1
+      }
+     }
+    }
+    AnimSrcNodeBufferUse "Buffer Use 1" {
+     EditorPos 8.8 4.8
+     BufferName "FullBody"
+    }
+    AnimSrcNodeStateMachine FingerOnTrigger {
+     EditorPos -7.3 12.4
+     states {
+      AnimSrcNodeState Idle {
+       EditorPos -9.9 14.1
+       Child "Idle"
+       StartCondition "!Low"
+       TimeStorage Inherit
+      }
+      AnimSrcNodeState "State 1" {
+       EditorPos -6.6 13.5
+       Child "Finger_out"
+       StartCondition "false"
+       TimeStorage "Real Time"
+      }
+      AnimSrcNodeState idleFinger {
+       EditorPos -3.1 14.2
+       Child "IdleFinger"
+       StartCondition "Low"
+       TimeStorage Inherit
+      }
+      AnimSrcNodeState "State 3" {
+       EditorPos -6.6 15.1
+       Child "Finger_in"
+       StartCondition "false"
+       TimeStorage "Real Time"
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{54FCBAB5AA01E648}" {
+       FromState "Idle"
+       ToState "State 1"
+       Duration "0.1"
+       StartTime ""
+       Condition " HasVariableChangedTo(Low, true)"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{54FCBAB5AA01E678}" {
+       FromState "State 1"
+       ToState "idleFinger"
+       Duration "0.1"
+       Condition "RemainingTimeLess(0.01)"
+       BlendFn "S"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{54FCC50CAF2801D4}" {
+       FromState "idleFinger"
+       ToState "State 3"
+       Duration "0.1"
+       StartTime ""
+       Condition " HasVariableChangedTo(Low, false)"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{54FCC50CAF2801C6}" {
+       FromState "State 3"
+       ToState "Idle"
+       Duration "0.1"
+       Condition "RemainingTimeLess(0.01)"
+       BlendFn "S"
+       PostEval 1
+      }
+     }
+    }
+    AnimSrcNodePose IdleFinger {
+     EditorPos -3 16.9
+     Source "Reload.Idle_finger"
+    }
+    AnimSrcNodeSource Finger_out {
+     EditorPos -6.9 10.6
+     Source "Reload.Erc.Finger_trigger_out"
+    }
+    AnimSrcNodePose Idle {
+     EditorPos -10.1 16.9
+     Source "Reload.Erc.Idle"
+    }
+    AnimSrcNodeSource Finger_in {
+     EditorPos -6.6 17.9
+     Source "Reload.Erc.Finger_trigger_in"
+    }
+    AnimSrcNodeBlend FingerOnTriggerB {
+     EditorPos -14.1 7.5
+     BlendWeight "1"
+     Child0 "Blend 3"
+     Child1 "FingerOnTrigger"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodePose IdleFinger_1 {
+     EditorPos 6.6 6
+     Source "Reload.Idle_finger"
+    }
+    AnimSrcNodeBlendT "Blend T 1" {
+     EditorPos 4.4 5.2
+     BlendTime "0.2"
+     Condition "Low && !IsTag(\"TagRackBolt\")"
+     Child0 "WeaponReloadStanceSTM"
+     Child1 "IdleFinger_1"
+     Optimization "Always eval left"
+     PostEval 1
+    }
+    AnimSrcNodeIK2Target ModesIKTarget {
+     EditorPos 12.2 4.6
+     Child "ModesBufferB"
+     Chains {
+      AnimSrcIkTargetBinding "{551C9263EBA2B7C7}" {
+       IkTarget "RPropTarget"
+       IkChain "RightArmProp"
+       LocalSpaceOffset AnimSrcTransformOffset "{60DCB7D6EF79E288}" {
+        Position 0 0 0
+        Rotation 0 0 0
+        Pose "Reload.IKOffset"
+        FromBone "righthandprop"
+        ToBone "lefthand"
+        FromFrame 0
+        ToFrame 0
+        BonesAreInModelSpace 0
+       }
+      }
+     }
+    }
+    AnimSrcNodeIK2 "ModeIK 2" {
+     EditorPos 12.2 3.6
+     Child "ModesIKTarget"
+     Chains {
+      AnimSrcIkBinding "{551C9263359110AC}" {
+       IkTarget "RPropTarget"
+       IkChain "LeftArm"
+      }
+     }
+     Solver AnimSrcNodeIK2TwoBoneSolver "{5B291BE89B05F080}" {
+      SnapRotation 1
+      AllowStretching 1
+     }
+     Version 1
+    }
+    AnimSrcNodeBlendT ModesBufferB {
+     EditorPos 12 5.6
+     BlendTime "0"
+     Condition "true"
+     Child0 "Buffer Use 1"
+     Child1 "ModesSTM"
+     Optimization "Always eval both"
+     SelectMainPath 1
+     PostEval 1
+    }
+    AnimSrcNodeStateMachine SafetySTM {
+     EditorPos -17 10.4
+     states {
+      AnimSrcNodeState Safety {
+       EditorPos -19.7 12.9
+       Child "SafetyPose"
+       StartCondition "State == -1"
+      }
+      AnimSrcNodeState Semi {
+       EditorPos -17 12.9
+       Child "SemiPose"
+       StartCondition "State == 0"
+      }
+      AnimSrcNodeState Burst {
+       EditorPos -14.3 12.9
+       Child "AutoPose"
+       StartCondition "State == 2"
+      }
+      AnimSrcNodeState SafetyTimer {
+       EditorPos -19.7 11.5
+       Child "SafetyPose"
+       TimeStorage "Real Time"
+      }
+      AnimSrcNodeState SemiTimer {
+       EditorPos -17.1 11.5
+       Child "SemiPose"
+       TimeStorage "Real Time"
+      }
+      AnimSrcNodeState BurstTimer {
+       EditorPos -14.4 11.5
+       Child "AutoPose"
+       TimeStorage "Real Time"
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{551EA7888A515BEB}" {
+       FromState ""
+       ToState "SafetyTimer"
+       Condition "HasVariableChanged(State, -1)"
+      }
+      AnimSrcNodeTransition "{551EA7888A515B16}" {
+       FromState "SafetyTimer"
+       ToState "Semi"
+       Duration "0.13"
+       Condition "State == 0  && GetStateTime() > 0.2"
+       PostEval 0
+      }
+      AnimSrcNodeTransition "{551EA7888A515B07}" {
+       FromState "SafetyTimer"
+       ToState "Burst"
+       Duration "0.13"
+       Condition "State == 1  && GetStateTime() > 0.2"
+      }
+      AnimSrcNodeTransition "{551EA7888A515B33}" {
+       FromState "SemiTimer"
+       ToState "Safety"
+       Duration "0.13"
+       Condition "State == -1  && GetStateTime() > 0.2"
+      }
+      AnimSrcNodeTransition "{551EA7888A515B3E}" {
+       FromState "SemiTimer"
+       ToState "Burst"
+       Duration "0.13"
+       Condition "State == 1  && GetStateTime() > 0.2"
+      }
+      AnimSrcNodeTransition "{551EA7888A515B2C}" {
+       FromState "BurstTimer"
+       ToState "Safety"
+       Duration "0.13"
+       Condition "State == -1  && GetStateTime() > 0.2"
+      }
+      AnimSrcNodeTransition "{551EA7888A515B58}" {
+       FromState "BurstTimer"
+       ToState "Semi"
+       Duration "0.13"
+       Condition "State == 0  && GetStateTime() > 0.2"
+      }
+      AnimSrcNodeTransition "{551EA7888A515B46}" {
+       FromState ""
+       ToState "SemiTimer"
+       Condition "HasVariableChanged(State, 0)"
+      }
+      AnimSrcNodeTransition "{551EA7888A515B70}" {
+       FromState ""
+       ToState "BurstTimer"
+       Condition "HasVariableChanged(State, 1)"
+      }
+     }
+    }
+    AnimSrcNodePose BoltClosed {
+     EditorPos 0.5 6.6
+     Source "Reload.BoltPose"
+     Time "0"
+    }
+    AnimSrcNodeBlend "Blend 3" {
+     EditorPos -17.3 8.2
+     BlendWeight "1"
+     Child0 "SOUND_BIPOD"
+     Child1 "SafetySTM"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodePose BipodDeploedPose {
+     EditorPos -24.9 13.3
+     Source "Reload.Bipod"
+     Time "1.0"
+    }
+    AnimSrcNodeStateMachine "State Machine 1" {
+     EditorPos -25.3 10.1
+     states {
+      AnimSrcNodeState BipodFolded {
+       EditorPos -27.7 11.7
+       Child "BipodFoldedPose"
+       StartCondition "Bipod == false"
+      }
+      AnimSrcNodeState BipodDeployed {
+       EditorPos -25 11.7
+       Child "BipodDeploedPose"
+       StartCondition "Bipod == true"
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{5222EB44911D10FE}" {
+       FromState ""
+       ToState "BipodFolded"
+       Duration "0.2"
+       Condition "Bipod == false  && HasVariableChanged(Bipod)"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{5222EB44911D10EC}" {
+       FromState ""
+       ToState "BipodDeployed"
+       Duration "0.2"
+       Condition "Bipod == true  && HasVariableChanged(Bipod)"
+       PostEval 1
+      }
+     }
+    }
+    AnimSrcNodePose BipodFoldedPose {
+     EditorPos -27.7 13.3
+     Source "Reload.Bipod"
+     Time "0.0"
+    }
+    AnimSrcNodeBlend "Blend 1" {
+     EditorPos -7.4 3.9
+     Child0 "IK2 24038"
+     Child1 "Queue 1"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodeEvent SOUND_BIPOD {
+     EditorPos -22.2 8.6
+     Child "State Machine 1"
+     Events {
+      AnimSrcEventGeneric "{5A18AB858A27A78C}" {
+       Name "Sound"
+       InitOnly 0
+       Condition "HasVariableChangedTo(Bipod,true)"
+       UserString "SOUND_BIPOD_UNFOLD"
+      }
+      AnimSrcEventGeneric "{5A18AB85F1E14CF4}" {
+       Name "Sound"
+       InitOnly 0
+       Condition "HasVariableChangedTo(Bipod,false)"
+       UserString "SOUND_BIPOD_FOLD"
+      }
+     }
+    }
+    AnimSrcNodeSource InspectionOut {
+     EditorPos -19.905 2.998
+     Source "Inspection.LeftInspectionOut"
+    }
+    AnimSrcNodeEvent Sound_Inspect_In {
+     EditorPos -24.305 2.098
+     Child "InspectionInS"
+     Events {
+      AnimSrcEventGeneric "{5A44BEDEE5260B4C}" {
+       Name "Sound"
+       UserString "SOUND_CHAR_MOVEMENT_WEAPON_INSPECT_IN.RightHand"
+      }
+     }
+    }
+    AnimSrcNodeSource "InspectionInS 17380" {
+     EditorPos -37.305 4.098
+     Source "Inspection.RightInspectionIn"
+    }
+    AnimSrcNodeGroupSelect ErcRasInspectG {
+     EditorPos -31.705 -4.902
+     Child "WeaponInspectionSTM"
+     Group "Inspection"
+     Column "ErcRas"
+    }
+    AnimSrcNodeEvent "Sound_Inspect_In 13048" {
+     EditorPos -37.305 2.998
+     Child "InspectionInS 17380"
+     Events {
+      AnimSrcEventGeneric "{5A44BEDEE5260B4C}" {
+       Name "Sound"
+       UserString "SOUND_CHAR_MOVEMENT_WEAPON_INSPECT_IN.RightHand"
+      }
+     }
+    }
+    AnimSrcNodeGroupSelect ErcInspectG {
+     EditorPos -31.205 -6.002
+     Child "WeaponInspectionSTM"
+     Group "Inspection"
+     Column "Erc"
+    }
+    AnimSrcNodeSource InspectionInS {
+     EditorPos -24.305 3.298
+     Source "Inspection.LeftInspectionIn"
+    }
+    AnimSrcNodeSource "InspectionInS 20930" {
+     EditorPos -35.105 2.998
+     Source "Inspection.RightInspectionLoop"
+     Looptype Loop
+    }
+    AnimSrcNodeGroupSelect PneInspectG {
+     EditorPos -26.005 -6.002
+     Child "WeaponInspectionSTM"
+     Group "Inspection"
+     Column "Pne"
+    }
+    AnimSrcNodeStateMachine WeaponInspectionSTM {
+     EditorPos -28.5 -3.1
+     states {
+      AnimSrcNodeState InspectionInLeft {
+       Tags {
+        "TagTransitionADSIn" "TagInspectionTransition"
+       }
+       EditorPos -24.105 -1.702
+       Child "Sound_Inspect_In"
+       StartCondition "WeaponInspectionState == 1"
+       TimeStorage "Real Time"
+      }
+      AnimSrcNodeState InspectionLoopLeft {
+       Tags {
+        "TagInspectionPose" "TagTransitionADS"
+       }
+       EditorPos -21.8 -0.4
+       Child "InspectionInS 28548"
+       StartCondition "WeaponInspectionState == -1"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+      AnimSrcNodeState InspectionOutLeft {
+       Tags {
+        "TagTransitionADSOut" "TagInspectionTransition"
+       }
+       EditorPos -19.7 -1.7
+       Child "InspectionOut"
+       StartCondition ""
+       TimeStorage "Real Time"
+       IsExit 1
+       PassThrough 0
+      }
+      AnimSrcNodeState InspectionInRighty {
+       Tags {
+        "TagInspectionTransition"
+       }
+       EditorPos -37.305 -1.802
+       Child "Sound_Inspect_In 13048"
+       TimeStorage "Real Time"
+      }
+      AnimSrcNodeState InspectionOutRight {
+       Tags {
+        "TagInspectionTransition"
+       }
+       EditorPos -33.105 -1.702
+       Child "InspectionOut 26449"
+       StartCondition ""
+       TimeStorage "Real Time"
+       IsExit 1
+       PassThrough 0
+      }
+      AnimSrcNodeState InspectionLoopRight {
+       Tags {
+        "TagInspectionPose"
+       }
+       EditorPos -35.005 -0.502
+       Child "InspectionInS 20930"
+       StartCondition "WeaponInspectionState == -2 || abs(WeaponInspectionState == 2)"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+      AnimSrcNodeState LeftToRight {
+       Tags {
+        "TagInspectionTransition"
+       }
+       EditorPos -28.9 -1.9
+       Child "InspectionOut 15031"
+       TimeStorage "Real Time"
+      }
+      AnimSrcNodeState RightToLeft {
+       Tags {
+        "TagInspectionTransition"
+       }
+       EditorPos -28.905 -0.202
+       Child "InspectionOut 38507"
+       TimeStorage "Real Time"
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{59B6F70E261A8149}" {
+       FromState "InspectionInLeft"
+       ToState "InspectionLoopLeft"
+       Duration "0.3"
+       Condition "RemainingTimeLess(0.1)"
+       BlendFn "S"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{59B700E764E8FEE3}" {
+       FromState "InspectionLoopLeft"
+       ToState "InspectionOutLeft"
+       Duration "0.3"
+       Condition "WeaponInspectionState == 0"
+       BlendFn "S"
+       Events {
+        AnimSrcEventGeneric "{5A44E711A3CE8E44}" {
+         Name "Sound"
+         UserString "SOUND_CHAR_MOVEMENT_WEAPON_INSPECT_OUT.RightHand"
+        }
+       }
+      }
+      AnimSrcNodeTransition "{5A1083911D0308A7}" {
+       FromState "InspectionInLeft"
+       ToState "InspectionOutLeft"
+       Duration "0.3"
+       StartTime "1.0-GetLowerTime()"
+       Condition "WeaponInspectionState == 0"
+       BlendFn "S"
+       PostEval 1
+       Events {
+        AnimSrcEventGeneric "{5A44E711A6C0A2E5}" {
+         Name "Sound"
+         UserString "SOUND_CHAR_MOVEMENT_WEAPON_INSPECT_OUT.RightHand"
+        }
+       }
+      }
+      AnimSrcNodeTransition "{5A1083911D0308D7}" {
+       FromState "InspectionOutLeft"
+       ToState "InspectionInLeft"
+       Duration "0.3"
+       StartTime "1.0-GetLowerTime()"
+       Condition "abs(WeaponInspectionState == 1)"
+       BlendFn "S"
+       PostEval 1
+       Events {
+        AnimSrcEventGeneric "{5A44E711AD388F52}" {
+         Name "Sound"
+         UserString "SOUND_CHAR_MOVEMENT_WEAPON_INSPECT_IN.RightHand"
+        }
+       }
+      }
+      AnimSrcNodeTransition "{5B0AB42194DE13EF}" {
+       FromState "InspectionInRighty"
+       ToState "InspectionLoopRight"
+       Duration "0.3"
+       Condition "RemainingTimeLess(0.1)"
+       BlendFn "S"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{5B0AB42194DE13E9}" {
+       FromState "InspectionLoopRight"
+       ToState "InspectionOutRight"
+       Duration "0.3"
+       Condition "WeaponInspectionState == 0"
+       BlendFn "S"
+       Events {
+        AnimSrcEventGeneric "{5A44E711A3CE8E44}" {
+         Name "Sound"
+         UserString "SOUND_CHAR_MOVEMENT_WEAPON_INSPECT_OUT.RightHand"
+        }
+       }
+      }
+      AnimSrcNodeTransition "{5B0AE3D0023B7E8D}" {
+       FromState "InspectionLoopLeft"
+       ToState "LeftToRight"
+       Duration "0.2"
+       Condition "abs(WeaponInspectionState == 2)"
+       Events {
+        AnimSrcEventGeneric "{65C2CE6F6028795F}" {
+         Name "Sound"
+         UserString "SOUND_CHAR_MOVEMENT_WEAPON_INSPECT_IN.RightHand"
+        }
+       }
+      }
+      AnimSrcNodeTransition "{5B0AE3D0023B7EB0}" {
+       FromState "InspectionLoopRight"
+       ToState "RightToLeft"
+       Duration "0.2"
+       Condition "abs(WeaponInspectionState == 1)"
+       Events {
+        AnimSrcEventGeneric "{65C2CE6F66D4C0DA}" {
+         Name "Sound"
+         UserString "SOUND_CHAR_MOVEMENT_WEAPON_INSPECT_IN.RightHand"
+        }
+       }
+      }
+      AnimSrcNodeTransition "{5C56CD231FC47618}" {
+       FromState "RightToLeft"
+       ToState "InspectionLoopLeft"
+       Duration "0.2"
+       Condition "RemainingTimeLess(0.02)"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{5C56CD231FC4760C}" {
+       FromState "LeftToRight"
+       ToState "InspectionLoopRight"
+       Duration "0.2"
+       Condition "RemainingTimeLess(0.02)"
+       PostEval 1
+      }
+     }
+    }
+    AnimSrcNodeSource "InspectionOut 26449" {
+     EditorPos -33.105 3.898
+     Source "Inspection.RightInspectionOut"
+    }
+    AnimSrcNodeSource "InspectionInS 28548" {
+     EditorPos -21.905 2.298
+     Source "Inspection.LeftInspectionLoop"
+     Looptype Loop
+    }
+    AnimSrcNodeGroupSelect CroRasInspectG {
+     EditorPos -29.305 -4.902
+     Child "WeaponInspectionSTM"
+     Group "Inspection"
+     Column "CroRas"
+    }
+    AnimSrcNodeSource "InspectionOut 38507" {
+     EditorPos -29.805 3.898
+     Source "Inspection.Right2Left"
+    }
+    AnimSrcNodeGroupSelect PneRasInspectG {
+     EditorPos -26.505 -4.902
+     Child "WeaponInspectionSTM"
+     Group "Inspection"
+     Column "PneRas"
+    }
+    AnimSrcNodeGroupSelect CroInspectG {
+     EditorPos -28.505 -6.002
+     Child "WeaponInspectionSTM"
+     Group "Inspection"
+     Column "Cro"
+    }
+    AnimSrcNodeSource "InspectionOut 15031" {
+     EditorPos -27.305 2.998
+     Source "Inspection.Left2Right"
+    }
+    AnimSrcNodeStateMachine WeaponInspectionStance {
+     Tags {
+      "TagWeaponCannotFire"
+     }
+     EditorPos -28.405 -9.002
+     states {
+      AnimSrcNodeState Erc {
+       EditorPos -31.205 -7.302
+       Child "ErcInspectG"
+       StartCondition "Stance == 0 && Low"
+       IsExit 1
+      }
+      AnimSrcNodeState Cro {
+       EditorPos -28.605 -7.302
+       Child "CroInspectG"
+       StartCondition "Stance == 1 && Low"
+       IsExit 1
+      }
+      AnimSrcNodeState Pne {
+       EditorPos -26.205 -7.302
+       Child "PneInspectG"
+       StartCondition "Stance == 2 && Low"
+       IsExit 1
+      }
+      AnimSrcNodeState CroRas {
+       EditorPos -29.305 -8.202
+       Child "CroRasInspectG"
+       StartCondition "Stance == 1 && !Low"
+       IsExit 1
+      }
+      AnimSrcNodeState ErcRas {
+       EditorPos -31.705 -8.102
+       Child "ErcRasInspectG"
+       StartCondition "Stance == 0 && !Low"
+       IsExit 1
+      }
+      AnimSrcNodeState PneRas {
+       EditorPos -26.705 -8.202
+       Child "PneRasInspectG"
+       StartCondition "Stance == 2 && !Low"
+       IsExit 1
+      }
+     }
+    }
+    AnimSrcNodeBufferUse "Buffer Use 17157" {
+     EditorPos -1.3 -2.4
+     BufferName "FullBody"
+    }
+    AnimSrcNodeStateMachine IdleReloadSTM {
+     EditorPos 2.5 -1.6
+     states {
+      AnimSrcNodeState Idle {
+       EditorPos -1.4 0.7
+       Child "Queue 1"
+       StartCondition "true"
+       TimeStorage Inherit
+       IsExit 0
+      }
+      AnimSrcNodeState Reload {
+       Tags {
+        "TagWeaponReload"
+       }
+       EditorPos 5.3 0.8
+       Child "Blend 37249"
+       StartCondition ""
+       TimeStorage "Real Time"
+       IsExit 1
+      }
+      AnimSrcNodeState BufferPass6 {
+       EditorPos 2.2 1.9
+       Child "Buffer Use 17157"
+       StartCondition "false"
+       PassThrough 1
+      }
+      AnimSrcNodeState BufferPass5 {
+       EditorPos 2.4 -0.5
+       Child "Buffer Use 17157"
+       StartCondition "false"
+       PassThrough 1
+      }
+      AnimSrcNodeState WeaponInspection {
+       EditorPos -7 0.6
+       Child "Blend 1"
+       StartCondition "false"
+       TimeStorage "Real Time"
+       IsExit 1
+       PassThrough 0
+      }
+      AnimSrcNodeState BufferPass4 {
+       EditorPos -4.3 1.9
+       Child "Buffer Use 17157"
+       StartCondition "false"
+       PassThrough 1
+      }
+      AnimSrcNodeState BufferPass3 {
+       EditorPos -4.2 -0.6
+       Child "Buffer Use 17157"
+       StartCondition "false"
+       PassThrough 1
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{54C6A3E4E7702BD7}" {
+       FromState "BufferPass6"
+       ToState "Idle"
+       Duration "0.3"
+       Condition "WeaponInspectionState == 0"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{54C6A3E47B0E9E54}" {
+       FromState "BufferPass5"
+       ToState "Reload"
+       Duration "0.3"
+       Condition "true"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{54DECEFBBF4FBBCA}" {
+       FromState "Idle"
+       ToState "BufferPass5"
+       Duration "0.3"
+       Condition "IsCommand(CMD_Weapon_Reload) && GetCommandI(CMD_Weapon_Reload) != -2"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{54DECEFBBF4FBBFB}" {
+       FromState "Reload"
+       ToState "BufferPass6"
+       Duration "0.3"
+       Condition "(RemainingTimeLess(0.01)|| GetCommandI(CMD_Weapon_Reload) == -2) && WeaponInspectionState == 0"
+       BlendFn "S"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{5A1083911CE2AB0D}" {
+       FromState "WeaponInspection"
+       ToState "BufferPass3"
+       Duration "0.8"
+       Condition "RemainingTimeLess(0.6) || WeaponInspectionState == -2"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{5A1083911CE2AB3C}" {
+       FromState "BufferPass3"
+       ToState "Idle"
+       Duration "0.5"
+       Condition "true"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{5A1083911CE2AB31}" {
+       FromState "Idle"
+       ToState "BufferPass4"
+       Duration "0.3"
+       Condition "WeaponInspectionState != 0 && WeaponInspectionState != -2"
+      }
+      AnimSrcNodeTransition "{5A1083911CE2AB24}" {
+       FromState "BufferPass4"
+       ToState "WeaponInspection"
+       Duration "0.5"
+       Condition "true"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{5C66A09711F5E775}" {
+       FromState "WeaponInspection"
+       ToState "BufferPass5"
+       Duration "0.3"
+       Condition "IsCommand(CMD_Weapon_Reload) && GetCommandI(CMD_Weapon_Reload) != -2"
+      }
+      AnimSrcNodeTransition "{5C66A09711F5E76A}" {
+       FromState "BufferPass6"
+       ToState "WeaponInspection"
+       Duration "0.5"
+       Condition "WeaponInspectionState != 0 && WeaponInspectionState != -2"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{5C66A09711F5E69E}" {
+       FromState "Reload"
+       ToState "BufferPass6"
+       Duration "0.3"
+       Condition "(RemainingTimeLess(0.5) ||GetCommandI(CMD_Weapon_Reload) == -2) &&  WeaponInspectionState != 0"
+       BlendFn "S"
+       PostEval 1
+      }
+     }
+    }
+    AnimSrcNodeSource ModeOnDepSrc {
+     EditorPos 12.5 12.2
+     Source "Reload.Erc.Switch_Mode_Dep_On"
+    }
+    AnimSrcNodeSource ModeOffSrc {
+     EditorPos 14.6 12.2
+     Source "Reload.Erc.Switch_Mode_Off"
+    }
+    AnimSrcNodeSource ModeOnSrc {
+     EditorPos 10.1 12.1
+     Source "Reload.Erc.Switch_Mode_On"
+    }
+    AnimSrcNodeSource ModeOffDepSrc {
+     EditorPos 16.8 12.1
+     Source "Reload.Erc.Switch_Mode_Dep_Off"
+    }
+    AnimSrcNodeBlend "Blend 22457" {
+     EditorPos 11.1 10.2
+     BlendWeight "WeaponDeployed"
+     Child0 "ModeOnSrc"
+     Child1 "ModeOnDepSrc"
+     Optimization "Skip blended out"
+    }
+    AnimSrcNodeBlend "Blend 13147" {
+     EditorPos 15.5 10.1
+     BlendWeight "WeaponDeployed"
+     Child0 "ModeOffSrc"
+     Child1 "ModeOffDepSrc"
+     Optimization "Skip blended out"
+    }
+    AnimSrcNodeBufferUse "Buffer Use 16140" {
+     EditorPos -15.211 0.778
+     BufferName "FullBody"
+    }
+    AnimSrcNodeBlendT "Blend T 28564" {
+     EditorPos -16.165 -8.021
+     BlendTime "0.3"
+     BlendFn "S"
+     Condition "Stance == 1"
+     Child0 "Procedural 12138"
+     Child1 "Procedural 16614"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodeIK2Target "IK2 Target 32355" {
+     EditorPos -15.865 -3.021
+     Child "Blend 37113"
+     Chains {
+      AnimSrcIkTargetBinding "{5CB09E57F77E7AA8}" {
+       IkTarget "LeftArmTarget"
+       IkChain "LeftArm"
+      }
+     }
+    }
+    AnimSrcNodeBlend "Blend 37113" {
+     EditorPos -15.765 -1.721
+     BlendWeight "1"
+     Child0 "Buffer Use 16140"
+     Child1 "WeaponInspectionStance"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodeProcTransform "Procedural 16614" {
+     EditorPos -14.491 -5.904
+     Child "IK2 Target 32355"
+     Expression "lerp(-1, 1, ADSAdjust)"
+     Bones {
+      AnimSrcNodeProcTrBoneItem "{5CB09E541120C524}" {
+       Bone "RightArm"
+       Space Model
+       Op Rotate
+       Amount "-0.3"
+      }
+     }
+     IkTargets {
+      AnimSrcNodeProcTrIkTargetItem "{5CB09E5410FA85D7}" {
+       IkTarget "LeftArmTarget"
+       Space Model
+       Op "Rotate Around"
+       Amount "-0.3"
+       PivotBone "RightArm"
+      }
+     }
+    }
+    AnimSrcNodeIK2 "IK2 24038" {
+     EditorPos -16.065 -9.321
+     Child "Blend T 28564"
+     Chains {
+      AnimSrcIkBinding "{5CB09E54B64A4041}" {
+       IkTarget "LeftArmTarget"
+       IkChain "LeftArm"
+      }
+     }
+     Solver AnimSrcNodeIK2TwoBoneSolver "{5CB09E57DFE6D358}" {
+     }
+     Version 1
+    }
+    AnimSrcNodeProcTransform "Procedural 12138" {
+     EditorPos -17.965 -5.921
+     Child "IK2 Target 32355"
+     Expression "lerp(1,0,ADSAdjust)"
+     Bones {
+      AnimSrcNodeProcTrBoneItem "{5CB09E541120C524}" {
+       Bone "RightArm"
+       Space Model
+       Op Rotate
+       Amount "0.3"
+      }
+     }
+     IkTargets {
+      AnimSrcNodeProcTrIkTargetItem "{5CB09E5410FA85D7}" {
+       IkTarget "LeftArmTarget"
+       Space Model
+       Op "Rotate Around"
+       Amount "0.3"
+       PivotBone "RightArm"
+      }
+     }
+    }
+    AnimSrcNodeBlend "Blend 37249" {
+     EditorPos 4.3 3.1
+     BlendWeight "0"
+     Child0 "Blend T 1"
+     Child1 "Queue 1"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodeIK2Target MujIkTarget {
+     EditorPos 7.238 -5.611
+     Child "Blend 38217"
+     Chains {
+      AnimSrcIkTargetBinding "{5DF099FD82CF9E12}" {
+       IkTarget "LeftHand"
+       IkChain "RightArmProp"
+       LocalSpaceOffset AnimSrcTransformOffset "{60DCB7D6EF79E2A1}" {
+        Position 0 0 0
+        Rotation 0 0 0
+        Pose "Reload.Pne.IKOffset"
+        FromBone "righthandprop"
+        ToBone "lefthand"
+        FromFrame 1
+        ToFrame 1
+        BonesAreInModelSpace 0
+       }
+      }
+     }
+    }
+    AnimSrcNodePose "Pose 41795" {
+     EditorPos 9.438 -1.611
+     Source "Deployment.Pne.Low"
+    }
+    AnimSrcNodeProcTransform "Procedural LeftHand" {
+     EditorPos 7.238 -4.611
+     Child "Blend 38217"
+     Expression "1"
+     Bones {
+      AnimSrcNodeProcTrBoneItem "{5E02A237A1DFC390}" {
+       Bone "LeftHand_IK_Target"
+       Space Pivot
+       Amount "0"
+       PivotBone "LeftHand"
+      }
+      AnimSrcNodeProcTrBoneItem "{5E30981293516400}" {
+       Bone "LeftHand_IK_Target"
+       Space Pivot
+       Op "Reset Translation"
+       PivotIk "RHandIKTarget"
+      }
+      AnimSrcNodeProcTrBoneItem "{5E02A2360D846938}" {
+       Bone "LeftHand_IK_Target"
+       Op Translate
+       Amount "-00.05"
+      }
+      AnimSrcNodeProcTrBoneItem "{5E02A236162049C3}" {
+       Bone "LeftHand_IK_Target"
+       Axis Y
+       Op Translate
+       Amount "-0.07"
+      }
+      AnimSrcNodeProcTrBoneItem "{5E02A23617E37AC0}" {
+       Bone "LeftHand_IK_Target"
+       Axis Z
+       Op Translate
+       Amount "0.07"
+      }
+      AnimSrcNodeProcTrBoneItem "{5E328198BB77F65E}" {
+       Bone "LeftHand_IK_Target"
+       Op Rotate
+       Amount "-0.5"
+      }
+     }
+    }
+    AnimSrcNodeBlend "Blend 38217" {
+     EditorPos 7.238 -3.511
+     BlendWeight "1"
+     Child0 "Buffer Use 17157"
+     Child1 "Pose 41795"
+     IkTargets "Keep Singular From All"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodeBlendT "Blend T 34066" {
+     EditorPos 2.6 -6.5
+     Condition "WeaponDeployed && Stance == 2 && !IsTag(\"TagWeaponReload\") && !IsTag(\"TagFireModeChange\") && !IsTag(\"TagInspectionPose\") && !IsTag(\"TagInspectionTransition\")"
+     Child0 "IdleReloadSTM"
+     Child1 "MujIkTarget"
+     Optimization "Always eval left"
+     IkTargets "Keep Singular From All"
+    }
+    AnimSrcNodeIK2 "IK2 Deployment" {
+     EditorPos 2.7 -8.5
+     Child "Blend T 34066"
+     Weight "int(WeaponDeployed) * int(Stance == 2)"
+     Chains {
+      AnimSrcIkBinding "{5DF099FADD550745}" {
+       IkTarget "LeftHand"
+       IkChain "LeftArm"
+      }
+     }
+     Solver AnimSrcNodeIK2TwoBoneSolver "{5DF099FAD534CA25}" {
+     }
+     Version 1
+    }
+   }
+  }
+ }
+}

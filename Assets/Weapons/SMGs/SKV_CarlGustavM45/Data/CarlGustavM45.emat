@@ -1,0 +1,6 @@
+MatPBRBasic {
+ GlobalLayerBCRMap "{7885143310FF1E35}Assets/Weapons/SMGs/SKV_CarlGustavM45/Textures/CarlGustavM45_DefaultMaterial_BaseColor.edds"
+ GlobalLayerNMOMap "{4C73D68D3004DB7B}Assets/Weapons/SMGs/SKV_CarlGustavM45/Textures/SKV_CarlGustavM45_NMO.edds"
+ BCRMap "{7885143310FF1E35}Assets/Weapons/SMGs/SKV_CarlGustavM45/Textures/CarlGustavM45_DefaultMaterial_BaseColor.edds"
+ NMOMap "{DE556E59C79340AB}Assets/Weapons/SMGs/SKV_CarlGustavM45/Textures/RGB_Alpha.edds"
+}

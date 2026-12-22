@@ -1,0 +1,33 @@
+$animation "" {
+ #version 1.0
+ #fps 30
+ #numFrames 3
+ $node "w_bolt" {
+  $keys t q {
+   $frame 0 {
+    #t 0.001 0.0661996 0.1990664
+    #q 0 0 0 1
+   }
+   $frame 1 {
+    #t 0.001 0.0661996 0.1190664
+   }
+   $frame 2 {
+    #t 0.001 0.0661996 0.1590664
+   }
+   $frame 3 {
+    #t 0.001 0.0661996 0.1990664
+   }
+  }
+ }
+ $node "w_trigger" {
+  $keys q {
+   $frame 0 3 {
+    #q 0.087155743 0 0 0.9961947
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "726_Weapon_Bolt_trigger"
+  #custProp "sourceFile" "SKV_CarlGustavM45.blend"
+ }
+}

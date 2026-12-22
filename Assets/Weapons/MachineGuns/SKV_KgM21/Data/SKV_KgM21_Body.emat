@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{CCB95769A2616EDF}Assets/Weapons/MachineGuns/SKV_KgM21/Textures/SKV_KgM21_Body_BCR.edds"
+ NMOMap "{4AE15843FA0B8FF2}Assets/Weapons/MachineGuns/SKV_KgM21/Textures/SKV_KgM21_Body_NMO.edds"
+}

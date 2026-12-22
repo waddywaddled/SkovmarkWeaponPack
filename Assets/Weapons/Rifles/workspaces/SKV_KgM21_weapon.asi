@@ -1,0 +1,97 @@
+AnimSetInstanceSource "{6B87813A0AD7D1C9}" {
+ Template "{8A6E019F71E1D51C}Assets/Weapons/MachineGuns/workspaces/RPK74.ast"
+ Lines {
+  AnimSetInstanceSource_Line "Reload.Erc.Fire" {
+   Resource "{145880F9A5C1A4DA}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_fire.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Fire" {
+   Resource "{145880F9A5C1A4DA}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_fire.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Idle" {
+   Resource "{CA1A008E2A89B854}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Idle" {
+   Resource "{CA1A008E2A89B854}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Reload_InsertMag" {
+   Resource "{BD2D986E85ED86D0}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_mag_insert.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Reload_InsertMag" {
+   Resource "{BD2D986E85ED86D0}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_mag_insert.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Reload_RemoveMag" {
+   Resource "{454BA480C86FCAA1}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_mag_remove.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Reload_RemoveMag" {
+   Resource "{454BA480C86FCAA1}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_mag_remove.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.ReloadActionBolt" {
+   Resource "{5517E76A24E94E8A}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_bolt_rack.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.ReloadActionBolt" {
+   Resource "{5517E76A24E94E8A}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_bolt_rack.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Trigger" {
+   Resource "{49E9AB5813B380E6}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_trigger.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Trigger" {
+   Resource "{49E9AB5813B380E6}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_trigger.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Safety" {
+   Resource "{CA1A008E2A89B854}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Safety" {
+   Resource "{CA1A008E2A89B854}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Sight" {
+   Resource "{A89E92780A2A5BB6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_erc_sight.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Sight" {
+   Resource "{A89E92780A2A5BB6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_erc_sight.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Switch_Mode_Off" {
+   Resource "{5C7B6747A03642C6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_switch_mode_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Switch_Mode_On" {
+   Resource "{5C7B6747A03642C6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_switch_mode_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Switch_Mode_Off" {
+   Resource "{5C7B6747A03642C6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_switch_mode_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Switch_Mode_On" {
+   Resource "{5C7B6747A03642C6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_switch_mode_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Idle_finger" {
+   Resource "{CA1A008E2A89B854}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Idle_finger" {
+   Resource "{CA1A008E2A89B854}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Finger_trigger_in" {
+   Resource "{CA1A008E2A89B854}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Finger_trigger_out" {
+   Resource "{CA1A008E2A89B854}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Finger_trigger_in" {
+   Resource "{CA1A008E2A89B854}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Finger_trigger_out" {
+   Resource "{CA1A008E2A89B854}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.BoltPose" {
+   Resource "{3D3E1FEF2D0D711F}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_bolt_pose.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.BoltPose" {
+   Resource "{3D3E1FEF2D0D711F}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_bolt_pose.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Bipod" {
+   Resource "{CFEA8F444B591C4A}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_bipod.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Bipod" {
+   Resource "{CFEA8F444B591C4A}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_bipod.anm"
+  }
+ }
+ RBF AnimSetInstanceSourceRBFArray "{6B96D77B825F32DA}" {
+ }
+}

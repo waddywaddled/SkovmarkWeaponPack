@@ -1,0 +1,188 @@
+GenericEntity : "{911D6C8DC7BA2D63}Prefabs/Weapons/Core/Rifle_Base.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponSoundComponent "{5A8685198A9AEEDD}" {
+   Filenames {
+    "{B569B0FEFA8211FE}Sounds/Weapons/Handguns/M9/Weapons_Handguns_M9_Shot.acp" "{1A15B9A1B0C17E1B}Sounds/Weapons/Rifles/AK-74/Weapons_Rifles_AK-74_Handling.acp" "{68E023371FDD3B12}Sounds/Weapons/_SharedData/Drop/Weapons_Drop_Rifle_WoodMetal.acp" "{A84D9F22F2C0D9CE}Sounds/Weapons/_SharedData/PickUp/Weapons_PickUp_Rifle_WoodMetal.acp" "{332983CC95EE1E1E}Sounds/Weapons/_SharedData/Melee/Weapons_Melee_Rifle.acp" "{D8F675F3468362E2}Sounds/Weapons/_SharedData/Weapons_Sights_Actions.acp"
+   }
+  }
+  MeshObject "{CFBAA4B701F95D69}" {
+   Object "{EFC78EF5D6100B81}Assets/Weapons/SMGs/SKV_CarlGustavM45/SKV_CarlGustavM45.xob"
+  }
+  RigidBody "{6AFC20EF863B1E76}" {
+   Mass 3.45
+   SimState None
+   ModelGeometry 1
+  }
+  SCR_MeleeWeaponProperties "{6AFCAC6ADE1EDBE8}" {
+  }
+  SCR_WeaponAttachmentsStorageComponent "{51F080D5CE45A1A2}" {
+   Attributes SCR_ItemAttributeCollection "{51F080D5C64F12C5}" {
+    ItemDisplayName WeaponUIInfo "{5222CB07CFF6712A}" {
+     Name "MP M/56"
+     Description "Carl Gustav m/45 submachine gun, 9x19 mm."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6AFC20A0B26D4F67}" {
+     Weight 3.45
+     SizeSetupStrategy Volume
+     ItemVolume 1200
+     RestingUP Right
+    }
+    ItemAnimationAttributes ItemAnimationAttributes "{5284960E1D29F45C}" {
+     AnimationInstance "{0350283642830782}anims/workspaces/player/player_main_rifle.asi"
+     AnimationIKPose "{C477388F0D946094}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_ik.anm"
+    }
+    CustomAttributes {
+     AimingModifierAttributes "{566C7D15A071B88E}" {
+      DeploymentPoints {
+       PivotPointInfoItem "{E7F19F1BC349508C}" {
+        "Point info" DeploymentPointInfo deploy {
+         PivotID "Scene_Root"
+         Offset 0 0.03 0.29
+        }
+        StabilizationSize 0.05 0.1 0.35
+       }
+      }
+     }
+    }
+   }
+  }
+  SCR_WeaponStatsManagerComponent "{6AFC0935A6BB82C6}" {
+  }
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    SightsComponent "{BB23A637957CFFF8}" {
+     SightsPosition PointInfo "{BB23A63796688E69}" {
+      PivotID "eye"
+      Offset 0 0 0
+     }
+     SightsRanges {
+      SightRangeInfo "{6AFC606E45C3240C}" {
+       Range 0 100
+      }
+      SightRangeInfo "{6AFC606E45C3240D}" {
+       Range 0 200
+      }
+      SightRangeInfo "{6AFC606E45C3240E}" {
+       Range 0 300
+      }
+     }
+     SightsPointFront PointInfo "{6AFC02F254249165}" {
+      Offset 0 0.0832 0.449
+     }
+     SightsPointRear PointInfo "{6AFCC5BBA69D4062}" {
+      Offset 0 0.0832 0.084
+     }
+    }
+    MuzzleComponent "{CA6BE4D6B867541F}" {
+     components {
+      CaseEjectingEffectComponent "{5122AAD190FCA21D}" {
+       ParticleEffect "{C8C0B00F66A2C6D2}Particles/Weapon/Casing_9x19.ptc"
+      }
+      SCR_MuzzleEffectComponent "{C9B3271BB22CDB68}" {
+       ParticleEffect "{1D5B550D90318F2B}Particles/Weapon/Muzzle_M9.ptc"
+       EffectPosition EntitySlotInfo "{C9B3271BB85B5D32}" {
+        PivotID "barrel_muzzle"
+        Offset 0 0 0
+       }
+      }
+     }
+     FireModes {
+      BaseFireMode "{B80A64F4A8EF8333}" : "{A512F292D96BCB9F}Prefabs/Weapons/Core/Configs/FireModes/FireMode_Auto.conf" {
+       RoundsPerMinute 600
+      }
+     }
+     MagazineWell MagazineWellSKV_CarlGustavM45 "{6AFC67AB3976A4AC}" {
+     }
+     DispersionDiameter 0.4
+     DispersionRange 200
+     WeaponAimModifiers {
+      RecoilWeaponAimModifier "{55349E9229B55D9A}" {
+       LinearData RecoilData "{58789524E765774D}" {
+        "Curve X" {
+         0 0.5 0.03 0.58 0.09 0.45 0.2 0.51 1 0.5
+        }
+        "Curve Y" {
+         0 0.5 0.03 0.65 0.09 0.52 0.2 0.5 1 0.5
+        }
+        "Curve Z" {
+         0 0.5 0.012 0.85 0.035 0.98 0.06 0.8 0.085 0.6 0.13 0.52 0.3 0.5 1 0.5
+        }
+        "Curve Magnitudes" 1 1 1
+        "Curve Mins" -0.00075 -0.00135 -0.014
+        "Curve Maxs" 0.00075 0.002 -0.0115
+        "Base Recoil Scale" 3
+       }
+       AngularData RecoilData "{58789524E7CAB55F}" {
+        "Curve X" {
+         0 0.5 0.02 0.44 0.06 0.55 0.12 0.48 0.22 0.5 1 0.5
+        }
+        "Curve Y" {
+         0 0.5 0.04 0.85 0.085 0.95 0.16 0.72 0.27 0.56 0.42 0.5 1 0.5
+        }
+        "Curve Z" {
+         0 0.5 0.035 0.66 0.06 0.8 0.12 0.6 0.25 0.5 1 0.5
+        }
+        "Curve Magnitudes" 1 1 1
+        "Curve Mins" -0.68 0.8 0.63
+        "Curve Maxs" 0.68 0.95 0.63
+       }
+       TurnOffsetData RecoilData "{58789524E0951484}" {
+        "Curve X" {
+         0 0.5 0.03 0.75 0.06 1 0.095 0.72 0.125 0.54 0.16 0.5 1 0.5
+        }
+        "Curve Y" {
+         0 0.5 0.03 0.98 0.1 0.6 0.22 0.5 1 0.5
+        }
+        "Curve Magnitudes" 1 1 0
+        "Curve Mins" -1.2 3 0
+        "Curve Maxs" 1.2 4 0
+        "Base Recoil Scale" 3
+       }
+      }
+     }
+     MagazinePosition InventoryStorageSlot "{B80A64F4C834E9CB}" {
+      PivotID "slot_magazine"
+      ChildPivotID "snap_weapon"
+     }
+     "LEFT HAND TARGET" DeploymentPointInfo lht {
+      PivotID "snap_hand_left"
+      Offset 0 -0.01 -0.08
+     }
+     RIGHT_HAND_TARGET DeploymentPointInfo rht {
+      PivotID "snap_hand_right"
+     }
+     BUTSTOCK_TRANSFORMATION DeploymentPointInfo bt {
+      PivotID "Scene_Root"
+      Offset 0 -0.04 -0.33
+     }
+     MagazineTemplate "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et"
+    }
+    WeaponAnimationComponent "{60B4EA76EB15F6E0}" {
+     AnimGraph "{AA7B31668A813A8E}Assets/Weapons/Rifles/workspaces/aks74u.agr"
+     AnimInstance "{B62B8B7C5B41A430}Assets/Weapons/Rifles/workspaces/SKV_CarlGustavM45_weapon.asi"
+     AlwaysActive 1
+     AnimInjection AnimationAttachmentInfo "{6AFCC154E72FBB67}" {
+      AnimGraph "{AA7B31668A813A8E}Assets/Weapons/Rifles/workspaces/aks74u.agr"
+      AnimInstance "{4D751A4DC340C0DC}Assets/Weapons/Rifles/workspaces/SKV_CarlGustavM45_player.asi"
+      BindingName "Weapon"
+     }
+     BindWithInjection 1
+    }
+   }
+   UIInfo WeaponUIInfo "{CC3BA6A2C42F09F4}" {
+    Name "MP M/56"
+   }
+  }
+  ActionsManagerComponent "{A29AE67FF4D82B0F}" {
+   ActionContexts {
+    UserActionContext "{5A1E58F7B04F9BE5}" {
+     Position PointInfo "{9BBE3BA3A991A87E}" {
+      PivotID "slot_magazine"
+      Offset 0 -0.06 0
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,71 @@
+GenericEntity : "{0040BDB06F3ED0AE}Prefabs/Weapons/Rifles/SKV_Rifle_LAR_Late.et" {
+ coords 1270.469 37.968 2827.956
+}
+GenericEntity : "{21D83950DF36F250}Prefabs/Props/Military/Sandbags/Sandbag_01_long_burlap.et" {
+ coords 1270 38.076 2830
+}
+GenericEntity : "{249D0F45CCDA7699}Prefabs/Weapons/Rifles/SKV_Rifle_LAR_LateF.et" {
+ coords 1274 38.1 2827.5
+}
+GenericEntity : "{31BAE03DDC9F1F88}Prefabs/Weapons/SMGs/SKV_SMG_CarlGustavM45.et" {
+ coords 1272 38.1 2827.5
+}
+GenericEntity : "{33D31C7B4B0568CE}Prefabs/Weapons/MachineGuns/SKV_MG_KgM21.et" {
+ coords 1269.879 37.966 2827.825
+}
+$grp GenericEntity : "{346C2F16577EB914}Prefabs/Weapons/Magazines/SKV_Magazine_9x18_PPK_7rnd.et" {
+ {
+  coords 1275 38.1 2827
+ }
+ {
+  coords 1275.2 38.1 2827
+ }
+}
+GenericEntity : "{3E413771E1834D2F}Prefabs/Weapons/Rifles/M16/Rifle_M16A2.et" {
+ coords 1273 38.1 2827.5
+}
+$grp GenericEntity : "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et" {
+ {
+  coords 1271 38.1 2827
+ }
+ {
+  coords 1271.2 38.1 2827
+ }
+ {
+  coords 1270 38.1 2827
+ }
+ {
+  coords 1270.2 38.1 2827
+ }
+}
+GenericEntity : "{60CB5DA2D6B53E09}Prefabs/Weapons/Handguns/SKV_Handgun_PPK.et" {
+ coords 1275 38.1 2827.5
+}
+SCR_DestructibleEntity : "{60E5729BEA18F875}Prefabs/Structures/Walls/Concrete/ConcreteWall_01/ConcreteWall_01_3m.et" {
+ coords 1279 38.076 2830
+}
+GenericEntity : "{BE16EE8FAA315FE2}Prefabs/Props/Military/Sandbags/Sandbag_01_long_high_burlap.et" {
+ coords 1274 38.076 2830
+}
+$grp GenericEntity : "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" {
+ {
+  coords 1272 38.1 2827
+ }
+ {
+  coords 1272.2 38.1 2827
+ }
+}
+$grp GenericEntity : "{F7F50B1D3D16F8B8}Prefabs/Weapons/Grenades/SKV_Grenade_01.et" {
+ {
+  coords 1270.526 37.993 2826.938
+  angles 0.666 41.927 0
+ }
+ {
+  coords 1270.704 37.992 2826.868
+  angles 0.666 41.927 0
+ }
+ {
+  coords 1270.526 37.99 2826.75
+  angles 0.666 41.927 0
+ }
+}

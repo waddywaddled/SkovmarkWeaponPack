@@ -1,0 +1,24 @@
+GenericEntity : "{E8F00BF730225B00}Prefabs/Weapons/Grenades/Grenade_M67.et" {
+ ID "505A10C4AB4B4AF3"
+ components {
+  SKV_WeaponItemInventoryComponent "{51FAA3E3CF6F087A}" {
+   Attributes SCR_ItemAttributeCollection "{51FAA3E3C2D19BD4}" {
+    ItemDisplayName WeaponUIInfo "{56CA88CA3C5E4779}" {
+     Name "HGR M/60"
+     Description "Skovmark army fragmentation hand grenade."
+    }
+   }
+  }
+  MeshObject "{51EC93F29BA5F234}" {
+   Object "{190E40699BC0E192}Assets/Weapons/Grenades/SKV_Grenade_01/SKV_Grenade_01.xob"
+  }
+  SCR_WeaponAttachmentsStorageComponent "{5260C44722CA8E32}" {
+   Attributes SCR_ItemAttributeCollection "{5260C44720803F69}" {
+    ItemDisplayName WeaponUIInfo "{5270B21D390090DC}" {
+     Name "HGR M/60"
+     Description "Skovmark army fragmentation hand grenade."
+    }
+   }
+  }
+ }
+}

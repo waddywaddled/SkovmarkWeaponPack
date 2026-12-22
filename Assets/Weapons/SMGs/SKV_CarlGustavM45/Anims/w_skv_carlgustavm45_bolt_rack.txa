@@ -1,0 +1,60 @@
+$animation "" {
+ #version 1.0
+ #fps 30
+ #numFrames 36
+ $node "w_bolt" {
+  $keys t q {
+   $frame 0 18 {
+    #t 0.001 0.0661996 0.1990664
+    #q 0 0 0 1
+   }
+   $frame 19 {
+    #t 0.001 0.0661996 0.1830664
+   }
+   $frame 20 {
+    #t 0.001 0.0661996 0.1540664
+   }
+   $frame 21 {
+    #t 0.001 0.0661996 0.1290664
+   }
+   $frame 22 {
+    #t 0.001 0.0661996 0.1200664
+   }
+   $frame 23 {
+    #t 0.001 0.0661996 0.1190664
+   }
+   $frame 24 {
+    #t 0.001 0.0661996 0.1190664
+   }
+   $frame 25 {
+    #t 0.001 0.0661996 0.1270664
+   }
+   $frame 26 {
+    #t 0.001 0.0661996 0.1410664
+   }
+   $frame 27 {
+    #t 0.001 0.0661996 0.1590664
+   }
+   $frame 28 {
+    #t 0.001 0.0661996 0.1790664
+   }
+   $frame 29 {
+    #t 0.001 0.0661996 0.1930664
+   }
+   $frame 30 36 {
+    #t 0.001 0.0661996 0.1990664
+   }
+  }
+ }
+ $events {
+  #event 0 "Weapon_EnableFire" "" -1 0 "" 0
+  #event 0 "BlendIn" "" -1 0 "" 0
+  #event 17 "Sound" "SOUND_RELOAD_BOLT_PULL" 3 0 "" 1
+  #event 18 "Weapon_Rack_Bolt" "" -1 0 "" 0
+  #event 27 "Sound" "SOUND_RELOAD_BOLT_RELEASE" 4 0 "" 1
+ }
+ $custProps {
+  #custProp "profile" "740_Rifle_Bolt_Rack"
+  #custProp "sourceFile" "SKV_CarlGustavM45.blend"
+ }
+}

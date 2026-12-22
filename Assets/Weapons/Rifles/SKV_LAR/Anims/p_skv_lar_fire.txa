@@ -1,0 +1,103 @@
+$animation "" {
+ #version 1.0
+ #fps 30
+ #numFrames 3
+ $node "RightHandIndex1" {
+  $keys q {
+   $frame 0 {
+    #q -0.00049807067 -0.10830472 0.07434196 0.99133402
+   }
+   $frame 1 {
+    #q -0.00049807067 -0.10830472 0.07434196 0.99133402
+   }
+   $frame 2 {
+    #q -0.00049807067 -0.10830472 0.07434196 0.99133402
+   }
+   $frame 3 {
+    #q -0.00049807067 -0.10830472 0.07434196 0.99133402
+   }
+  }
+  $node "RightHandIndex2" {
+   $keys q {
+    $frame 0 {
+     #q -0.021229712 0.0048729065 -0.00094962475 0.9997623
+    }
+    $frame 1 {
+     #q -0.021229712 0.0048729065 -0.00094962475 0.9997623
+    }
+    $frame 2 {
+     #q -0.021229712 0.0048729065 -0.00094962475 0.9997623
+    }
+    $frame 3 {
+     #q -0.021229712 0.0048729065 -0.00094962475 0.9997623
+    }
+   }
+   $node "RightHandIndex3" {
+    $keys q {
+     $frame 0 {
+      #q -0.54243118 0.18016373 0.10667109 0.81359845
+     }
+     $frame 1 {
+      #q -0.54243118 0.18016373 0.10667109 0.81359845
+     }
+     $frame 2 {
+      #q -0.54243118 0.18016373 0.10667109 0.81359845
+     }
+     $frame 3 {
+      #q -0.54243118 0.18016373 0.10667109 0.81359845
+     }
+    }
+    $node "RightHandIndex4" {
+     $keys q {
+      $frame 0 {
+       #q -0.2188973 -0.0020137697 -0.0083768619 0.97570986
+      }
+      $frame 1 {
+       #q -0.2188973 -0.0020137697 -0.0083768619 0.97570986
+      }
+      $frame 2 {
+       #q -0.2188973 -0.0020137697 -0.0083768619 0.97570986
+      }
+      $frame 3 {
+       #q -0.2188973 -0.0020137697 -0.0083768619 0.97570986
+      }
+     }
+    }
+   }
+  }
+ }
+ $events {
+  #event 1 "Weapon_TriggerPulled" "AnimSrcEventGeneric \"{BCB5B517F4A50B09}\" {
+ Name \"Weapon_TriggerPulled\"
+ Comment \"\"
+ MainPathOnly 0
+ UserString \"\"
+ UserInt -1
+}" 0 0 "" 0
+  #event 2 "LoopIn" "AnimSrcEventGeneric \"{2CF258FCBE25B74C}\" {
+ Name \"LoopIn\"
+ Comment \"\"
+ MainPathOnly 0
+ UserString \"\"
+ UserInt -1
+}" 0 0 "" 0
+  #event 3 "Weapon_TriggerReleased" "AnimSrcEventGeneric \"{FFB52DEC0BCE4F52}\" {
+ Name \"Weapon_TriggerReleased\"
+ Comment \"\"
+ MainPathOnly 0
+ UserString \"\"
+ UserInt -1
+}" 0 0 "" 0
+  #event 3 "LoopOut" "AnimSrcEventGeneric \"{EBA5513BE9D0DF14}\" {
+ Name \"LoopOut\"
+ Comment \"\"
+ MainPathOnly 0
+ UserString \"\"
+ UserInt -1
+}" 0 0 "" 0
+ }
+ $custProps {
+  #custProp "profile" "401_RIndexABS"
+  #custProp "sourceFile" "SKV_LAR_Animations.blend"
+ }
+}

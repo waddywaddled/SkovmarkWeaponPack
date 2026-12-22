@@ -1,0 +1,91 @@
+AnimSetInstanceSource "{60F4FE1DED47EF18}" {
+ Template "{B8895766BD44EE7D}Assets/Weapons/Rifles/workspaces/aks74u.ast"
+ Lines {
+  AnimSetInstanceSource_Line "Reload.Erc.Fire" {
+   Resource "{AA14B3BBC2ED612C}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_fire.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Fire" {
+   Resource "{AA14B3BBC2ED612C}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_fire.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Idle" {
+   Resource "{745633CC4DA57DA2}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Idle" {
+   Resource "{745633CC4DA57DA2}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Reload_InsertMag" {
+   Resource "{B2AF5F6702BD2CA1}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_mag_insert.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Reload_InsertMag" {
+   Resource "{B2AF5F6702BD2CA1}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_mag_insert.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Reload_RemoveMag" {
+   Resource "{4AC963894F3F60D0}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_mag_remove.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Reload_RemoveMag" {
+   Resource "{4AC963894F3F60D0}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_mag_remove.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.ReloadActionBolt" {
+   Resource "{94766AAB1350AA43}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_bolt_rack.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.ReloadActionBolt" {
+   Resource "{94766AAB1350AA43}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_bolt_rack.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Trigger" {
+   Resource "{BD3402EDB5724A5D}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_trigger.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Trigger" {
+   Resource "{BD3402EDB5724A5D}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_trigger.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Safety" {
+   Resource "{745633CC4DA57DA2}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Safety" {
+   Resource "{745633CC4DA57DA2}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Sight" {
+   Resource "{A89E92780A2A5BB6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_erc_sight.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Sight" {
+   Resource "{A89E92780A2A5BB6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_erc_sight.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Switch_Mode_Off" {
+   Resource "{5C7B6747A03642C6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_switch_mode_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Switch_Mode_On" {
+   Resource "{5C7B6747A03642C6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_switch_mode_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Switch_Mode_Off" {
+   Resource "{5C7B6747A03642C6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_switch_mode_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Switch_Mode_On" {
+   Resource "{5C7B6747A03642C6}Assets/Weapons/Rifles/AKS74U/anims/anm/w_rfl_aks74u_switch_mode_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Idle_finger" {
+   Resource "{745633CC4DA57DA2}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Idle_finger" {
+   Resource "{745633CC4DA57DA2}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Finger_trigger_in" {
+   Resource "{745633CC4DA57DA2}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Finger_trigger_out" {
+   Resource "{745633CC4DA57DA2}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Finger_trigger_in" {
+   Resource "{745633CC4DA57DA2}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Finger_trigger_out" {
+   Resource "{745633CC4DA57DA2}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.BoltPose" {
+   Resource "{FC5F922E1AB495D6}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_bolt_pose.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.BoltPose" {
+   Resource "{FC5F922E1AB495D6}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_bolt_pose.anm"
+  }
+ }
+ RBF AnimSetInstanceSourceRBFArray "{60F4FE1DEDB0AA03}" {
+ }
+}

@@ -1,0 +1,35 @@
+$animation "" {
+ #version 2
+ #fps 30
+ #numFrames 5
+ $node "w_slide" {
+  $keys t {
+   $frame 0 1 {
+    #t -0 0.0348784 0.0097715
+   }
+   $frame 2 {
+    #t 0 0.0348784 -0.0076542
+   }
+   $frame 3 {
+    #t 0 0.0348784 -0.0168761
+   }
+   $frame 4 {
+    #t 0 0.0348784 -0.0014804
+   }
+   $frame 5 {
+   }
+  }
+  $node "w_trigger" {
+   $keys t q {
+    $frame 0 5 {
+     #t -0 0.0197285 0.0431448
+     #q 0.57061109 -0 0 0.82122042
+    }
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "735_Pistol_SlideTrigger"
+  #custProp "sourceFile" "Testing.blend"
+ }
+}

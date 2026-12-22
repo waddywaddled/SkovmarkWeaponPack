@@ -1,0 +1,29 @@
+Projectile : "{32E12D322E107F1C}Prefabs/Weapons/Ammo/Ammo_Rocket_PG7VM.et" {
+ ID "DA5C6308000CDEF2"
+ components {
+  InventoryItemComponent "{526E87778842822F}" {
+   Attributes SCR_ItemAttributeCollection "{526E87778ACB229F}" {
+    ItemDisplayName UIInfo "{526E8777859BAACF}" {
+     Name "Panzerfaust 44 rocket"
+     Description "HEAT rocket for the Panzerfaust 44."
+    }
+   }
+  }
+  MagazineComponent "{50F6614BB5D5B0A8}" {
+   MagazineWell MagazineWellSKV_PZF44 "{529E88841E9EDF81}" {
+   }
+   UIInfo MagazineUIInfo "{560AE4EBFA0176D4}" {
+    Name "Panzerfaust 44 rocket"
+    Description "HEAT rocket for the Panzerfaust 44."
+    m_sAmmoCaliber "67 mm"
+    m_sAmmoType "PzF 44 HEAT"
+   }
+   ItemModel "{0009CBC37BF3D3BD}Assets/Weapons/Launchers/SKV_PZF44/SKV_PZF44_Rocket.xob"
+  }
+  MeshObject "{851AA4A2AE0A56BF}" {
+   Object "{0009CBC37BF3D3BD}Assets/Weapons/Launchers/SKV_PZF44/SKV_PZF44_Rocket.xob"
+  }
+ }
+ ProjectileModel "{0009CBC37BF3D3BD}Assets/Weapons/Launchers/SKV_PZF44/SKV_PZF44_Rocket.xob"
+ CartridgeModel "{0009CBC37BF3D3BD}Assets/Weapons/Launchers/SKV_PZF44/SKV_PZF44_Rocket.xob"
+}

@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{B463CD6FC8538F50}Assets/Weapons/Grenades/SKV_Grenade_01/Textures/SKV_Grenade_01_Fasteners_BCR.edds"
+ NMOMap "{9BDC7B34B4B23E84}Assets/Weapons/Grenades/SKV_Grenade_01/Textures/SKV_Grenade_01_Fasteners_NMO.edds"
+}

@@ -1,0 +1,41 @@
+GenericEntity : "{F9E1A46E3ABA116F}Prefabs/Weapons/Core/Magazine_Base.et" {
+ ID "CA6BE4D6BB2D1077"
+ components {
+  SKV_MagazineInventoryComponent "{51EED12B803954CC}" {
+   Attributes SCR_ItemAttributeCollection "{51EED12B86960275}" {
+    ItemDisplayName UIInfo "{51FEE38527BFEA5B}" {
+     Name "Mag M/63 - 7,62x51 (20rnd)"
+     Description "20-round 7.62x51 mm magazine for the GV M/63-68, GV M/63-68 F (Madsen LAR) and the MG M/59."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6AFC591F63D1BE2A}" {
+     Weight 0.36
+     SizeSetupStrategy Manual
+     ItemDimensions 10 10 10
+     ItemVolume 350
+     RestingUP Left
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{30A87B55AE4A004A}" {
+      CameraPreset Left
+      CameraOrbitAngles -25 25 0
+      CameraDistanceToItem 0.9
+      FOV 10
+     }
+    }
+   }
+   WbPlacementFromAttributes 0
+   WeightPerAmmo 0.024
+  }
+  MagazineComponent "{CA6BE4D6B4DAFD69}" {
+   MagazineWell MagazineWellSKV_LAR "{6AFC693C06951662}" {
+   }
+   AmmoConfig "{533A763E304771D9}Configs/Weapons/Ammo/Ammo_762x51.conf"
+   AmmoMapping {
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   }
+  }
+  MeshObject "{CA6BE4D6A23F8EF0}" {
+   Object "{35ADE9607781C780}Assets/Weapons/Rifles/SKV_LAR/SKV_LAR_Magazine.xob"
+  }
+ }
+}
