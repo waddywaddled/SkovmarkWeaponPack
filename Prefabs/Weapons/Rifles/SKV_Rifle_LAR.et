@@ -159,8 +159,8 @@ GenericEntity : "{911D6C8DC7BA2D63}Prefabs/Weapons/Core/Rifle_Base.et" {
       ChildPivotID "snap_weapon"
      }
      "LEFT HAND TARGET" DeploymentPointInfo lht {
-      PivotID "snap_hand_left"
-      Offset 0 -0.02 -0.12
+      PivotID "slot_magazine"
+      Offset 0 0 0
      }
      RIGHT_HAND_TARGET DeploymentPointInfo rht {
       PivotID "snap_hand_right"
