@@ -15,6 +15,16 @@ GenericEntity : "{E5E9DBBF3BFB88C5}Prefabs/Weapons/Attachments/Optics/Optic_PGO7
     }
    }
   }
+  ActionsManagerComponent "{5284E0EFF569AD07}" {
+   ActionContexts {
+    UserActionContext "{5284E0EFF4E818E9}" {
+     Position PointInfo "{5284E0EFC526E6F0}" {
+      Offset -0.019 0.017 -0.033
+     }
+     Radius 0.06
+    }
+   }
+  }
   MeshObject "{5D0CC83435B55858}" {
    Object "{AD25301A19E6100A}Assets/Weapons/Launchers/SKV_PZF44/SKV_PZF44_Scope.xob"
   }

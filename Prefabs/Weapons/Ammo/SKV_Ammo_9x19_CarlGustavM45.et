@@ -1,0 +1,8 @@
+Projectile : "{9D290AA75ADA4618}Prefabs/Weapons/Ammo/Ammo_9x19_Ball_M882.et" {
+ ID "50C51A262E8B9A04"
+ components {
+  ShellMoveComponent "{851AA4A2AE0A5691}" {
+   MushroomingDamageMultiplier 0.85
+  }
+ }
+}

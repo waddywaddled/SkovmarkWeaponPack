@@ -90,10 +90,17 @@ GenericEntity : "{7A82FE978603F137}Prefabs/Weapons/Launchers/RPG7/Launcher_RPG7.
   }
   ActionsManagerComponent "{A29AE67FF4D82B0F}" {
    ActionContexts {
+    UserActionContext "{5A1E58F7AED270D4}" {
+     Position PointInfo "{5A8889C49EAEE82F}" {
+      PivotID "w_fire_mode"
+      Offset -0.003 0 0.009
+     }
+     Radius 0.05
+    }
     UserActionContext "{5A1E58F7B04F9BE5}" {
      Position PointInfo "{5A586B1A8D41248A}" {
       PivotID "slot_magazine"
-      Offset 0 0 0.15
+      Offset 0.001 -0.016 -0.09
      }
     }
     UserActionContext "{61FECC67B4FE8E4E}" {

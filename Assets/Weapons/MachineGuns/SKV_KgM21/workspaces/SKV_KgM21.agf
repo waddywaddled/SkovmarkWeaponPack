@@ -1015,7 +1015,7 @@ AnimSrcGraphFile {
        FromState "Reload"
        ToState "BufferPass6"
        Duration "0.3"
-       Condition "(RemainingTimeLess(0.5) ||GetCommandI(CMD_Weapon_Reload) == -2) &&  WeaponInspectionState != 0"
+       Condition "(RemainingTimeLess(0.3) ||GetCommandI(CMD_Weapon_Reload) == -2) &&  WeaponInspectionState != 0"
        BlendFn "S"
        PostEval 1
       }

@@ -29,6 +29,12 @@ GenericEntity : "{F9E1A46E3ABA116F}Prefabs/Weapons/Core/Magazine_Base.et" {
   MagazineComponent "{CA6BE4D6B4DAFD69}" {
    MagazineWell MagazineWellSKV_LAR "{6AFC693C06951662}" {
    }
+   UIInfo MagazineUIInfo "{57126733AA401586}" {
+    Name "Mag M/63 - 7,62x51 (20rnd)"
+    Description "20-round 7.62x51 mm magazine for the GV M/63-68, GV M/63-68 F (Madsen LAR) and the MG M/59."
+    m_sAmmoCaliber "#AR-AmmunitionID_762x51mm"
+   }
+   MaxAmmo 20
    AmmoConfig "{533A763E304771D9}Configs/Weapons/Ammo/Ammo_762x51.conf"
    AmmoMapping {
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

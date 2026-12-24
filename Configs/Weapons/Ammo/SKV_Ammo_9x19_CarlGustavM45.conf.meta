@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{7A41C95F68E2D073}Configs/Weapons/Ammo/SKV_Ammo_9x19_CarlGustavM45.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}

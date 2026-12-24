@@ -20,5 +20,12 @@ GenericEntity : "{E8F00BF730225B00}Prefabs/Weapons/Grenades/Grenade_M67.et" {
     }
    }
   }
+  WeaponComponent "{6D23670EA18BF513}" {
+   UIInfo GrenadeUIInfo "{172367262E10E042}" {
+    Name "HGR M/60"
+    Description "Skovmark army fragmentation hand grenade."
+    m_sAmmoType "HGR M/60"
+   }
+  }
  }
 }

@@ -176,6 +176,12 @@ GenericEntity : "{911D6C8DC7BA2D63}Prefabs/Weapons/Core/Rifle_Base.et" {
   }
   ActionsManagerComponent "{A29AE67FF4D82B0F}" {
    ActionContexts {
+    UserActionContext "{5A1E58F7AED270D4}" {
+     Position PointInfo "{4C1D7A92E1A6D8B7}" {
+      Offset -0.014 0.0195 -0.012
+     }
+     Radius 0.05
+    }
     UserActionContext "{5A1E58F7B04F9BE5}" {
      Position PointInfo "{9BBE3BA3A991A87E}" {
       PivotID "slot_magazine"

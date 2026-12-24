@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{7A41C95E3D08B612}Prefabs/Weapons/Ammo/SKV_Ammo_9x19_CarlGustavM45.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

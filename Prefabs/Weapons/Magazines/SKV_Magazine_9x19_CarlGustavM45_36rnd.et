@@ -33,7 +33,13 @@ GenericEntity : "{F9E1A46E3ABA116F}Prefabs/Weapons/Core/Magazine_Base.et" {
   MagazineComponent "{CA6BE4D6B4DAFD69}" {
    MagazineWell MagazineWellSKV_CarlGustavM45 "{6AFC693C06951662}" {
    }
-   AmmoConfig "{BC69F995CEEF2196}Configs/Weapons/Ammo/Ammo_9x19.conf"
+   UIInfo MagazineUIInfo "{57126733AA401586}" {
+    Name "Mag M/56 - 9x19 (36rnd)"
+    Description "36-round 9x19 mm magazine for the MP M/56."
+    m_sAmmoCaliber "#AR-AmmunitionID_9x19mm"
+   }
+   MaxAmmo 36
+   AmmoConfig "{7A41C95F68E2D073}Configs/Weapons/Ammo/SKV_Ammo_9x19_CarlGustavM45.conf"
    AmmoMapping {
     0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
    }
