@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{A2A93D7B62E0AC09}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_ik_nomag.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_CarlGustavM45_HandPose_installed.blend"
+   SourceProfile "501_IK"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

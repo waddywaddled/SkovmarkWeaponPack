@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{F5C9880FACFC77E6}Assets/Weapons/Launchers/SKV_PZF44/Anims/w_skv_pzf44_fire.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_PZF44_v7.blend"
+   SourceProfile "721_Weapon_Trigger"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

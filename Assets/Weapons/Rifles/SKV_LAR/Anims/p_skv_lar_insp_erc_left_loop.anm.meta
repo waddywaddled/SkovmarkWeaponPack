@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{3BB840059E518EC8}Assets/Weapons/Rifles/SKV_LAR/Anims/p_skv_lar_insp_erc_left_loop.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_LAR_Animations.blend"
+   SourceProfile "240_UpperbodyADD_HeadADD_ArmsABS"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

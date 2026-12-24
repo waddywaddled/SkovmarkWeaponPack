@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{523E3BE2CD3A1EF9}Sounds/Weapons/MachineGuns/SKV_KgM21/SKV_KgM21_Bipod.acp"
+ Configurations {
+  AudioProjectResourceClass PC {
+  }
+  AudioProjectResourceClass XBOX_ONE : PC {
+  }
+  AudioProjectResourceClass XBOX_SERIES : PC {
+  }
+  AudioProjectResourceClass PS4 : PC {
+  }
+  AudioProjectResourceClass PS5 : PC {
+  }
+  AudioProjectResourceClass HEADLESS : PC {
+  }
+ }
+}

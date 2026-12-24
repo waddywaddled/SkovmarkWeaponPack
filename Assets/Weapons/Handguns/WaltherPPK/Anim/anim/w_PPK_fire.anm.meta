@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{1A9DCFB3C25D4B56}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_PPK_fire.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "Testing.blend"
+   SourceProfile "735_Pistol_SlideTrigger"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

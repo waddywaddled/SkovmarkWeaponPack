@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{A76762D0397AF3BA}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_left_out.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_CarlGustavM45_Animations_MealsRevised_fixed.blend"
+   SourceProfile "101_FullBodyABS"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

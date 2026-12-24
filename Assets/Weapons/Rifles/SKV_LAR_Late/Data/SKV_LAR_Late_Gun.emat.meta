@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{00A0F47C2755B92A}Assets/Weapons/Rifles/SKV_LAR_Late/Data/SKV_LAR_Late_Gun.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{0E22EA54FA42DA20}Assets/Weapons/Launchers/SKV_PZF44/Data/SKV_PZF44_rocket2.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

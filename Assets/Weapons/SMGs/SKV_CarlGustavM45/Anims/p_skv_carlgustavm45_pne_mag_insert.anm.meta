@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{2647CCCA84EAD4A0}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_pne_mag_insert.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_CarlGustavM45_Anims.blend"
+   SourceProfile "252_UpperbodyADD_ArmsABS"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

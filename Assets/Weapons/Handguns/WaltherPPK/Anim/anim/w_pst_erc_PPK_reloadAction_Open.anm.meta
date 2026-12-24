@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{E2782FDE12F99FC9}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/w_pst_erc_PPK_reloadAction_Open.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "Testing.blend"
+   SourceProfile "733_Pistol_SlideHammerReleaseTrigger"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

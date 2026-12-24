@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{C2D473701F3480A5}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_idle.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_KgM21_Animations_fixed.blend"
+   SourceProfile "502_IK_RightHand"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

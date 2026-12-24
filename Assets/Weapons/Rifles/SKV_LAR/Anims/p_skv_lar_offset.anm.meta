@@ -1,0 +1,18 @@
+MetaFileClass {
+ Name "{3C0C4683AA270AE6}Assets/Weapons/Rifles/SKV_LAR/Anims/p_skv_lar_offset.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceProfile "101_FullBodyABS"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

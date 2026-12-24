@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{1D5744E9F159E937}Assets/Weapons/Rifles/SKV_LAR/Anims/p_skv_lar_ik.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_LAR_Animations.blend"
+   SourceProfile "501_IK"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

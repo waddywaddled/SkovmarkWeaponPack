@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{BFEA9F9003242D68}Assets/Weapons/Grenades/SKV_Grenade_01/Data/SKV_Grenade_01_Fasteners.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

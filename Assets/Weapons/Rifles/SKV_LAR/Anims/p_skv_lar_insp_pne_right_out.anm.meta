@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{D7EAD808D70C2FEE}Assets/Weapons/Rifles/SKV_LAR/Anims/p_skv_lar_insp_pne_right_out.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_LAR_Animations.blend"
+   SourceProfile "101_FullBodyABS"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

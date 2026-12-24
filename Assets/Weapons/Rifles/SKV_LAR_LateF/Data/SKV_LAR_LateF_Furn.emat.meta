@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6874548F4559CEDF}Assets/Weapons/Rifles/SKV_LAR_LateF/Data/SKV_LAR_LateF_Furn.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

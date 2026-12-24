@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{CE1D256BC2AE3D92}Assets/Weapons/SMGs/SKV_CarlGustavM45/Data/CarlGustavM45.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

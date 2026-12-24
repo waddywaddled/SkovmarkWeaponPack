@@ -1,0 +1,18 @@
+MetaFileClass {
+ Name "{C4F0E7DE2131D960}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_offset.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceProfile "101_FullBodyABS"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

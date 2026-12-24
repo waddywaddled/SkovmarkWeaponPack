@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{A35D93138E597399}Assets/Weapons/MachineGuns/SKV_KgM21/workspaces/SKV_KgM21.agr"
+ Configurations {
+  AnimGraphResourceClass PC {
+  }
+  AnimGraphResourceClass XBOX_ONE : PC {
+  }
+  AnimGraphResourceClass XBOX_SERIES : PC {
+  }
+  AnimGraphResourceClass PS4 : PC {
+  }
+  AnimGraphResourceClass PS5 : PC {
+  }
+  AnimGraphResourceClass HEADLESS : PC {
+  }
+ }
+}

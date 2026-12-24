@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{745633CC4DA57DA2}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_idle.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_CarlGustavM45.blend"
+   SourceProfile "701_Rifle_Idle"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

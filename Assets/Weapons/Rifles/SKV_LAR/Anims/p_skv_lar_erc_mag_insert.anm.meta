@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{10470D855E18C51F}Assets/Weapons/Rifles/SKV_LAR/Anims/p_skv_lar_erc_mag_insert.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_LAR.blend"
+   SourceProfile "252_UpperbodyADD_ArmsABS"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

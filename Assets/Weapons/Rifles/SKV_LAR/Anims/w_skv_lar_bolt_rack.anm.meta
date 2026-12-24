@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{5CF46A66D2069495}Assets/Weapons/Rifles/SKV_LAR/Anims/w_skv_lar_bolt_rack.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_LAR.blend"
+   SourceProfile "740_Rifle_Bolt_Rack"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

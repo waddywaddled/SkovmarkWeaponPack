@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{9FEF6F2C085B4CD0}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/p_skv_ppk_trigger_finger_pose.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "ppk_sup1.blend"
+   SourceProfile "502_IK_RightHand"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

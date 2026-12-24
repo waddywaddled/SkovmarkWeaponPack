@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{9561358693E7B9F5}Assets/Weapons/Handguns/WaltherPPK/Anim/anim/p_skv_ppk_finger401_out.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "ppk_sup1.blend"
+   SourceProfile "401_RIndexABS"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

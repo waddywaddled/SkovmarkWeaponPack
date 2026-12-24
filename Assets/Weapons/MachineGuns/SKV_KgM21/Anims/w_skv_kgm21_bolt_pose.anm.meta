@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{3D3E1FEF2D0D711F}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_bolt_pose.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_KgM21.blend"
+   SourceProfile "703_Rifle_Bolt"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

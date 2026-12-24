@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{3BED3528C83331EC}Assets/Weapons/Grenades/SKV_Grenade_01/Data/SKV_Grenade_01_OliveEnamel.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

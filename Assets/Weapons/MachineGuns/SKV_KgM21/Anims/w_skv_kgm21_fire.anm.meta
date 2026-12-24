@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{145880F9A5C1A4DA}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/w_skv_kgm21_fire.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_KgM21.blend"
+   SourceProfile "702_Rifle_Fire"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

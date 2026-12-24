@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{67025722B2BCA2EE}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_left_loop.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_KgM21_Animations_inspection.blend"
+   SourceProfile "240_UpperbodyADD_HeadADD_ArmsABS"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

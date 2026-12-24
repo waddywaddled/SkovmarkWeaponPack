@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{B9772DEF5261E23E}Assets/Weapons/MachineGuns/SKV_KgM21/Data/SKV_KgM21_Sights.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

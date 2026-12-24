@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{4AC963894F3F60D0}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_mag_remove.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_CarlGustavM45_Anims.blend"
+   SourceProfile "999_Empty"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

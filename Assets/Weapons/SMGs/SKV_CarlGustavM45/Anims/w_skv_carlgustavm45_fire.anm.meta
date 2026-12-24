@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{AA14B3BBC2ED612C}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/w_skv_carlgustavm45_fire.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_CarlGustavM45.blend"
+   SourceProfile "726_Weapon_Bolt_trigger"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}
