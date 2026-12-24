@@ -86,148 +86,148 @@ AnimSetInstanceSource "{60F4FE1DED47F4D9}" {
    Resource "{303C4B9C0CE9AE03}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_offset.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Cro.LeftInspectionIn" {
-   Resource "{6C95EE09DC627AFC}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_left_in_ras.anm"
+   Resource "{FA7B96797446DD19}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_cro_left_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.CroRas.LeftInspectionIn" {
-   Resource "{6C95EE09DC627AFC}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_left_in_ras.anm"
+   Resource "{FA7B96797446DD19}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_cro_left_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Cro.LeftInspectionLoop" {
-   Resource "{A32EC3E007893C7A}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_left_loop.anm"
+   Resource "{1A40AF3FDD2C6FD8}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_cro_left_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.CroRas.LeftInspectionLoop" {
-   Resource "{A32EC3E007893C7A}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_left_loop.anm"
+   Resource "{1A40AF3FDD2C6FD8}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_cro_left_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Cro.LeftInspectionOut" {
-   Resource "{2ED1A6D96EB84DB8}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_left_out_ras.anm"
+   Resource "{EAC2E703FC516845}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_cro_left_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.CroRas.LeftInspectionOut" {
-   Resource "{2ED1A6D96EB84DB8}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_left_out_ras.anm"
+   Resource "{EAC2E703FC516845}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_cro_left_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Cro.Left2Right" {
-   Resource "{855904BEF9FA388C}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_left_to_right.anm"
+   Resource "{06CC2060BE9B5C7B}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_cro_left_to_right.anm"
   }
   AnimSetInstanceSource_Line "Inspection.CroRas.Left2Right" {
-   Resource "{855904BEF9FA388C}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_left_to_right.anm"
+   Resource "{06CC2060BE9B5C7B}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_cro_left_to_right.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Cro.Right2Left" {
-   Resource "{B469CF77CEB915D9}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_right_to_left.anm"
+   Resource "{E331BFBB5573A017}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_cro_right_to_left.anm"
   }
   AnimSetInstanceSource_Line "Inspection.CroRas.Right2Left" {
-   Resource "{B469CF77CEB915D9}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_right_to_left.anm"
+   Resource "{E331BFBB5573A017}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_cro_right_to_left.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Erc.LeftInspectionIn" {
-   Resource "{BF5C85780096563E}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_left_in_ras.anm"
+   Resource "{D890AAD9441562D8}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_erc_left_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.ErcRas.LeftInspectionIn" {
-   Resource "{BF5C85780096563E}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_left_in_ras.anm"
+   Resource "{D890AAD9441562D8}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_erc_left_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Erc.LeftInspectionLoop" {
-   Resource "{89EC5B7C9B0857BF}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_left_loop.anm"
+   Resource "{5E9A8D12BD99EC70}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_erc_left_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.ErcRas.LeftInspectionLoop" {
-   Resource "{89EC5B7C9B0857BF}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_left_loop.anm"
+   Resource "{5E9A8D12BD99EC70}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_erc_left_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Erc.LeftInspectionOut" {
-   Resource "{6A696A1367150400}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_left_out_ras.anm"
+   Resource "{AA7C6FE7726B2D5F}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_erc_left_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.ErcRas.LeftInspectionOut" {
-   Resource "{6A696A1367150400}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_left_out_ras.anm"
+   Resource "{AA7C6FE7726B2D5F}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_erc_left_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Erc.Left2Right" {
-   Resource "{AEA3AAE7B09D4D7C}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_left_to_right.anm"
+   Resource "{AD5ADA50EA06C195}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_erc_left_to_right.anm"
   }
   AnimSetInstanceSource_Line "Inspection.ErcRas.Left2Right" {
-   Resource "{AEA3AAE7B09D4D7C}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_left_to_right.anm"
+   Resource "{AD5ADA50EA06C195}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_erc_left_to_right.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Erc.Right2Left" {
-   Resource "{9F93612E87DE6029}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_right_to_left.anm"
+   Resource "{37112C0ACFD5B7E7}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_erc_right_to_left.anm"
   }
   AnimSetInstanceSource_Line "Inspection.ErcRas.Right2Left" {
-   Resource "{9F93612E87DE6029}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_right_to_left.anm"
+   Resource "{37112C0ACFD5B7E7}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_erc_right_to_left.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Pne.LeftInspectionIn" {
-   Resource "{3DCF36B261E0E41D}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_left_in_ras.anm"
+   Resource "{156794DB313DB48C}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_left_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.PneRas.LeftInspectionIn" {
-   Resource "{3DCF36B261E0E41D}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_left_in_ras.anm"
+   Resource "{156794DB313DB48C}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_left_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Pne.LeftInspectionLoop" {
-   Resource "{63AFCE7855BE3871}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_left_loop.anm"
+   Resource "{4EF517A23229F219}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_left_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.PneRas.LeftInspectionLoop" {
-   Resource "{63AFCE7855BE3871}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_left_loop.anm"
+   Resource "{4EF517A23229F219}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_left_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Pne.LeftInspectionOut" {
-   Resource "{8AC186653F413EEB}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_left_out_ras.anm"
+   Resource "{A76762D0397AF3BA}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_left_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.PneRas.LeftInspectionOut" {
-   Resource "{8AC186653F413EEB}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_left_out_ras.anm"
+   Resource "{A76762D0397AF3BA}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_left_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Pne.Left2Right" {
-   Resource "{E6CACA95523AF840}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_left_to_right.anm"
+   Resource "{1185A5E496282C0D}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_left_to_right.anm"
   }
   AnimSetInstanceSource_Line "Inspection.PneRas.Left2Right" {
-   Resource "{E6CACA95523AF840}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_left_to_right.anm"
+   Resource "{1185A5E496282C0D}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_left_to_right.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Pne.Right2Left" {
-   Resource "{D7FA015C6579D515}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_right_to_left.anm"
+   Resource "{E60AF3CCC7DDC1FC}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_right_to_left.anm"
   }
   AnimSetInstanceSource_Line "Inspection.PneRas.Right2Left" {
-   Resource "{D7FA015C6579D515}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_right_to_left.anm"
+   Resource "{E60AF3CCC7DDC1FC}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_right_to_left.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Cro.RightInspectionIn" {
-   Resource "{5C20179D7AC28E35}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_right_in_ras.anm"
+   Resource "{6072794C242BFCA3}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_cro_right_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.CroRas.RightInspectionIn" {
-   Resource "{5C20179D7AC28E35}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_right_in_ras.anm"
+   Resource "{6072794C242BFCA3}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_cro_right_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Cro.RightInspectionLoop" {
-   Resource "{9A46C12D2431148E}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_right_loop.anm"
+   Resource "{05884F1B76B3CCC1}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_cro_right_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.CroRas.RightInspectionLoop" {
-   Resource "{9A46C12D2431148E}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_right_loop.anm"
+   Resource "{05884F1B76B3CCC1}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_cro_right_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Cro.RightInspectionOut" {
-   Resource "{316FBB7F7F6E0A89}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_right_out_ras.anm"
+   Resource "{67CBA322B9BDFD48}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_cro_right_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.CroRas.RightInspectionOut" {
-   Resource "{316FBB7F7F6E0A89}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_right_out_ras.anm"
+   Resource "{67CBA322B9BDFD48}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_cro_right_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Erc.RightInspectionIn" {
-   Resource "{1898DB57736FC78D}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_right_in_ras.anm"
+   Resource "{AF714857D96D82D5}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_erc_right_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.ErcRas.RightInspectionIn" {
-   Resource "{1898DB57736FC78D}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_right_in_ras.anm"
+   Resource "{AF714857D96D82D5}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_erc_right_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Erc.RightInspectionLoop" {
-   Resource "{8323A313CBC86EC8}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_right_loop.anm"
+   Resource "{DAC4D0216E21A4C8}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_erc_right_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.ErcRas.RightInspectionLoop" {
-   Resource "{8323A313CBC86EC8}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_right_loop.anm"
+   Resource "{DAC4D0216E21A4C8}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_erc_right_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Erc.RightInspectionOut" {
-   Resource "{1A95152636097F79}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_right_out_ras.anm"
+   Resource "{C9DCF53E77387332}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_erc_right_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.ErcRas.RightInspectionOut" {
-   Resource "{1A95152636097F79}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_right_out_ras.anm"
+   Resource "{C9DCF53E77387332}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_erc_right_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Pne.RightInspectionIn" {
-   Resource "{F83037212B3BFD66}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_right_in_ras.anm"
+   Resource "{7F8D82945C3A575A}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_right_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.PneRas.RightInspectionIn" {
-   Resource "{F83037212B3BFD66}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_right_in_ras.anm"
+   Resource "{7F8D82945C3A575A}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_right_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Pne.RightInspectionLoop" {
-   Resource "{37B4BEAA846B4A6C}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_right_loop.anm"
+   Resource "{1047D18FCD7BB228}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_right_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.PneRas.RightInspectionLoop" {
-   Resource "{37B4BEAA846B4A6C}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_right_loop.anm"
+   Resource "{1047D18FCD7BB228}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_right_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Pne.RightInspectionOut" {
-   Resource "{52FC7554D4AECA45}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_right_out_ras.anm"
+   Resource "{588648970879F2E5}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_right_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.PneRas.RightInspectionOut" {
-   Resource "{52FC7554D4AECA45}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_right_out_ras.anm"
+   Resource "{588648970879F2E5}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_insp_pne_right_out.anm"
   }
   AnimSetInstanceSource_Line "Reload.Erc.Switch_Mode_Dep_Off" {
    Resource "{85BB25A7303936E7}Assets/Weapons/Rifles/AKS74U/anims/anm/p_rfl_aks74u_erc_dep_modes_off.anm"

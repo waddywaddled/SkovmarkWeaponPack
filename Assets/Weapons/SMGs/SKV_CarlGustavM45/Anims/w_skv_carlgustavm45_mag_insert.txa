@@ -1,18 +1,18 @@
 $animation "" {
  #version 1.0
  #fps 30
- #numFrames 60
+ #numFrames 72
  $node "Scene_Root" {
   $keys t q {
-   $frame 0 60 {
+   $frame 0 72 {
    }
   }
  }
  $events {
-  #event 13 "BlendIn" "" -1 0 "" 0
-  #event 34 "Sound" "SOUND_RELOAD_MAG_HANDLING" 2 0 "" 1
-  #event 41 "Sound" "SOUND_RELOAD_MAG_INSERT" 1 0 "" 1
-  #event 59 "BlendOut2" "" -1 0 "" 0
+  #event 16 "BlendIn" "" -1 0 "" 0
+  #event 35 "Sound" "SOUND_RELOAD_MAG_HANDLING" 2 0 "" 1
+  #event 38 "Sound" "SOUND_RELOAD_MAG_INSERT" 1 0 "" 1
+  #event 72 "BlendOut2" "" -1 0 "" 0
  }
  $custProps {
   #custProp "profile" "999_Empty"

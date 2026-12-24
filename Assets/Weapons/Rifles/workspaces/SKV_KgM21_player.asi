@@ -86,148 +86,148 @@ AnimSetInstanceSource "{6B519D0B7E306081}" {
    Resource "{C4F0E7DE2131D960}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_offset.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Cro.LeftInspectionIn" {
-   Resource "{6C95EE09DC627AFC}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_left_in_ras.anm"
+   Resource "{F2C0EE6EEECB4CA1}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_cro_left_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.CroRas.LeftInspectionIn" {
-   Resource "{6C95EE09DC627AFC}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_left_in_ras.anm"
+   Resource "{F2C0EE6EEECB4CA1}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_cro_left_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Cro.LeftInspectionLoop" {
-   Resource "{A32EC3E007893C7A}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_left_loop.anm"
+   Resource "{CA842584AD156186}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_cro_left_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.CroRas.LeftInspectionLoop" {
-   Resource "{A32EC3E007893C7A}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_left_loop.anm"
+   Resource "{CA842584AD156186}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_cro_left_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Cro.LeftInspectionOut" {
-   Resource "{2ED1A6D96EB84DB8}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_left_out_ras.anm"
+   Resource "{AEBC481B033DC225}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_cro_left_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.CroRas.LeftInspectionOut" {
-   Resource "{2ED1A6D96EB84DB8}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_left_out_ras.anm"
+   Resource "{AEBC481B033DC225}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_cro_left_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Cro.Left2Right" {
-   Resource "{855904BEF9FA388C}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_left_to_right.anm"
+   Resource "{7CEA1AC9988F3882}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_cro_left_to_right.anm"
   }
   AnimSetInstanceSource_Line "Inspection.CroRas.Left2Right" {
-   Resource "{855904BEF9FA388C}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_left_to_right.anm"
+   Resource "{7CEA1AC9988F3882}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_cro_left_to_right.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Cro.Right2Left" {
-   Resource "{B469CF77CEB915D9}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_right_to_left.anm"
+   Resource "{1505902893096527}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_cro_right_to_left.anm"
   }
   AnimSetInstanceSource_Line "Inspection.CroRas.Right2Left" {
-   Resource "{B469CF77CEB915D9}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_right_to_left.anm"
+   Resource "{1505902893096527}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_cro_right_to_left.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Erc.LeftInspectionIn" {
-   Resource "{BF5C85780096563E}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_left_in_ras.anm"
+   Resource "{686C351934E95C49}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_left_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.ErcRas.LeftInspectionIn" {
-   Resource "{BF5C85780096563E}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_left_in_ras.anm"
+   Resource "{686C351934E95C49}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_left_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Erc.LeftInspectionLoop" {
-   Resource "{89EC5B7C9B0857BF}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_left_loop.anm"
+   Resource "{67025722B2BCA2EE}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_left_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.ErcRas.LeftInspectionLoop" {
-   Resource "{89EC5B7C9B0857BF}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_left_loop.anm"
+   Resource "{67025722B2BCA2EE}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_left_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Erc.LeftInspectionOut" {
-   Resource "{6A696A1367150400}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_left_out_ras.anm"
+   Resource "{C10B8735999ED99A}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_left_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.ErcRas.LeftInspectionOut" {
-   Resource "{6A696A1367150400}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_left_out_ras.anm"
+   Resource "{C10B8735999ED99A}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_left_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Erc.Left2Right" {
-   Resource "{AEA3AAE7B09D4D7C}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_left_to_right.anm"
+   Resource "{4BD9BABF61583279}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_left_to_right.anm"
   }
   AnimSetInstanceSource_Line "Inspection.ErcRas.Left2Right" {
-   Resource "{AEA3AAE7B09D4D7C}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_left_to_right.anm"
+   Resource "{4BD9BABF61583279}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_left_to_right.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Erc.Right2Left" {
-   Resource "{9F93612E87DE6029}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_right_to_left.anm"
+   Resource "{D10D9F1AC791C2EC}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_right_to_left.anm"
   }
   AnimSetInstanceSource_Line "Inspection.ErcRas.Right2Left" {
-   Resource "{9F93612E87DE6029}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_right_to_left.anm"
+   Resource "{D10D9F1AC791C2EC}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_right_to_left.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Pne.LeftInspectionIn" {
-   Resource "{3DCF36B261E0E41D}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_left_in_ras.anm"
+   Resource "{91132929C1E14711}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_pne_left_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.PneRas.LeftInspectionIn" {
-   Resource "{3DCF36B261E0E41D}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_left_in_ras.anm"
+   Resource "{91132929C1E14711}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_pne_left_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Pne.LeftInspectionLoop" {
-   Resource "{63AFCE7855BE3871}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_left_loop.anm"
+   Resource "{76848D743C55E9F6}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_pne_left_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.PneRas.LeftInspectionLoop" {
-   Resource "{63AFCE7855BE3871}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_left_loop.anm"
+   Resource "{76848D743C55E9F6}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_pne_left_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Pne.LeftInspectionOut" {
-   Resource "{8AC186653F413EEB}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_left_out_ras.anm"
+   Resource "{7B361E67201FF5C7}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_pne_left_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.PneRas.LeftInspectionOut" {
-   Resource "{8AC186653F413EEB}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_left_out_ras.anm"
+   Resource "{7B361E67201FF5C7}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_pne_left_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Pne.Left2Right" {
-   Resource "{E6CACA95523AF840}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_left_to_right.anm"
+   Resource "{91691646F04AFF63}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_pne_left_to_right.anm"
   }
   AnimSetInstanceSource_Line "Inspection.PneRas.Left2Right" {
-   Resource "{E6CACA95523AF840}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_left_to_right.anm"
+   Resource "{91691646F04AFF63}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_pne_left_to_right.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Pne.Right2Left" {
-   Resource "{D7FA015C6579D515}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_right_to_left.anm"
+   Resource "{0BC8DF8A61F46F7D}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_pne_right_to_left.anm"
   }
   AnimSetInstanceSource_Line "Inspection.PneRas.Right2Left" {
-   Resource "{D7FA015C6579D515}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_right_to_left.anm"
+   Resource "{0BC8DF8A61F46F7D}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_pne_right_to_left.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Cro.RightInspectionIn" {
-   Resource "{5C20179D7AC28E35}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_right_in_ras.anm"
+   Resource "{24695855741863E3}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_cro_right_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.CroRas.RightInspectionIn" {
-   Resource "{5C20179D7AC28E35}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_right_in_ras.anm"
+   Resource "{24695855741863E3}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_cro_right_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Cro.RightInspectionLoop" {
-   Resource "{9A46C12D2431148E}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_right_loop.anm"
+   Resource "{25DC8406F980E57D}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_cro_right_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.CroRas.RightInspectionLoop" {
-   Resource "{9A46C12D2431148E}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_right_loop.anm"
+   Resource "{25DC8406F980E57D}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_cro_right_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Cro.RightInspectionOut" {
-   Resource "{316FBB7F7F6E0A89}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_right_out_ras.anm"
+   Resource "{36321518CDB16224}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_cro_right_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.CroRas.RightInspectionOut" {
-   Resource "{316FBB7F7F6E0A89}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_cro_right_out_ras.anm"
+   Resource "{36321518CDB16224}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_cro_right_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Erc.RightInspectionIn" {
-   Resource "{1898DB57736FC78D}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_right_in_ras.anm"
+   Resource "{D6835C916C855451}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_right_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.ErcRas.RightInspectionIn" {
-   Resource "{1898DB57736FC78D}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_right_in_ras.anm"
+   Resource "{D6835C916C855451}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_right_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Erc.RightInspectionLoop" {
-   Resource "{8323A313CBC86EC8}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_right_loop.anm"
+   Resource "{7EE920E07B324CB4}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_right_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.ErcRas.RightInspectionLoop" {
-   Resource "{8323A313CBC86EC8}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_right_loop.anm"
+   Resource "{7EE920E07B324CB4}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_right_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Erc.RightInspectionOut" {
-   Resource "{1A95152636097F79}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_right_out_ras.anm"
+   Resource "{AB4181945EC54AEE}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_right_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.ErcRas.RightInspectionOut" {
-   Resource "{1A95152636097F79}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_erc_right_out_ras.anm"
+   Resource "{AB4181945EC54AEE}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_erc_right_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Pne.RightInspectionIn" {
-   Resource "{F83037212B3BFD66}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_right_in_ras.anm"
+   Resource "{E5372D627C37F218}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_pne_right_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.PneRas.RightInspectionIn" {
-   Resource "{F83037212B3BFD66}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_right_in_ras.anm"
+   Resource "{E5372D627C37F218}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_pne_right_in.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Pne.RightInspectionLoop" {
-   Resource "{37B4BEAA846B4A6C}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_right_loop.anm"
+   Resource "{2DC9C623B750C6D8}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_pne_right_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.PneRas.RightInspectionLoop" {
-   Resource "{37B4BEAA846B4A6C}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_right_loop.anm"
+   Resource "{2DC9C623B750C6D8}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_pne_right_loop.anm"
   }
   AnimSetInstanceSource_Line "Inspection.Pne.RightInspectionOut" {
-   Resource "{52FC7554D4AECA45}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_right_out_ras.anm"
+   Resource "{D8FAA8225D586DB4}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_pne_right_out.anm"
   }
   AnimSetInstanceSource_Line "Inspection.PneRas.RightInspectionOut" {
-   Resource "{52FC7554D4AECA45}Assets/Weapons/Rifles/AKS74U/anims/anm/p_aks74u_weapon_inspection_pne_right_out_ras.anm"
+   Resource "{D8FAA8225D586DB4}Assets/Weapons/MachineGuns/SKV_KgM21/Anims/p_skv_kgm21_insp_pne_right_out.anm"
   }
   AnimSetInstanceSource_Line "Reload.Erc.Switch_Mode_Dep_Off" {
    Resource "{85BB25A7303936E7}Assets/Weapons/Rifles/AKS74U/anims/anm/p_rfl_aks74u_erc_dep_modes_off.anm"

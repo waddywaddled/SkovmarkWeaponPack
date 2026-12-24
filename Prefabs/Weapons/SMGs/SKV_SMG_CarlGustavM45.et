@@ -30,7 +30,7 @@ GenericEntity : "{911D6C8DC7BA2D63}Prefabs/Weapons/Core/Rifle_Base.et" {
     }
     ItemAnimationAttributes ItemAnimationAttributes "{5284960E1D29F45C}" {
      AnimationInstance "{0350283642830782}anims/workspaces/player/player_main_rifle.asi"
-     AnimationIKPose "{C477388F0D946094}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_ik.anm"
+     AnimationIKPose "{A2A93D7B62E0AC09}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_ik_nomag.anm"
     }
     CustomAttributes {
      AimingModifierAttributes "{566C7D15A071B88E}" {
@@ -147,7 +147,7 @@ GenericEntity : "{911D6C8DC7BA2D63}Prefabs/Weapons/Core/Rifle_Base.et" {
      }
      "LEFT HAND TARGET" DeploymentPointInfo lht {
       PivotID "snap_hand_left"
-      Offset 0 -0.01 -0.08
+      Offset 0.0003 -0.0373 0.0173
      }
      RIGHT_HAND_TARGET DeploymentPointInfo rht {
       PivotID "snap_hand_right"
@@ -159,11 +159,11 @@ GenericEntity : "{911D6C8DC7BA2D63}Prefabs/Weapons/Core/Rifle_Base.et" {
      MagazineTemplate "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et"
     }
     WeaponAnimationComponent "{60B4EA76EB15F6E0}" {
-     AnimGraph "{AA7B31668A813A8E}Assets/Weapons/Rifles/workspaces/aks74u.agr"
+     AnimGraph "{93E98FFABEF4613E}Assets/Weapons/Rifles/workspaces/SKV_CarlGustavM45.agr"
      AnimInstance "{B62B8B7C5B41A430}Assets/Weapons/Rifles/workspaces/SKV_CarlGustavM45_weapon.asi"
      AlwaysActive 1
      AnimInjection AnimationAttachmentInfo "{6AFCC154E72FBB67}" {
-      AnimGraph "{AA7B31668A813A8E}Assets/Weapons/Rifles/workspaces/aks74u.agr"
+      AnimGraph "{93E98FFABEF4613E}Assets/Weapons/Rifles/workspaces/SKV_CarlGustavM45.agr"
       AnimInstance "{4D751A4DC340C0DC}Assets/Weapons/Rifles/workspaces/SKV_CarlGustavM45_player.asi"
       BindingName "Weapon"
      }

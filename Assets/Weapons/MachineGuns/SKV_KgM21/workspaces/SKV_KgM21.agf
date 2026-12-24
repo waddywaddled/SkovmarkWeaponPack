@@ -213,7 +213,7 @@ AnimSrcGraphFile {
     AnimSrcNodeBlend MasterControl {
      EditorPos 2.7 -11.6
      BlendWeight "1.0"
-     Child0 "IK2 Deployment"
+     Child0 "Blend T 34066"
      Child1 "SightPose"
      Optimization "Always eval both"
     }
@@ -1145,26 +1145,6 @@ AnimSrcGraphFile {
      Child1 "Queue 1"
      Optimization "Always eval both"
     }
-    AnimSrcNodeIK2Target MujIkTarget {
-     EditorPos 7.238 -5.611
-     Child "Blend 38217"
-     Chains {
-      AnimSrcIkTargetBinding "{5DF099FD82CF9E12}" {
-       IkTarget "LeftHand"
-       IkChain "RightArmProp"
-       LocalSpaceOffset AnimSrcTransformOffset "{60DCB7D6EF79E2A1}" {
-        Position 0 0 0
-        Rotation 0 0 0
-        Pose "Reload.Pne.IKOffset"
-        FromBone "righthandprop"
-        ToBone "lefthand"
-        FromFrame 1
-        ToFrame 1
-        BonesAreInModelSpace 0
-       }
-      }
-     }
-    }
     AnimSrcNodePose "Pose 41795" {
      EditorPos 9.438 -1.611
      Source "Deployment.Pne.Low"
@@ -1220,23 +1200,25 @@ AnimSrcGraphFile {
     }
     AnimSrcNodeBlendT "Blend T 34066" {
      EditorPos 2.6 -6.5
-     Condition "WeaponDeployed && Stance == 2 && !IsTag(\"TagWeaponReload\") && !IsTag(\"TagFireModeChange\") && !IsTag(\"TagInspectionPose\") && !IsTag(\"TagInspectionTransition\")"
+     Condition "WeaponDeployed && !IsTag(\"TagWeaponReload\") && !IsTag(\"TagFireModeChange\") && !IsTag(\"TagInspectionPose\") && !IsTag(\"TagInspectionTransition\")"
      Child0 "IdleReloadSTM"
-     Child1 "MujIkTarget"
+     Child1 "IK2 Deployment"
      Optimization "Always eval left"
      IkTargets "Keep Singular From All"
     }
     AnimSrcNodeIK2 "IK2 Deployment" {
      EditorPos 2.7 -8.5
-     Child "Blend T 34066"
-     Weight "int(WeaponDeployed) * int(Stance == 2)"
+     Child "Blend 38217"
+     Weight "1"
      Chains {
       AnimSrcIkBinding "{5DF099FADD550745}" {
-       IkTarget "LeftHand"
+       IkTarget "LHandIKTarget"
        IkChain "LeftArm"
       }
      }
      Solver AnimSrcNodeIK2TwoBoneSolver "{5DF099FAD534CA25}" {
+      SnapRotation 1
+      AllowStretching 0
      }
      Version 1
     }

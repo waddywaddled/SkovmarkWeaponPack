@@ -7,6 +7,10 @@ GenericEntity : "{F9E1A46E3ABA116F}Prefabs/Weapons/Core/Magazine_Base.et" {
      Name "Mag M/56 - 9x19 (36rnd)"
      Description "36-round 9x19 mm magazine for the MP M/56."
     }
+    ItemAnimationAttributes ItemAnimationAttributes "{6BFC154E72FBB670}" {
+     AnimationIKPose "{C477388F0D946094}Assets/Weapons/SMGs/SKV_CarlGustavM45/Anims/p_skv_carlgustavm45_ik.anm"
+     AnimInjectionPriority -1
+    }
     ItemPhysAttributes ItemPhysicalAttributes "{6AFC591F63D1BE2A}" {
      Weight 0.23
      SizeSetupStrategy Manual

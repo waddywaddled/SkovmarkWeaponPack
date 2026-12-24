@@ -177,7 +177,8 @@ GenericEntity : "{911D6C8DC7BA2D63}Prefabs/Weapons/Core/Rifle_Base.et" {
      }
      "LEFT HAND TARGET" DeploymentPointInfo lht {
       PivotID "snap_hand_left"
-      Offset 0 -0.02 -0.12
+      Offset -0.1011 -0.0976 -0.3357
+      Angles 146.05 39.28 -142.42
      }
      RIGHT_HAND_TARGET DeploymentPointInfo rht {
       PivotID "snap_hand_right"
