@@ -32,3 +32,17 @@ MagazineWellSKV_PPKClass MagazineWellSKV_PPKSource;
 class MagazineWellSKV_PPK : BaseMagazineWell
 {
 }
+
+class MagazineWellSKV_MadsenSaetterClass {}
+MagazineWellSKV_MadsenSaetterClass MagazineWellSKV_MadsenSaetterSource;
+
+class MagazineWellSKV_MadsenSaetter : BaseMagazineWell
+{
+}
+
+class MagazineWellSKV_EnergaClass {}
+MagazineWellSKV_EnergaClass MagazineWellSKV_EnergaSource;
+
+class MagazineWellSKV_Energa : BaseMagazineWell
+{
+}

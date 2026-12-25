@@ -13,6 +13,14 @@ GenericEntity : "{0040BDB06F3ED0AE}Prefabs/Weapons/Rifles/SKV_Rifle_LAR_Late.et"
    }
   }
   WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    AttachmentSlotComponent "{82B66EA69528D25E}" {
+     Enabled 0
+     AttachmentType AttachmentUnderBarrelSKV_None "{5EE64EE8EE6AE51B}" {
+     }
+     ShowInInspection 0
+    }
+   }
    UIInfo WeaponUIInfo "{CC3BA6A2C42F09F4}" {
     Name "GV M/63-68 F"
    }

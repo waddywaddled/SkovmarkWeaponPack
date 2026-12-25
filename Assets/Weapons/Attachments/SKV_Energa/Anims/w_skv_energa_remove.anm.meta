@@ -1,0 +1,18 @@
+MetaFileClass {
+ Name "{7A1C5E3094D2B821}Assets/Weapons/Attachments/SKV_Energa/Anims/w_skv_energa_remove.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceProfile "890_Vehicle_Empty"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

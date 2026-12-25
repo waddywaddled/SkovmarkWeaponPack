@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{49CFD440B7E8FBD0}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Data/SKV_MadsenSaetter_Body.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

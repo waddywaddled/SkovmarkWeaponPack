@@ -1,0 +1,33 @@
+$animation "" {
+ #version 1.0
+ #fps 30
+ #numFrames 1
+ $node "w_bipodleg_right" {
+  $keys t q {
+   $frame 0 {
+    #t 0.02043 -0.00125 0.60991
+    #q 0.57029475 0.40678188 -9.044923e-06 0.71364725
+   }
+   $frame 1 {
+    #t 0.02043 -0.00125 0.60991
+    #q 0 0 0 1
+   }
+  }
+ }
+ $node "w_bipodleg_left" {
+  $keys t q {
+   $frame 0 {
+    #t -0.02043 -0.00125 0.60991
+    #q 0.57072661 -0.40710626 1.298543e-05 0.71311684
+   }
+   $frame 1 {
+    #t -0.02043 -0.00125 0.60991
+    #q 0 0 0 1
+   }
+  }
+ }
+ $custProps {
+  #custProp "profile" "999_Empty"
+  #custProp "sourceFile" "SKV_MadsenSaetter.blend"
+ }
+}

@@ -18,7 +18,7 @@ GenericEntity : "{F9E1A46E3ABA116F}Prefabs/Weapons/Core/Magazine_Base.et" {
      PreviewRenderAttributes "{30A87B55AE4A004A}" {
       CameraPreset Left
       CameraOrbitAngles -25 25 0
-      CameraDistanceToItem 0.9
+      CameraDistanceToItem 1.12
       FOV 10
      }
     }

@@ -1,0 +1,20 @@
+$animation "" {
+ #version 1.0
+ #fps 30
+ #numFrames 106
+ $node "Scene_Root" {
+  $keys t q {
+   $frame 0 {
+    #t 0 0 0
+    #q 0 0 0 1
+   }
+  }
+ }
+ $events {
+  #event 15 "BlendIn" "" 0 0 ""
+  #event 74 "Sound" "SOUND_RELOAD_UGL_INSERT" 0 0 ""
+ }
+ $customProperties {
+  #profile "890_Vehicle_Empty"
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{DB9B7FC913AE9BA6}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/workspaces/SKV_MadsenSaetter_weapon.asi"
+ Configurations {
+  AnimSetInstanceResourceClass PC {
+  }
+  AnimSetInstanceResourceClass XBOX_ONE : PC {
+  }
+  AnimSetInstanceResourceClass XBOX_SERIES : PC {
+  }
+  AnimSetInstanceResourceClass PS4 : PC {
+  }
+  AnimSetInstanceResourceClass PS5 : PC {
+  }
+  AnimSetInstanceResourceClass HEADLESS : PC {
+  }
+ }
+}

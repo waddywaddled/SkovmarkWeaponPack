@@ -1,0 +1,109 @@
+AnimSetInstanceSource "{7A1C5E3094D2B802}" {
+ Template "{041430EDCD4C14E7}Assets/Weapons/Rifles/workspaces/ak74_GP25.ast"
+ Lines {
+  AnimSetInstanceSource_Line "Reload.Erc.Fire" {
+   Resource "{636B5C759CC957A9}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_erc_fire.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Fire" {
+   Resource "{636B5C759CC957A9}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_erc_fire.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Idle" {
+   Resource "{10F79006036E31C6}Assets/Weapons/Rifles/AK74/anims/anm/w_rfl_ak74_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Idle" {
+   Resource "{10F79006036E31C6}Assets/Weapons/Rifles/AK74/anims/anm/w_rfl_ak74_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Reload_InsertMag" {
+   Resource "{902F2DD9D42E4F53}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_erc_insert_mag.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Reload_InsertMag" {
+   Resource "{902F2DD9D42E4F53}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_erc_insert_mag.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Reload_RemoveMag" {
+   Resource "{5B4B522D12587D39}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_erc_remove_mag.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Reload_RemoveMag" {
+   Resource "{5B4B522D12587D39}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_erc_remove_mag.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.ReloadActionBolt" {
+   Resource "{2C5469F1AEA72CBD}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_erc_rack_bolt.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.ReloadActionBolt" {
+   Resource "{2C5469F1AEA72CBD}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_erc_rack_bolt.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Trigger" {
+   Resource "{8086D0D4BEFE7FCB}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_erc_trigger.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Trigger" {
+   Resource "{8086D0D4BEFE7FCB}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_erc_trigger.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Safety" {
+   Resource "{0416CA83E7C0615A}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_erc_safety.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Safety" {
+   Resource "{0416CA83E7C0615A}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_erc_safety.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Sight" {
+   Resource "{3F356C1FCE2E5F38}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_erc_sight.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Sight" {
+   Resource "{3F356C1FCE2E5F38}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_erc_sight.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Switch_Mode_Off" {
+   Resource "{35909405490EE819}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_switch_mode_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Switch_Mode_On" {
+   Resource "{35909405490EE819}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_switch_mode_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Switch_Mode_Off" {
+   Resource "{35909405490EE819}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_switch_mode_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Switch_Mode_On" {
+   Resource "{35909405490EE819}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_switch_mode_empty.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Idle_finger" {
+   Resource "{10F79006036E31C6}Assets/Weapons/Rifles/AK74/anims/anm/w_rfl_ak74_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Idle_finger" {
+   Resource "{10F79006036E31C6}Assets/Weapons/Rifles/AK74/anims/anm/w_rfl_ak74_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Finger_trigger_in" {
+   Resource "{E39A31FE86154AD9}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_ak74_GP25_trigger_finger_in.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Finger_trigger_out" {
+   Resource "{39F5A2CA27B0E357}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_ak74_GP25_trigger_finger_out.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Finger_trigger_in" {
+   Resource "{E39A31FE86154AD9}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_ak74_GP25_trigger_finger_in.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Finger_trigger_out" {
+   Resource "{39F5A2CA27B0E357}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_ak74_GP25_trigger_finger_out.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.BoltPose" {
+   Resource "{D3AEA4E4A65B3F62}Assets/Weapons/Rifles/AK74/anims/anm/w_ak74_bolt_pose.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.BoltPose" {
+   Resource "{D3AEA4E4A65B3F62}Assets/Weapons/Rifles/AK74/anims/anm/w_ak74_bolt_pose.anm"
+  }
+  AnimSetInstanceSource_Line "UGL.Erc.Reload_InsertGrenade" {
+   Resource "{7A1C5E3094D2B820}Assets/Weapons/Attachments/SKV_Energa/Anims/w_skv_energa_insert.anm"
+  }
+  AnimSetInstanceSource_Line "UGL.Pne.Reload_InsertGrenade" {
+   Resource "{7A1C5E3094D2B820}Assets/Weapons/Attachments/SKV_Energa/Anims/w_skv_energa_insert.anm"
+  }
+  AnimSetInstanceSource_Line "UGL.Erc.Idle" {
+   Resource "{BA7628CE6C28270C}Assets/Weapons/Rifles/AK74/anims/anmGP25/w_rfl_ak74_GP25_erc_idle.anm"
+  }
+  AnimSetInstanceSource_Line "UGL.Erc.Sight" {
+   Resource "{7A1C5E3094D2B801}Assets/Weapons/Attachments/SKV_Energa/Anims/w_skv_energa_leaf.anm"
+  }
+  AnimSetInstanceSource_Line "UGL.Erc.Reload_RemoveGrenade" {
+   Resource "{7A1C5E3094D2B821}Assets/Weapons/Attachments/SKV_Energa/Anims/w_skv_energa_remove.anm"
+  }
+  AnimSetInstanceSource_Line "UGL.Pne.Reload_RemoveGrenade" {
+   Resource "{7A1C5E3094D2B821}Assets/Weapons/Attachments/SKV_Energa/Anims/w_skv_energa_remove.anm"
+  }
+ }
+ RBF AnimSetInstanceSourceRBFArray "{7A1C5E3094D2B803}" {
+ }
+}

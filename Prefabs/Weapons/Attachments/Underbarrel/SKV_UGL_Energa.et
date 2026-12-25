@@ -1,0 +1,300 @@
+GameEntity : "{8A820ADCE8D05357}Prefabs/Weapons/Core/UGL_Base.et" {
+ ID "14C6665B1508D68E"
+ components {
+  WeaponSoundComponent "{58CED9DB89892C05}" {
+   Filenames + {
+    "{1A619AD876DD71BE}Sounds/Weapons/Attachments/Underbarrel/M203/Weapons_Attch_Underbarrel_M203_Shot.acp" "{6DECA775666513C9}Sounds/Weapons/Attachments/Underbarrel/M203/Weapons_Attch_Underbarrel_M203_Handling.acp"
+   }
+  }
+  InventoryItemComponent "{52627A1F45CD4EB6}" {
+   Enabled 0
+   Attributes SCR_ItemAttributeCollection "{52627A1EBB0698FD}" {
+    ItemDisplayName WeaponUIInfo "{D9479C879B82F1D8}" {
+     Name "Rifle Grenade Sight"
+     Description "Grenade sight for the wooden-stock GV M/63-68. With it fitted, Energa rifle grenades can be fired from the muzzle. Takes one grenade at a time. Set for 50, 75 and 100 m."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.15
+     SizeSetupStrategy Manual
+     ItemVolume 200
+    }
+    CustomAttributes {
+     WeaponAttachmentAttributes "{5284D858FFF9BE66}" {
+      AttachmentType AttachmentUnderBarrelSKV_Energa "{58E2B3165B4CE766}" {
+      }
+     }
+     PreviewRenderAttributes "{28941952B3D339C6}" {
+      CameraDistanceToItem 2
+      ItemRenderRotation 0 -90 0
+      FOV 10
+     }
+    }
+    m_Size SLOT_1x1
+   }
+  }
+  MeshObject "{BB6A64F1D169741D}" {
+   Object "{2089F6DEF6B64640}Assets/Weapons/Attachments/SKV_Energa/SKV_Energa_Sight.xob"
+  }
+  MuzzleInMagComponent "{B3A264F493CC5A18}" {
+   components {
+    SCR_MuzzleEffectComponent "{896BAD8A7845B1C7}" {
+     ParticleEffect "{F93B336C002CB400}Particles/Weapon/Smoke_GP25.ptc"
+     EffectPosition EntitySlotInfo muzzle_effect {
+      Offset 0 0 0.02
+     }
+    }
+    SightsComponent "{BB23A6378CED0346}" {
+     SightsPosition PointInfo "{BB23A6378D8D721A}" {
+      Offset 0 0.0566 -0.8810
+     }
+     SightsRanges {
+      SightRangeInfo "{0AC2DFB04F6E3C11}" {
+       Range 0 50
+       WeaponPosition PointInfo "{138E27D14D816389}" {
+        Offset 0 -0.1030 0
+        Angles 5.70 0 0
+       }
+      }
+      SightRangeInfo "{72A53635A8648EEE}" {
+       Range 0 75
+       WeaponPosition PointInfo "{9E55F5C7A3BE4DAF}" {
+        Offset 0 -0.1672 0
+        Angles 8.65 0 0
+       }
+      }
+      SightRangeInfo "{AEF75F2EBA1BE4EE}" {
+       Range 0 100
+       WeaponPosition PointInfo "{FC18A876EB1C284A}" {
+        Offset 0 -0.2410 0
+        Angles 11.70 0 0
+       }
+      }
+     }
+     SoundInt 9002
+    }
+   }
+   ChamberedAmmo 0
+   MissileWeaponLink BaseMissileWeaponLinkClass "{EFCBA537902D109B}" {
+   }
+   MagazineWell MagazineWellSKV_Energa "{4F72A6CBAFE19FCA}" {
+   }
+   UIInfo MuzzleUIInfo "{560CE8B7320CE1C1}" {
+    m_MagIndicator SCR_MagazineIndicatorConfiguration "{5660B14FCBE3A8CC}" : "{50A057521DC5C821}Configs/WeaponInfo/MagazineIndicators/ugl_vog25.conf" {
+    }
+   }
+   CustomAnimationAttributes ItemAnimationAttributes "{F2CBE44DA5ABA9A4}" {
+    IkSettings {
+     ItemIKSettings "{F2F0B6F4917211A3}" {
+      MovementSpeedRange 0 1
+      IkSettingsStand 0x7 0
+      IkSettingsCrouch 0x7 0
+      IkSettingsProne 0x7 0
+     }
+     ItemIKSettings "{CE056EFB82FFF39D}" {
+      MovementSpeedRange 1 2.5
+      IkSettingsStand 0x7 0
+      IkSettingsCrouch 0x7 0
+      IkSettingsProne 0x6 0
+     }
+     ItemIKSettings "{2AB73DB4BAB64E30}" {
+      MovementSpeedRange 2.5 3
+      IkSettingsStand 0x6 0
+      IkSettingsCrouch 0x6 0
+      IkSettingsProne 0x6 0
+     }
+    }
+    AnimationIKPose "{1D5744E9F159E937}Assets/Weapons/Rifles/SKV_LAR/Anims/p_skv_lar_ik.anm"
+    AnimIkposeBlendDuration 0.1
+    AnimInjectionPriority -2
+   }
+   AllowWeaponDeployment 0
+   "LEFT HAND TARGET" DeploymentPointInfo lht {
+    PivotID "slot_magazine"
+    Offset 0 0 0
+   }
+   RIGHT_HAND_TARGET DeploymentPointInfo rht {
+    PivotID "snap_hand_right"
+   }
+   BUTSTOCK_TRANSFORMATION DeploymentPointInfo bt {
+    PivotID "Scene_Root"
+    Offset 0 0.01 -0.35
+   }
+   ProjectilePosition InventoryStorageSlot "{517A8378DAC70E2C}" {
+    Offset 0 0 0.0102
+   }
+   AmmoTemplate "{E312E74B71327836}Prefabs/Weapons/Ammo/SKV_Ammo_RifleGrenade_Energa.et"
+   ProjectileVisible 1
+   ReloadUGL 1
+  }
+  RigidBody "{0F2AA6AED1D49120}" {
+   ModelGeometry 1
+  }
+  SCR_WeaponAttachmentsStorageComponent "{939A9200964FCF5E}" {
+   Attributes SCR_ItemAttributeCollection AttributeCollection {
+    ItemDisplayName WeaponUIInfo UiInfo {
+     Name "Rifle Grenade Sight"
+     Description "Grenade sight for the wooden-stock GV M/63-68. With it fitted, Energa rifle grenades can be fired from the muzzle. Takes one grenade at a time. Set for 50, 75 and 100 m."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.15
+     SizeSetupStrategy Manual
+     ItemDimensions 15 15 15
+     ItemVolume 200
+     ActivePhysicalSimulation None
+    }
+    ItemAnimationAttributes ItemAnimationAttributes "{19C69ADC554F58B6}" {
+     IkSettings {
+      ItemIKSettings "{A7EE9F58997C18DA}" {
+       MovementSpeedRange 0 1
+       IkSettingsStand 0x7 0
+       IkSettingsCrouch 0x7 0
+       IkSettingsProne 0x7 0
+      }
+      ItemIKSettings "{B4EEBAD0CA11DE64}" {
+       MovementSpeedRange 1 2.5
+       IkSettingsStand 0x7 0
+       IkSettingsCrouch 0x7 0
+       IkSettingsProne 0x6 0
+      }
+      ItemIKSettings "{8913F9C815899C85}" {
+       MovementSpeedRange 2.5 3
+       IkSettingsStand 0x6 0
+       IkSettingsCrouch 0x6 0
+       IkSettingsProne 0x6 0
+      }
+      ItemIKSettings "{D6604EAA0E35A71F}" {
+       ProneTurn 1
+       IkSettingsStand 0x7 0
+      }
+     }
+     AnimationIKPose "{1D5744E9F159E937}Assets/Weapons/Rifles/SKV_LAR/Anims/p_skv_lar_ik.anm"
+     AnimationAttachments {
+      AnimationAttachmentInfo "{B085D8C0C05973E9}" {
+       AnimGraph "{16E656EDFA89C014}Assets/Weapons/Rifles/workspaces/ak74_GP25.agr"
+       AnimInstance "{CAE4A1000D4AFFA3}Assets/Weapons/Rifles/workspaces/SKV_LAR_Late_Energa_player.asi"
+       StartNode "MasterControl"
+       BindingName "Weapon"
+      }
+     }
+     AnimInjectionPriority -1
+    }
+    CustomAttributes {
+     PreviewRenderAttributes PreviewRenderAttributes {
+      CameraOrbitAngles -40 -45 0
+      CameraDistanceToItem 0.6
+      ItemRenderRotation 0 0 0
+      FOV 10
+     }
+     WeaponAttachmentAttributes AttachmentAttributes {
+      AttachmentType AttachmentUnderBarrelSKV_Energa "{C098FC3BBC9A978E}" {
+      }
+     }
+     SCR_RecoilCameraShakeParams "{B5058C06D4934261}" {
+      m_fBlendOutTime 0.089
+      m_fMaxVelocity 15
+      m_vTranslationMin 0.002 0.002 0
+      m_vTranslationMax 0.003 0.003 0
+      m_fFOVModifier 0.985
+      m_vRotationImpulseMin 0 0 7
+      m_vRotationImpulseMax 0 0 8
+      m_fMinImpulseThreshold 0.01
+      m_fImpulseCrouchMagnitudeModifier 0.7
+      m_fImpulseProneMagnitudeModifier 1
+      m_fCrouchMagnitudeModifier 0.5
+      m_fProneMagnitudeModifier 0.33
+     }
+     ItemOneHandAnimAttributes "{0B221DA9E6664CCD}" {
+      ErectLinearOffsetUpper 0 0 0
+      ErectLinearOffset 0.018 -0.2 -0.1
+      ErectLinearOffsetLower 0 -0.05 0
+      CrouchLinearOffsetUpper 0 0 0
+      CrouchLinearOffset 0.018 -0.16 -0.1
+      CrouchLinearOffsetLower 0 -0.15 0
+      SpringCoefficient 2.2
+      DamperCoefficient 2.4
+     }
+     CharacterModifierAttributes "{0B590A0C6E461034}" {
+      ADSSpeedLimit 1.9
+      SpeedLimitHighready 1.9
+      Supress1hShooting 0
+     }
+     ItemMovementSwayAttributes "{DA5B24C8558BD422}" {
+     }
+     AimingModifierAttributes "{1FB510577352F3F5}" {
+      ErectLimitsHorizontal -90 90
+      ErectLimitsVertical -90 90
+      CrouchLimitsHorizontal -90 90
+      CrouchLimitsVertical -90 90
+      ProneLimitsHorizontal -90 90
+      ProneLimitsVertical -90 90
+     }
+    }
+    m_Size SLOT_1x1
+   }
+   StoragePurpose 0x20 0x1
+  }
+  ActionsManagerComponent "{5284E0EFF569AD07}" {
+   Enabled 1
+   ActionContexts {
+    UserActionContext "{5A8889C7F25600B4}" {
+     ContextName "firemode"
+     Position PointInfo "{1BE6B5555C2D5380}" {
+      Offset -0.0144 0.0193 0.0115
+     }
+     Radius 0.075
+    }
+    UserActionContext "{CED4063D38EE1596}" {
+     ContextName "magazine"
+     Position PointInfo "{8F42B2B0227C3B40}" {
+      Offset -0.0127 0.0011 0.0609
+     }
+     Radius 0.1
+    }
+   }
+   additionalActions {
+    SKV_DetachGrenadeSightAction "{667ADBD280C5ECC5}" {
+     ParentContextList {
+      "ugl"
+     }
+     UIInfo UIInfo "{1B999BB01E076ACE}" {
+      Name "#AR-UserAction_Detach"
+     }
+     Duration 0.5
+     CanAggregate 1
+     "Inventory action" 1
+     m_WeaponAttachmentActionType UGL
+    }
+    SCR_AttachItemFromInventoryAction "{0D1D34A5950EF827}" {
+     ParentContextList {
+      "ugl"
+     }
+     UIInfo UIInfo "{FEB00CB3DF8A3BF1}" {
+      Name "#AR-UserAction_Attach"
+     }
+     Duration 0.5
+     CanAggregate 1
+     "Inventory action" 1
+    }
+    SCR_DetachMagazineUserAction "{56A468C86DBEF9B8}" {
+     ParentContextList {
+      "magazine"
+     }
+     UIInfo UIInfo "{98C4303B0E01E99A}" {
+      Name "#AR-UserAction_AmmoUnload"
+     }
+     CanAggregate 1
+    }
+   }
+  }
+  UGLAnimationComponent "{35E4443970AB1CD6}" {
+   AnimGraph "{16E656EDFA89C014}Assets/Weapons/Rifles/workspaces/ak74_GP25.agr"
+   AnimInstance "{7A1C5E3094D2B804}Assets/Weapons/Rifles/workspaces/SKV_Energa_sight.asi"
+   StartNode "UGLMasterControl"
+   AutoVariablesBind 1
+   SimulateOnHeadless 0
+  }
+  SKV_EnergaSightComponent "{5C0E7D3A91B4F268}" {
+  }
+ }
+ Flags 0x400003 0
+}

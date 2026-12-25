@@ -1,0 +1,87 @@
+GenericEntity : "{F9E1A46E3ABA116F}Prefabs/Weapons/Core/Magazine_Base.et" {
+ ID "90D60F1793D1C793"
+ components {
+  AICombatPropertiesComponent "{59CE86D96C332DDF}" {
+   Priority 30
+   UsedAgainst 0x17 0
+  }
+  InventoryMagazineComponent "{51EED12B803954CC}" {
+   Attributes SCR_ItemAttributeCollection "{51EED12B86960275}" {
+    ItemDisplayName UIInfo "{51FEE38527BFEA5B}" {
+     Name "7.62x51 mm 100rnd Box M/64"
+     Description "100-round belt box for the MG M/64, 4 ball and 1 tracer."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.25
+     SizeSetupStrategy Manual
+     ItemDimensions 15 15 15
+     ItemVolume 1000
+     RestingAdditiveOffsetLS 0 -0.06 0
+    }
+    ItemAnimationAttributes ItemAnimationAttributes "{69573613EB934F6D}" : "{3AE89750062A7430}Prefabs/Weapons/Core/Configs/CarryableMagazinItemAnimationAttributes.conf" {
+     HandAdditiveTranslation 0 0.085 0
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{52F484F70507667A}" {
+      CameraOrbitAngles -25 25 0
+      CameraDistanceToItem 1.2
+      FOV 10
+     }
+     CharacterModifierAttributes "{69573613D51FAA1B}" : "{122E4DB95EF2FB21}Prefabs/Weapons/Core/Configs/CarrableMagazineCharacterModifierAttributes.conf" {
+     }
+    }
+    CommonItemType "MG_AMMO"
+    m_Size SLOT_1x1
+   }
+   WeightPerAmmo 0.029
+  }
+  MeshObject "{CA6BE4D6A23F8EF0}" {
+   Object "{29A054AD05F291B0}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/SKV_MadsenSaetter_Box.xob"
+  }
+  RigidBody "{571B0382401B1385}" {
+   Mass 2.5
+  }
+  SCR_MagazineComponent "{CA6BE4D6B4DAFD69}" {
+   MagazineWell MagazineWellSKV_MadsenSaetter "{5172BDB08101F83C}" {
+   }
+   UIInfo MagazineUIInfo "{57126733AA401586}" {
+    Name "7.62x51 mm 100rnd Box M/64"
+    m_sAmmoType "#AR-AmmoType_M60_FMJTracer"
+    m_eAmmoTypeFlags 3
+    m_sAmmoCaliber "#AR-AmmunitionID_762x51mm"
+   }
+   ItemModel "{29A054AD05F291B0}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/SKV_MadsenSaetter_Box.xob"
+   MaxAmmo 100
+   AmmoConfig "{533A763E304771D9}Configs/Weapons/Ammo/Ammo_762x51.conf"
+   AmmoMapping {
+    0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1 1 1 1 1
+   }
+   m_iRoundLoadingTime 875
+   m_iRoundExtractingTime 580
+  }
+  SCR_SoundDataComponent "{5B18D200EBB5EA25}" {
+   m_aAudioSourceConfiguration {
+    SCR_AudioSourceConfiguration "{5B18D209080A5D15}" {
+     m_sSoundProject "{7E11250286B94F44}Sounds/Weapons/_SharedData/PickUp/Weapons_PickUp_MGM60_Magazine.acp"
+    }
+    SCR_AudioSourceConfiguration "{5B18D2091B885AE6}" {
+     m_sSoundProject "{7E11250286B94F44}Sounds/Weapons/_SharedData/PickUp/Weapons_PickUp_MGM60_Magazine.acp"
+    }
+    SCR_AudioSourceConfiguration "{5B18D20930D9E274}" {
+     m_sSoundProject "{1A98A88D1841C7A9}Sounds/Weapons/_SharedData/Drop/Weapons_Drop_LMG_M60_Magazine.acp"
+    }
+   }
+  }
+  ActionsManagerComponent "{F092E6B0537754FD}" {
+   ActionContexts {
+    UserActionContext "{5086F9AB010868CE}" {
+     Position PointInfo "{5086F9AC96DB9752}" {
+      Offset 0 0.05 0
+     }
+    }
+   }
+  }
+  SCR_MagazineGadgetComponent "{69573613C4159608}" : "{C83ECE834B026D12}Prefabs/Weapons/Core/Configs/CarryableMagazineGadgetComponent.ct" {
+  }
+ }
+}

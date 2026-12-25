@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{728A852212B988D8}Assets/Weapons/Attachments/SKV_Energa/Textures/SKV_Energa_Sight_BCR.edds"
+ NMOMap "{1A6B1514656C1AEB}Assets/Weapons/Attachments/SKV_Energa/Textures/SKV_Energa_Sight_NMO.edds"
+}

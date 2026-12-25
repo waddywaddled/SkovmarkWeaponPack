@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{EC0CE27D91C6C61D}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Textures/SKV_MadsenSaetter_Box_BCR.edds"
+ NMOMap "{C9A1E5A437B76ED8}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Textures/SKV_MadsenSaetter_Box_NMO.edds"
+}

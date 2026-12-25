@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6961EDA4F414EE39}Assets/Weapons/Attachments/SKV_Energa/Data/SKV_Energa_Sight.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

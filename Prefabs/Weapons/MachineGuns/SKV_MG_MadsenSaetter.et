@@ -1,0 +1,127 @@
+GenericEntity : "{6E42C85D9FC0CA5D}Prefabs/Weapons/MachineGuns/M60/MG_M60_base.et" {
+ ID "EFD3FAB00DF3A146"
+ components {
+  MeshObject "{CFBAA4B701F95D69}" {
+   Object "{A43D7C4BAB24CB94}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/SKV_MadsenSaetter.xob"
+  }
+  SCR_WeaponAttachmentsStorageComponent "{51F080D5CE45A1A2}" {
+   Attributes SCR_ItemAttributeCollection "{51F080D5C64F12C5}" {
+    ItemDisplayName WeaponUIInfo "{5222CB07E1D123E9}" {
+     Name "MG M/64"
+     Description "Madsen-Saetter general-purpose machine gun, chambered in 7.62x51 mm. Belt-fed from a 100-round box, with folding bipod."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{5534C3B6F2351DF8}" {
+     Weight 10.1
+    }
+    CustomAttributes {
+     AimingModifierAttributes "{566C7D15A071B88E}" {
+      DeploymentPoints {
+       PivotPointInfoItem "{5A88DB468DFD27CE}" {
+        "Point info" DeploymentPointInfo ppii {
+         Offset 0 0.03 0.46
+        }
+        StabilizationSize 0.1 0.15 0.36
+       }
+       PivotPointInfoItem "{5A88DB468D2D6C7A}" {
+        "Point info" DeploymentPointInfo ppii1 {
+         Offset 0 -0.0013 0.6099
+        }
+        StabilizationPoints {
+         DeploymentPointInfo LeftLeg {
+          Offset -0.1193 -0.2150 -0.0147
+         }
+         DeploymentPointInfo RightLeg {
+          Offset 0.1193 -0.2150 -0.0147
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    SightsComponent "{BB23A637957CFFF8}" {
+     SightsRanges {
+      SightRangeInfo "{584CED31925D92DC}" {
+       WeaponPosition PointInfo "{584CED31925D92F6}" {
+        Offset 0 -0.00292 0
+       }
+      }
+      SightRangeInfo "{584CED31925C47AA}" {
+       WeaponPosition PointInfo "{584CED31925C47D5}" {
+        Offset 0 -0.00490 0
+       }
+      }
+      SightRangeInfo "{584CED31925F3C57}" {
+       WeaponPosition PointInfo "{584CED31925F3C5D}" {
+        Offset 0 -0.00491 0
+       }
+      }
+      SightRangeInfo "{584CED3192A1EF9B}" {
+       WeaponPosition PointInfo "{584CED3192A1EF80}" {
+        Offset 0 -0.00669 0
+       }
+      }
+      SightRangeInfo "{584CED3192A0DB02}" {
+       WeaponPosition PointInfo "{584CED3192A0DB09}" {
+        Offset 0 -0.00736 0
+       }
+      }
+      SightRangeInfo "{584CED3192A3B7CF}" {
+       WeaponPosition PointInfo "{584CED3192A3B7F6}" {
+        Offset 0 -0.00907 0
+       }
+      }
+      SightRangeInfo "{584CED3192A2605B}" {
+       WeaponPosition PointInfo "{584CED3192A26040}" {
+        Offset 0 -0.01102 0
+       }
+      }
+      SightRangeInfo "{584CED3192A55238}" {
+       WeaponPosition PointInfo "{584CED3192A5522B}" {
+        Offset 0 -0.01327 0
+       }
+      }
+      SightRangeInfo "{584CED3192A402C1}" {
+       WeaponPosition PointInfo "{584CED3192A402CE}" {
+        Offset 0 -0.01586 0
+       }
+      }
+     }
+     SightsPointFront PointInfo "{5534C3B6F2351D0E}" {
+      Offset 0 0.1316 0.7483
+     }
+     SightsPointRear PointInfo "{5534C3B6F2351D33}" {
+      PivotID "Scene_Root"
+      Offset 0 0.1316 0.2891
+     }
+    }
+    MuzzleComponent "{50F64C4591CD7AA6}" {
+     FireModes {
+      BaseFireMode "{B80A64F4A8EF8333}" {
+       RoundsPerMinute 650
+      }
+     }
+     MagazineWell MagazineWellSKV_MadsenSaetter "{5534C3B6F2351D28}" {
+     }
+     BUTSTOCK_TRANSFORMATION DeploymentPointInfo bt {
+      Offset 0 0.044 -0.318
+     }
+     MagazinePosition InventoryStorageSlot "{B80A64F4C834E9CB}" {
+      PivotID "slot_magazine"
+      ChildPivotID "snap_weapon"
+     }
+     MagazineTemplate "{72E64806FBFD59CF}Prefabs/Weapons/Magazines/SKV_Box_762x51_MadsenSaetter_100rnd.et"
+    }
+    WeaponAnimationComponent "{60B4EA76EB15F6E0}" {
+     AnimInstance "{DB9B7FC913AE9BA6}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/workspaces/SKV_MadsenSaetter_weapon.asi"
+    }
+   }
+   UIInfo WeaponUIInfo "{CC3BA6A2C42F09F4}" {
+    Name "MG M/64"
+   }
+  }
+ }
+}

@@ -1,0 +1,18 @@
+MetaFileClass {
+ Name "{7A1C5E3094D2B812}Assets/Weapons/Rifles/SKV_LAR_Late/Anims/p_skv_energa_pne_insert.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourceProfile "252_UpperbodyADD_ArmsABS"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

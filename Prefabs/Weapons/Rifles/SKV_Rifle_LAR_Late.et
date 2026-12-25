@@ -14,6 +14,16 @@ GenericEntity : "{F2F324529A7ED6E8}Prefabs/Weapons/Rifles/SKV_Rifle_LAR.et" {
   }
   WeaponComponent "{CFBAA4B706BA66E8}" {
    components {
+    AttachmentSlotComponent "{82B66EA69528D25E}" {
+     AttachmentSlot InventoryStorageSlot underbarrel {
+      PivotID "barrel_muzzle"
+      ChildPivotID "snap_weapon"
+      InspectionWidgetOffset 0 0.03 0.62
+     }
+     AttachmentType AttachmentUnderBarrelSKV_Energa "{5EE64EE8EE6AE51B}" {
+     }
+     ShowInInspection 1
+    }
     WeaponAnimationComponent "{60B4EA76EB15F6E0}" {
      AnimInstance "{BF4B269065049F04}Assets/Weapons/Rifles/workspaces/SKV_LAR_Late_weapon.asi"
      AnimInjection AnimationAttachmentInfo "{6AFCC154E72FBB67}" {
@@ -23,6 +33,20 @@ GenericEntity : "{F2F324529A7ED6E8}Prefabs/Weapons/Rifles/SKV_Rifle_LAR.et" {
    }
    UIInfo WeaponUIInfo "{CC3BA6A2C42F09F4}" {
     Name "GV M/63-68"
+   }
+  }
+  ActionsManagerComponent "{A29AE67FF4D82B0F}" {
+   ActionContexts {
+    UserActionContext "{5A1E5C47AE23F25A}" {
+     UIInfo SCR_ActionContextUIInfo "{610478197FB273C9}" : "{970293F8561231D4}Configs/UI/NearbyInteractionContext/NearbyContextWeapons.conf" {
+     }
+     ContextName "ugl"
+     Position PointInfo "{5A1E5C47AA37BE2E}" {
+      PivotID "barrel_muzzle"
+      Offset 0 0.035 -0.21
+     }
+     Radius 0.075
+    }
    }
   }
  }

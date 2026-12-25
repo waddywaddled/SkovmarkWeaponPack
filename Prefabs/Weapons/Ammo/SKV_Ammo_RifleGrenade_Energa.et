@@ -1,0 +1,78 @@
+Projectile : "{D40A105437369C1D}Prefabs/Weapons/Core/Ammo_GrenadeLauncher_Base.et" {
+ ID "C67579D5F7D7F668"
+ components {
+  CollisionTriggerComponent "{2BBE2418FBB7837C}" {
+   PROJECTILE_EFFECTS {
+    ExplosionEffect "{77C1870537112E43}" {
+     EffectPrefab "{250CCD685336BC19}Prefabs/Weapons/Warheads/Warhead_HEAT_M72A3.et"
+     ParticleEffect "{D3F38F8AA37B77E8}Particles/Weapon/Explosion_M72LAW.ptc"
+     SoundEvent "SOUND_EXPLOSION"
+    }
+    AIExplosionEffect "{3E3230C355282106}" {
+    }
+    SCR_ExplosionAmmoEffect "{76A392851C6ED215}" {
+    }
+   }
+   "Trigger Offset" 0 0 -0.05
+   ArmingTime 0
+   SafetyDistance 10
+  }
+  InventoryItemComponent "{52627A12350994B6}" {
+   Attributes SCR_ItemAttributeCollection "{52627A1234AD20A4}" {
+    ItemDisplayName UIInfo "{472C959D5FA9B929}" {
+     Name "Energa Rifle Grenade AT"
+     Description "Energa anti-tank rifle grenade. Goes on the muzzle of a GV M/63-68 fitted with the rifle grenade sight."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.645
+     SizeSetupStrategy Manual
+     ItemDimensions 5 5 5
+     ItemVolume 900
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{56E711941DDE376E}" {
+      CameraOrbitAngles -45 -35 0
+      CameraDistanceToItem 1.7
+      FOV 10
+     }
+    }
+    m_Size SLOT_1x1
+   }
+  }
+  MagazineComponent "{517A8369ED05D880}" {
+   MagazineWell MagazineWellSKV_Energa "{A48FC866FB0416C1}" {
+   }
+   DeleteWhenEmpty 1
+   UIInfo MagazineUIInfo "{241A7324BBB377A4}" {
+    Name "75 mm"
+    m_sAmmoCaliber "75 mm"
+    m_sAmmoType "HEAT"
+    m_eAmmoTypeFlags HEAT
+    m_MagIndicator SCR_MagazineIndicatorConfiguration "{7EDB45F825E79B2E}" : "{50A057521DC5C821}Configs/WeaponInfo/MagazineIndicators/ugl_vog25.conf" {
+    }
+   }
+   MaxAmmo 1
+  }
+  MeshObject "{851AA4A2AE0A56BF}" {
+   Object "{936E409215186291}Assets/Weapons/Attachments/SKV_Energa/SKV_Energa.xob"
+  }
+  ShellMoveComponent "{20FB66C5FA209A29}" {
+   InitSpeed 50
+   InitSpeedVariation 0.5
+   Mass 0.645
+   TimeToLive 30
+   Diameter 75
+   AirDrag 0.0003
+   ProjectileEffects {
+    AIHitEffect "{28B0A122BB34C5F9}" {
+    }
+   }
+   BallisticTableConfig "{375D7FAFAD27A129}Configs/Weapons/AIBallisticTables/AIBT_Grenade_HE_VOG25.conf"
+  }
+  Hierarchy "{CCA48EEE21FF6D42}" {
+  }
+ }
+ ProjectileModel "{936E409215186291}Assets/Weapons/Attachments/SKV_Energa/SKV_Energa.xob"
+ CartridgeModel "{936E409215186291}Assets/Weapons/Attachments/SKV_Energa/SKV_Energa.xob"
+ CartridgeLayerPreset "ItemFireView"
+}
