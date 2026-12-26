@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{32B4633B8247FEA6}Assets/Weapons/Mortars/SKV_M2/Textures/SKV_M2Mortar_BCR.edds"
+ NMOMap "{6CA50BEAB0510F23}Assets/Weapons/Mortars/SKV_M2/Textures/SKV_M2Mortar_NMO.edds"
+}

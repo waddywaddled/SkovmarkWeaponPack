@@ -1,0 +1,19 @@
+AnimSetInstanceSource "{05A842577918EC05}" {
+ Template "{37F9F05C2E773CE1}Assets/Weapons/Mortars/SKV_M2/workspaces/SKV_M2Barrel.ast"
+ Lines {
+  AnimSetInstanceSource_Line "Carry.Default.Idle" {
+   Resource "{8E3B78F743ECC6FE}Assets/Weapons/Mortars/SKV_M2/Anims/p_SKV_M2Barrel_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Carry.Default.Lift" {
+   Resource "{8B8D08861A19541D}Assets/Weapons/Mortars/SKV_M2/Anims/p_SKV_M2Barrel_lift.anm"
+  }
+  AnimSetInstanceSource_Line "Carry.Default.Lower" {
+   Resource "{C246FC8872C77DEE}Assets/Weapons/Mortars/SKV_M2/Anims/p_SKV_M2Barrel_lower.anm"
+  }
+  AnimSetInstanceSource_Line "Carry.Default.Shoulder" {
+   Resource "{A1756259932BBC4B}Assets/Weapons/Mortars/SKV_M2/Anims/p_SKV_M2Barrel_shoulder.anm"
+  }
+ }
+ RBF AnimSetInstanceSourceRBFArray "{AE1460AA7EEBAA67}" {
+ }
+}

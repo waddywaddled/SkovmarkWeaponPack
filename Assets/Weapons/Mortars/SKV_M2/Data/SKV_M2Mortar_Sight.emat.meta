@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{0EFE6A0272BEEFA5}Assets/Weapons/Mortars/SKV_M2/Data/SKV_M2Mortar_Sight.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

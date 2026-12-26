@@ -1,0 +1,753 @@
+AnimSrcGraphFile {
+ Sheets {
+  AnimSrcGraphSheet Master {
+   Nodes {
+    AnimSrcNodeGroupSelect WeaponMasterControl {
+     EditorPos 334.5 70.0
+     Child "MortarFiringQ"
+     Group "Mortar"
+     Column "Default"
+    }
+    AnimSrcNodeQueue MortarFiringQ {
+     EditorPos 339.0 70.0
+     Child "MortarTraverseProc"
+     QueueItems {
+      AnimSrcNodeQueueItem "{C6595358AF10CAD2}" {
+       Child "MortarFiringRecoilTime"
+       StartExpr "HasVariableChangedTo(Firing, true)"
+       BlendInTime 0.02
+       BlendOutTime 0.05
+       EnqueueMethod Enqueue
+      }
+     }
+    }
+    AnimSrcNodeTimeScale MortarFiringRecoilTime {
+     EditorPos 343.5 70.0
+     Child "MortarFiringAngleB"
+     TimeExpr "lerp(2.5, 1.0, Recoil)"
+     TimeStorage "Real Time"
+    }
+    AnimSrcNodeBlend MortarFiringAngleB {
+     EditorPos 348.0 70.0
+     BlendWeight "normalize(AimY, 45, 85)"
+     Child0 "MortarFiringLowSrc"
+     Child1 "MortarFiringHighSrc"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodeSource MortarFiringLowSrc {
+     EditorPos 352.5 70.0
+     Source "Mortar.Default.FiringADDLow"
+    }
+    AnimSrcNodeSource MortarFiringHighSrc {
+     EditorPos 357.0 70.0
+     Source "Mortar.Default.FiringADDHigh"
+    }
+    AnimSrcNodeProcTransform MortarTraverseProc {
+     EditorPos 361.5 70.0
+     Child "AimingAnim"
+     Expression "-1"
+     Bones {
+      AnimSrcNodeProcTrBoneItem "{89EFAE1A03BCBA0B}" {
+       Bone "w_cannon_rotater"
+       Axis Y
+       Op Rotate
+       Amount "rad(AimX)"
+      }
+      AnimSrcNodeProcTrBoneItem "{A752895E0756F7A5}" {
+       Bone "w_azimuth_lever"
+       Axis X
+       Op Rotate
+       Amount "rad(AimX * -15)"
+      }
+     }
+    }
+    AnimSrcNodePose AimingAnim {
+     Tags {
+      "TagItemUpdateColliders"
+     }
+     EditorPos 366.0 70.0
+     Source "Mortar.Default.Aiming"
+     Time "normalize(AimY, 45, 85)"
+    }
+    AnimSrcNodeIK2 MasterControl {
+     EditorPos 330.0 72.5
+     Child "GunnerWheelProc"
+     Chains {
+      AnimSrcIkBinding "{5033687424DA55A1}" {
+       IkTarget "RightArm"
+       IkChain "RightArm"
+      }
+      AnimSrcIkBinding "{254B5AD7E07C882B}" {
+       IkTarget "LeftArm"
+       IkChain "LeftArm"
+      }
+     }
+     Solver AnimSrcNodeIK2TwoBoneSolver "{C70866BF39957DBD}" {
+     }
+     Version 1
+    }
+    AnimSrcNodeProcTransform GunnerWheelProc {
+     EditorPos 334.5 72.5
+     Child "SOUND_GETIN"
+     Expression "1"
+     IkTargets {
+      AnimSrcNodeProcTrIkTargetItem "{1E33D7D1DFAC8050}" {
+       Operation Translate
+       Axis Y
+       Amount "0.0488 * (cos(rad(218.5 - AimY + AimX * 15)) - cos(rad(218.5 - AimY)))"
+       Space Model
+       IkTarget "RightArm"
+      }
+      AnimSrcNodeProcTrIkTargetItem "{C8FB5DA2E2E953BC}" {
+       Operation Translate
+       Axis X
+       Amount "-0.0488 * (sin(rad(218.5 - AimY + AimX * 15)) - sin(rad(218.5 - AimY)))"
+       Space Model
+       IkTarget "RightArm"
+      }
+     }
+    }
+    AnimSrcNodeEvent SOUND_GETIN {
+     EditorPos 339.0 72.5
+     Child "GunnerHandsB"
+     Events {
+      AnimSrcEventGeneric "{BF7C7F63185C6BEE}" {
+       Name "Sound"
+       MainPathOnly 1
+       Condition "!IsTag(\"TagUnconscious\")"
+       UserString "SOUND_CHAR_HANDGRAB.lefthand"
+       UserInt 5
+      }
+      AnimSrcEventGeneric "{D9B0C5C3EF9FFB12}" {
+       Name "Sound"
+       MainPathOnly 1
+       Condition "!IsTag(\"TagUnconscious\")"
+       UserString "SOUND_CHAR_MOVEMENT_FOOT_SCRAPE.leftfoot"
+      }
+      AnimSrcEventGeneric "{C8EF6139C7E08F25}" {
+       Name "Sound"
+       MainPathOnly 1
+       Condition "!IsTag(\"TagUnconscious\")"
+       UserString "SOUND_CHAR_MOVEMENT"
+       UserInt 3
+      }
+     }
+    }
+    AnimSrcNodeBlend GunnerHandsB {
+     EditorPos 343.5 72.5
+     BlendWeight "1"
+     Child0 "GunnerHandsT"
+     Child1 "GunnerFireQ"
+     IkTargets "Keep Singular From First"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodeIK2Target GunnerHandsT {
+     EditorPos 348.0 72.5
+     Child "GunnerCrankHands"
+     Chains {
+      AnimSrcIkTargetBinding "{C61AB486819828BA}" {
+       IkTarget "RightArm"
+       IkChain "RightArm"
+      }
+      AnimSrcIkTargetBinding "{27EF1578A52390A4}" {
+       IkTarget "LeftArm"
+       IkChain "LeftArm"
+      }
+     }
+    }
+    AnimSrcNodeQueue GunnerFireQ {
+     EditorPos 352.5 72.5
+     Child "GunnerIdleB"
+     QueueItems {
+      AnimSrcNodeQueueItem "{755284D13F65D663}" {
+       Child "GunnerFireSrc"
+       StartExpr "HasVariableChangedTo(Firing, true)"
+       BlendInTime 0.02
+       BlendOutTime 0.1
+       EnqueueMethod Enqueue
+      }
+     }
+    }
+    AnimSrcNodeSource GunnerFireSrc {
+     EditorPos 357.0 72.5
+     Source "Mortar.Default.GunnerFire"
+     Looptype "No Loop"
+    }
+    AnimSrcNodeBlend GunnerIdleB {
+     EditorPos 361.5 72.5
+     BlendWeight "1"
+     Child0 "GunnerCrankBody"
+     Child1 "GunnerIdleSrc"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodeSource GunnerIdleSrc {
+     EditorPos 366.0 72.5
+     Source "Mortar.Default.GunnerIdle"
+     Looptype "Loop"
+    }
+    AnimSrcNodeStateMachine GunnerCrankHands {
+     EditorPos 352.5 78
+     states {
+      AnimSrcNodeState Sit {
+       EditorPos 356.5 78
+       Child "AimingAnim"
+       StartCondition "1"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+      AnimSrcNodeState Leg {
+       EditorPos 359.5 80
+       Child "AimingAnim"
+       StartCondition "0"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+      AnimSrcNodeState Shot {
+       EditorPos 362.5 78
+       Child "AimingAnim"
+       StartCondition "0"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+      AnimSrcNodeState ReachOut {
+       EditorPos 365.5 80
+       Child "GunnerReachPose"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+      AnimSrcNodeState Turn {
+       EditorPos 368.5 78
+       Child "GunnerCrankPose"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+      AnimSrcNodeState Wait {
+       EditorPos 371.5 80
+       Child "GunnerCrankPose"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+      AnimSrcNodeState ReachBack {
+       EditorPos 374.5 78
+       Child "GunnerReachPose"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{588E8276E8810EC4}" {
+       FromState "Sit"
+       ToState "Leg"
+       Duration "0"
+       Condition "GetStateTime() > 0.5"
+      }
+      AnimSrcNodeTransition "{FA4113BAF3A9417F}" {
+       FromState "Leg"
+       ToState "Shot"
+       Duration "0"
+       Condition "Firing"
+      }
+      AnimSrcNodeTransition "{8D878F6116592694}" {
+       FromState "ReachOut"
+       ToState "Shot"
+       Duration "0.15"
+       Condition "Firing"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{1ACAE11E5FA73CE3}" {
+       FromState "Shot"
+       ToState "Leg"
+       Duration "0"
+       Condition "GetStateTime() > 1.2 && !Firing"
+      }
+      AnimSrcNodeTransition "{A9BB6B7432F6BF4A}" {
+       FromState "Leg"
+       ToState "ReachOut"
+       Duration "0.24"
+       Condition "abs(VariableDiff(AimY)) > 0.3 * GetDeltaTime()"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{9294E0347BABA96B}" {
+       FromState "ReachOut"
+       ToState "Turn"
+       Duration "0.24"
+       Condition "GetStateTime() > 0.15"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{26ABB7CFA4D7101E}" {
+       FromState "Turn"
+       ToState "Wait"
+       Duration "0"
+       Condition "!(abs(VariableDiff(AimY)) > 0.3 * GetDeltaTime())"
+      }
+      AnimSrcNodeTransition "{8031859C6D01C4AE}" {
+       FromState "Wait"
+       ToState "Turn"
+       Duration "0"
+       Condition "abs(VariableDiff(AimY)) > 0.3 * GetDeltaTime()"
+      }
+      AnimSrcNodeTransition "{08060687458880D6}" {
+       FromState "Wait"
+       ToState "ReachBack"
+       Duration "0.3"
+       Condition "GetStateTime() > 0.7"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{A9EBDDC634ECA03F}" {
+       FromState "ReachBack"
+       ToState "Turn"
+       Duration "0.25"
+       Condition "abs(VariableDiff(AimY)) > 0.3 * GetDeltaTime()"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{2BC258BEF8831645}" {
+       FromState "ReachBack"
+       ToState "Leg"
+       Duration "0.32"
+       Condition "GetStateTime() > 0.18"
+       BlendFn "S"
+      }
+     }
+    }
+    AnimSrcNodeStateMachine GunnerCrankBody {
+     EditorPos 366 78
+     states {
+      AnimSrcNodeState Sit {
+       EditorPos 370 78
+       Child "AimingAnim"
+       StartCondition "1"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+      AnimSrcNodeState Leg {
+       EditorPos 373 80
+       Child "AimingAnim"
+       StartCondition "0"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+      AnimSrcNodeState Shot {
+       EditorPos 376 78
+       Child "AimingAnim"
+       StartCondition "0"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+      AnimSrcNodeState ReachOut {
+       EditorPos 379 80
+       Child "GunnerReachPose"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+      AnimSrcNodeState Turn {
+       EditorPos 382 78
+       Child "GunnerCrankPose"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+      AnimSrcNodeState Wait {
+       EditorPos 385 80
+       Child "GunnerCrankPose"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+      AnimSrcNodeState ReachBack {
+       EditorPos 388 78
+       Child "GunnerReachPose"
+       TimeStorage "Real Time"
+       IsExit 0
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{1504C4FF0E0D91F4}" {
+       FromState "Sit"
+       ToState "Leg"
+       Duration "0"
+       Condition "GetStateTime() > 0.5"
+      }
+      AnimSrcNodeTransition "{87FD43847E05B441}" {
+       FromState "Leg"
+       ToState "Shot"
+       Duration "0"
+       Condition "Firing"
+      }
+      AnimSrcNodeTransition "{B7856A66832753E6}" {
+       FromState "ReachOut"
+       ToState "Shot"
+       Duration "0.15"
+       Condition "Firing"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{C7627B7FE8083DE8}" {
+       FromState "Shot"
+       ToState "Leg"
+       Duration "0"
+       Condition "GetStateTime() > 1.2 && !Firing"
+      }
+      AnimSrcNodeTransition "{313266D8A51B8714}" {
+       FromState "Leg"
+       ToState "ReachOut"
+       Duration "0.24"
+       Condition "abs(VariableDiff(AimY)) > 0.3 * GetDeltaTime()"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{C5DE57D9072D06FB}" {
+       FromState "ReachOut"
+       ToState "Turn"
+       Duration "0.24"
+       Condition "GetStateTime() > 0.15"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{B832041286A3E0A0}" {
+       FromState "Turn"
+       ToState "Wait"
+       Duration "0"
+       Condition "!(abs(VariableDiff(AimY)) > 0.3 * GetDeltaTime())"
+      }
+      AnimSrcNodeTransition "{35C0FC9F083B8848}" {
+       FromState "Wait"
+       ToState "Turn"
+       Duration "0"
+       Condition "abs(VariableDiff(AimY)) > 0.3 * GetDeltaTime()"
+      }
+      AnimSrcNodeTransition "{80AF9FACD419CC71}" {
+       FromState "Wait"
+       ToState "ReachBack"
+       Duration "0.3"
+       Condition "GetStateTime() > 0.7"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{1E076AC989062B15}" {
+       FromState "ReachBack"
+       ToState "Turn"
+       Duration "0.25"
+       Condition "abs(VariableDiff(AimY)) > 0.3 * GetDeltaTime()"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{646B409B8B9CFD13}" {
+       FromState "ReachBack"
+       ToState "Leg"
+       Duration "0.32"
+       Condition "GetStateTime() > 0.18"
+       BlendFn "S"
+      }
+     }
+    }
+    AnimSrcNodePose GunnerReachPose {
+     EditorPos 380 78
+     Source "Mortar.Default.AimingReach"
+     Time "normalize(AimY, 45, 85)"
+    }
+    AnimSrcNodePose GunnerCrankPose {
+     EditorPos 380 80
+     Source "Mortar.Default.AimingCrank"
+     Time "normalize(AimY, 45, 85)"
+    }
+    AnimSrcNodeCtxBegin FireMasterControl {
+     EditorPos 330.0 75.0
+     Child "Fire_LeftB"
+    }
+    AnimSrcNodeBlend Fire_LeftB {
+     EditorPos 334.5 75.0
+     BlendWeight "IsLeftSide"
+     Child0 "FireRightG"
+     Child1 "FireLeftG"
+     Optimization "Skip blended out"
+     SelectMainPath 1
+    }
+    AnimSrcNodeGroupSelect FireRightG {
+     EditorPos 339.0 75.0
+     Child "FireLeftCtxEnd"
+     Group "Mortar"
+     Column "Default"
+    }
+    AnimSrcNodeGroupSelect FireLeftG {
+     EditorPos 343.5 75.0
+     Child "FireLeftCtxEnd"
+     Group "Mortar"
+     Column "Fire_Left"
+    }
+    AnimSrcNodeCtxEnd FireLeftCtxEnd {
+     EditorPos 348.0 75.0
+     Child "FireMasterControl02"
+    }
+    AnimSrcNodeStateMachine FireMasterControl02 {
+     Tags {
+      "TagLItemAction"
+     }
+     EditorPos 352.5 75.0
+     states {
+      AnimSrcNodeState Drop {
+       Tags {
+        "TagLItemAction" "TagFireReady" "Exit" "TagExit"
+       }
+       EditorPos 336 79.7
+       Child "DropStanceB"
+       StartCondition "false"
+       TimeStorage "Real Time"
+       IsExit 1
+      }
+      AnimSrcNodeState Start {
+       Tags {
+        "TagLItemAction"
+       }
+       EditorPos 331 79.7
+       Child "MortarFireStart"
+       StartCondition "true"
+       TimeStorage "Real Time"
+       IsExit 1
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{7CC4CD033E7057C6}" {
+       FromState "Start"
+       ToState "Drop"
+       Duration "0.06"
+       Condition "RemainingTimeLess(0.04)"
+       PostEval 1
+      }
+     }
+    }
+    AnimSrcNodeEvent MortarFireStart {
+     EditorPos 357.0 75.0
+     Child "LoadStanceB"
+     Events {
+      AnimSrcEventGeneric "{4F37CB4B7B77E191}" {
+       Name "MortarFireStart"
+      }
+     }
+    }
+    AnimSrcNodeBlend LoadStanceB {
+     EditorPos 361.5 75.0
+     BlendWeight "Stance == 0"
+     Child0 "LoadCroN"
+     Child1 "LoadErcN"
+     Optimization "Skip blended out"
+     SelectMainPath 1
+    }
+    AnimSrcNodeBlendN LoadErcN {
+     EditorPos 366.0 75.0
+     BlendWeight "AimY"
+     Thresholds {
+      45 55 65 75 85
+     }
+     Children {
+      "LoadErc45Src" "LoadErc55Src" "LoadErc65Src" "LoadErc75Src" "LoadErc85Src"
+     }
+     IsCyclic 0
+    }
+    AnimSrcNodeSource LoadErc45Src {
+     EditorPos 330.0 77.5
+     Source "Mortar.LoadErc45"
+     Looptype "No Loop"
+     Predictions {
+      AnimSrcNodePrediction ItemUsePrediction {
+       Name "ItemUsePrediction"
+       Bone "EntityPosition"
+       PercentTime 0.5
+      }
+     }
+    }
+    AnimSrcNodeSource LoadErc55Src {
+     EditorPos 334.5 77.5
+     Source "Mortar.LoadErc55"
+     Looptype "No Loop"
+     Predictions {
+      AnimSrcNodePrediction ItemUsePrediction {
+       Name "ItemUsePrediction"
+       Bone "EntityPosition"
+       PercentTime 0.5
+      }
+     }
+    }
+    AnimSrcNodeSource LoadErc65Src {
+     EditorPos 339.0 77.5
+     Source "Mortar.LoadErc65"
+     Looptype "No Loop"
+     Predictions {
+      AnimSrcNodePrediction ItemUsePrediction {
+       Name "ItemUsePrediction"
+       Bone "EntityPosition"
+       PercentTime 0.5
+      }
+     }
+    }
+    AnimSrcNodeSource LoadErc75Src {
+     EditorPos 343.5 77.5
+     Source "Mortar.LoadErc75"
+     Looptype "No Loop"
+     Predictions {
+      AnimSrcNodePrediction ItemUsePrediction {
+       Name "ItemUsePrediction"
+       Bone "EntityPosition"
+       PercentTime 0.5
+      }
+     }
+    }
+    AnimSrcNodeSource LoadErc85Src {
+     EditorPos 348.0 77.5
+     Source "Mortar.LoadErc85"
+     Looptype "No Loop"
+     Predictions {
+      AnimSrcNodePrediction ItemUsePrediction {
+       Name "ItemUsePrediction"
+       Bone "EntityPosition"
+       PercentTime 0.5
+      }
+     }
+    }
+    AnimSrcNodeBlendN LoadCroN {
+     EditorPos 352.5 77.5
+     BlendWeight "AimY"
+     Thresholds {
+      45 55 65 75 85
+     }
+     Children {
+      "LoadCro45Src" "LoadCro55Src" "LoadCro65Src" "LoadCro75Src" "LoadCro85Src"
+     }
+     IsCyclic 0
+    }
+    AnimSrcNodeSource LoadCro45Src {
+     EditorPos 357.0 77.5
+     Source "Mortar.LoadCro45"
+     Looptype "No Loop"
+     Predictions {
+      AnimSrcNodePrediction ItemUsePrediction {
+       Name "ItemUsePrediction"
+       Bone "EntityPosition"
+       PercentTime 0.5
+      }
+     }
+    }
+    AnimSrcNodeSource LoadCro55Src {
+     EditorPos 361.5 77.5
+     Source "Mortar.LoadCro55"
+     Looptype "No Loop"
+     Predictions {
+      AnimSrcNodePrediction ItemUsePrediction {
+       Name "ItemUsePrediction"
+       Bone "EntityPosition"
+       PercentTime 0.5
+      }
+     }
+    }
+    AnimSrcNodeSource LoadCro65Src {
+     EditorPos 366.0 77.5
+     Source "Mortar.LoadCro65"
+     Looptype "No Loop"
+     Predictions {
+      AnimSrcNodePrediction ItemUsePrediction {
+       Name "ItemUsePrediction"
+       Bone "EntityPosition"
+       PercentTime 0.5
+      }
+     }
+    }
+    AnimSrcNodeSource LoadCro75Src {
+     EditorPos 330.0 80.0
+     Source "Mortar.LoadCro75"
+     Looptype "No Loop"
+     Predictions {
+      AnimSrcNodePrediction ItemUsePrediction {
+       Name "ItemUsePrediction"
+       Bone "EntityPosition"
+       PercentTime 0.5
+      }
+     }
+    }
+    AnimSrcNodeSource LoadCro85Src {
+     EditorPos 334.5 80.0
+     Source "Mortar.LoadCro85"
+     Looptype "No Loop"
+     Predictions {
+      AnimSrcNodePrediction ItemUsePrediction {
+       Name "ItemUsePrediction"
+       Bone "EntityPosition"
+       PercentTime 0.5
+      }
+     }
+    }
+    AnimSrcNodeBlend DropStanceB {
+     EditorPos 339.0 80.0
+     BlendWeight "Stance == 0"
+     Child0 "DropCroN"
+     Child1 "DropErcN"
+     Optimization "Skip blended out"
+     SelectMainPath 1
+    }
+    AnimSrcNodeBlendN DropErcN {
+     EditorPos 343.5 80.0
+     BlendWeight "AimY"
+     Thresholds {
+      45 55 65 75 85
+     }
+     Children {
+      "DropErc45Src" "DropErc55Src" "DropErc65Src" "DropErc75Src" "DropErc85Src"
+     }
+     IsCyclic 0
+    }
+    AnimSrcNodeSource DropErc45Src {
+     EditorPos 348.0 80.0
+     Source "Mortar.DropErc45"
+     Looptype "No Loop"
+    }
+    AnimSrcNodeSource DropErc55Src {
+     EditorPos 352.5 80.0
+     Source "Mortar.DropErc55"
+     Looptype "No Loop"
+    }
+    AnimSrcNodeSource DropErc65Src {
+     EditorPos 357.0 80.0
+     Source "Mortar.DropErc65"
+     Looptype "No Loop"
+    }
+    AnimSrcNodeSource DropErc75Src {
+     EditorPos 361.5 80.0
+     Source "Mortar.DropErc75"
+     Looptype "No Loop"
+    }
+    AnimSrcNodeSource DropErc85Src {
+     EditorPos 366.0 80.0
+     Source "Mortar.DropErc85"
+     Looptype "No Loop"
+    }
+    AnimSrcNodeBlendN DropCroN {
+     EditorPos 330.0 82.5
+     BlendWeight "AimY"
+     Thresholds {
+      45 55 65 75 85
+     }
+     Children {
+      "DropCro45Src" "DropCro55Src" "DropCro65Src" "DropCro75Src" "DropCro85Src"
+     }
+     IsCyclic 0
+    }
+    AnimSrcNodeSource DropCro45Src {
+     EditorPos 334.5 82.5
+     Source "Mortar.DropCro45"
+     Looptype "No Loop"
+    }
+    AnimSrcNodeSource DropCro55Src {
+     EditorPos 339.0 82.5
+     Source "Mortar.DropCro55"
+     Looptype "No Loop"
+    }
+    AnimSrcNodeSource DropCro65Src {
+     EditorPos 343.5 82.5
+     Source "Mortar.DropCro65"
+     Looptype "No Loop"
+    }
+    AnimSrcNodeSource DropCro75Src {
+     EditorPos 348.0 82.5
+     Source "Mortar.DropCro75"
+     Looptype "No Loop"
+    }
+    AnimSrcNodeSource DropCro85Src {
+     EditorPos 352.5 82.5
+     Source "Mortar.DropCro85"
+     Looptype "No Loop"
+    }
+   }
+  }
+ }
+}

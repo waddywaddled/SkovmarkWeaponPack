@@ -1,0 +1,70 @@
+GenericEntity : "{E0DDD854DF1DE9E2}Prefabs/Items/Core/DeployablePart_Main_Base.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  MeshObject "{618CCE7DA704C856}" {
+   Object "{46A1BF6ED527E715}Assets/Weapons/Mortars/SKV_M2/SKV_M2Mortar_Baseplate.xob"
+  }
+  SCR_DeployableInventoryItemInventoryComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName SCR_ItemHintUIInfo "{5222EB4D07D865FA}" {
+     Name "M2 Mortar Baseplate"
+     Description "Baseplate of the M2 mortar. Lay it flat where the mortar should stand, the open side towards the target."
+     m_aItemHints {
+      SCR_DeployableHintUIInfo "{6550AB11AF606194}" {
+       Description "M2 Mortar"
+      }
+      SCR_InventoryItemHintUIInfo "{8E6FDC360A5748BD}" : "{CD2C954E8E9D618B}Configs/Inventory/ItemHints/DeployableItem_WearableBackslot_ItemHint.conf" {
+      }
+      SCR_CombiningInventoryItemHintUIInfo "{836D6C42130B6529}" : "{81214984C3168F53}Configs/Inventory/ItemHints/DeployableItem_ToolRequirement_ItemHint.conf" {
+       Description "#AR-FieldManual_Page_FieldShovel_Title"
+      }
+     }
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 5.8
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{618CE8B9D3EA28BE}" {
+      CameraOrbitAngles -20 -40 0
+      CameraDistanceToItem 0.4
+     }
+    }
+   }
+   WbPlacementFromAttributes 0
+  }
+  SCR_MultiPartDeployableItemComponent "{61B46B9C8F38F759}" {
+   m_aVariants {
+    SCR_DeployableVariantContainer "{36B3C14EC365E52C}" {
+     m_sReplacementPrefab "{E7EB6A58E9D9AE7B}Prefabs/Weapons/Mortars/SKV_M2/SKV_Mortar_M2.et"
+     m_sPreviewObject "{AE9436891967DCE0}Assets/Weapons/Mortars/SKV_M2/SKV_M2Mortar.xob"
+     m_aRequiredElements {
+      SCR_RequiredDeployablePart "{E8F5745527C8353B}" {
+       m_sPrefab "{2C7F2E20A4249439}Prefabs/Items/Equipment/Mortars/SKV_M2/SKV_Part_M2_Barrel.et"
+       m_sPartName "M2 Mortar Barrel"
+      }
+     }
+     m_fMaxAllowedTilt 25
+     m_SurfaceValidator SCR_NoVehicleSurfaceValidation "{2241E41F25D552EA}" {
+     }
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{618CCE7DB8D53A4E}" {
+   WornModel "{0E51B2B42FDA7DFD}Assets/Items/Equipment/Backpacks/Backpack_TeamWeaponBag/Backpack_TeamWeaponBag.xob"
+   WornMaterialsOverride {
+    "{8264AE9AB6E662D4}Assets/Items/Equipment/Backpacks/Backpack_TeamWeaponBag/Data/Backpack_TeamWeaponBag_US.emat"
+   }
+   ItemModel "{46A1BF6ED527E715}Assets/Weapons/Mortars/SKV_M2/SKV_M2Mortar_Baseplate.xob"
+   DeflatedModel "{1478285B39FB7CD0}Assets/Items/Equipment/Backpacks/Backpack_TeamWeaponBag/Backpack_TeamWeaponBag_Inflated.xob"
+  }
+  ActionsManagerComponent "{508AB5952B584B2E}" {
+   additionalActions {
+    SCR_DeployMultiPartInventoryItemAction "{61B48E9F0815DDEA}" {
+     UIInfo SCR_ActionContextUIInfo "{61B48E9F567C096C}" {
+      Description "M2 Mortar"
+     }
+    }
+   }
+  }
+ }
+}

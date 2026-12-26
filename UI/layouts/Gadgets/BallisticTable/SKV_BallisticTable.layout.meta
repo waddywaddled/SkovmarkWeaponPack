@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{92CA643D1A9D798D}UI/layouts/Gadgets/BallisticTable/SKV_BallisticTable.layout"
+ Configurations {
+  LayoutResourceClass PC {
+  }
+  LayoutResourceClass XBOX_ONE : PC {
+  }
+  LayoutResourceClass XBOX_SERIES : PC {
+  }
+  LayoutResourceClass PS4 : PC {
+  }
+  LayoutResourceClass PS5 : PC {
+  }
+  LayoutResourceClass HEADLESS : PC {
+  }
+ }
+}

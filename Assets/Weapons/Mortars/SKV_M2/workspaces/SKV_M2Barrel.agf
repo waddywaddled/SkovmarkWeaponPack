@@ -1,0 +1,146 @@
+AnimSrcGraphFile {
+ Sheets {
+  AnimSrcGraphSheet Master {
+   Nodes {
+    AnimSrcNodeStateMachine MasterControl {
+     EditorPos 0.0 0.0
+     states {
+      AnimSrcNodeState FrontHold {
+       EditorPos -6.0 2.0
+       Child "FrontHoldB"
+       StartCondition "Stance != 0 || MovementSpeed <= 2.12"
+      }
+      AnimSrcNodeState OnShoulder {
+       EditorPos 6.0 2.0
+       Child "ShoulderB"
+       StartCondition "Stance == 0 && MovementSpeed > 2.12"
+      }
+      AnimSrcNodeState Lift {
+       EditorPos -2.0 2.0
+       Child "LiftB"
+       StartCondition "false"
+       TimeStorage "Real Time"
+      }
+      AnimSrcNodeState Lower {
+       EditorPos 2.0 2.0
+       Child "LowerB"
+       StartCondition "false"
+       TimeStorage "Real Time"
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{BCF2828AB0B9BBD0}" {
+       FromState "FrontHold"
+       ToState "Lift"
+       Duration "0.14"
+       Condition "Stance == 0 && MovementSpeed > 2.12 && !(IsTag(\"TagClimb\") || IsTag(\"TagLadder\") || IsTag(\"TagSwimming\") || IsTag(\"TagMelee\"))"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{355E819FFE726455}" {
+       FromState "Lift"
+       ToState "OnShoulder"
+       Duration "0.14"
+       Condition "GetStateTime() > 0.36"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{FE2AEDF7175324F3}" {
+       FromState "Lift"
+       ToState "FrontHold"
+       Duration "0.25"
+       Condition "((Stance != 0 || MovementSpeed < 2.06) && GetStateTime() < 0.22) || IsTag(\"TagClimb\") || IsTag(\"TagLadder\") || IsTag(\"TagSwimming\") || IsTag(\"TagMelee\")"
+       BlendFn "S"
+       Priority 1
+      }
+      AnimSrcNodeTransition "{0A19243D50E7FBE1}" {
+       FromState "OnShoulder"
+       ToState "Lower"
+       Duration "0.1"
+       Condition "(Stance != 0 || MovementSpeed < 2.06)"
+       BlendFn "S"
+      }
+      AnimSrcNodeTransition "{40E60F6447D0FDBF}" {
+       FromState "OnShoulder"
+       ToState "FrontHold"
+       Duration "0.3"
+       Condition "IsTag(\"TagClimb\") || IsTag(\"TagLadder\") || IsTag(\"TagSwimming\") || IsTag(\"TagMelee\")"
+       BlendFn "S"
+       Priority 1
+      }
+      AnimSrcNodeTransition "{4986524EE4132A52}" {
+       FromState "Lower"
+       ToState "FrontHold"
+       Duration "0.2"
+       Condition "GetStateTime() > 0.3 || IsTag(\"TagClimb\") || IsTag(\"TagLadder\") || IsTag(\"TagSwimming\") || IsTag(\"TagMelee\")"
+       BlendFn "S"
+       Priority 1
+      }
+      AnimSrcNodeTransition "{45D3BF71B3CA5CF0}" {
+       FromState "Lower"
+       ToState "OnShoulder"
+       Duration "0.25"
+       Condition "Stance == 0 && MovementSpeed > 2.12 && GetStateTime() < 0.2"
+       BlendFn "S"
+      }
+     }
+    }
+    AnimSrcNodeBlend FrontHoldB {
+     EditorPos -6.0 4.0
+     BlendWeight "1.0"
+     Child0 "Body"
+     Child1 "GripPose"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodeBlend LiftB {
+     EditorPos -2.0 4.0
+     BlendWeight "1.0"
+     Child0 "FrontHoldB"
+     Child1 "LiftAnim"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodeBlend LowerB {
+     EditorPos 2.0 4.0
+     BlendWeight "1.0"
+     Child0 "FrontHoldB"
+     Child1 "LowerAnim"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodeBlend ShoulderB {
+     EditorPos 6.0 4.0
+     BlendWeight "1.0"
+     Child0 "FrontHoldB"
+     Child1 "ShoulderInStep"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodeBufferUse Body {
+     EditorPos -8.0 6.0
+     BufferName "FullBody"
+    }
+    AnimSrcNodePose GripPose {
+     EditorPos -5.0 6.0
+     Source "Carry.Default.Idle"
+     Time "0"
+    }
+    AnimSrcNodeSource LiftAnim {
+     EditorPos -2.0 6.0
+     Source "Carry.Default.Lift"
+    }
+    AnimSrcNodeSource LowerAnim {
+     EditorPos 2.0 6.0
+     Source "Carry.Default.Lower"
+    }
+    AnimSrcNodeTimeUse ShoulderInStep {
+     EditorPos 6.0 6.0
+     Child "ShoulderAnim"
+     TimeName "LocomotionTime"
+     TimeType "Normalized Time"
+    }
+    AnimSrcNodeSourceSync ShoulderAnim {
+     EditorPos 6.0 8.0
+     Source "Carry.Default.Shoulder"
+     Looptype Loop
+     SyncLine "WalkRun"
+    }
+   }
+  }
+ }
+}

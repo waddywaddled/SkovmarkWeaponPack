@@ -1,0 +1,1692 @@
+AnimSetInstanceSource {
+ Template "{CD0E6C3490BF0847}anims/workspaces/player/player_main.ast"
+ ParentTemplates {
+  "{5243F3D5D0BEE57E}anims/workspaces/player/player_main_m72.asi"
+ }
+ IkPose "{D6C0FC9649BD3FFB}Assets/Weapons/Mortars/SKV_M2/Anims/p_SKV_M2Barrel_ik.anm"
+ Lines {
+  AnimSetInstanceSource_Line "WeaponSwitching.ErcLow.Hide01" {
+   Resource "{A713CBEAEA4ACB1B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slot_backL_hide_low.anm"
+  }
+  AnimSetInstanceSource_Line "WeaponSwitching.ErcLow.Show01" {
+   Resource "{C012AF599B456D7A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slot_backL_show_low.anm"
+  }
+  AnimSetInstanceSource_Line "WeaponSwitching.ErcLow.Hide02" {
+   Resource "{8107E21FD2B5B6D1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slot_backR_hide_low.anm"
+  }
+  AnimSetInstanceSource_Line "WeaponSwitching.ErcLow.Show02" {
+   Resource "{6B9D8F335A36DD59}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slot_backR_show_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.RunB" {
+   Resource "{325FA26959816034}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.RunBL" {
+   Resource "{180527A48D4A5B84}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_runBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.RunBR" {
+   Resource "{84F830EBF4CC08A9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_runBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.RunF" {
+   Resource "{33D64B31933F4240}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.RunFL" {
+   Resource "{D481F72A746D3FD4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_runFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.RunFR" {
+   Resource "{A6F3D765A48CCFA2}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_runFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.RunL" {
+   Resource "{AED43D076A976ECD}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_runL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.RunR" {
+   Resource "{74BD144164BCF59F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_runR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.SprintF" {
+   Resource "{B7D535D76E28F65D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_sprintF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.SprintFL" {
+   Resource "{868832AF9FE26600}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_sprintFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.SprintFR" {
+   Resource "{5A8E95B4F4DEB2DB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_sprintFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.WalkB" {
+   Resource "{ABDDCD1EA1341ADA}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_walkB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.WalkBL" {
+   Resource "{6849FFC24E8837E6}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_walkBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.WalkBR" {
+   Resource "{714FB3CC54045652}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_walkBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.WalkF" {
+   Resource "{844B7B7310C5FC85}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_walkF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.WalkFL" {
+   Resource "{A6BF17F77F644B56}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_walkFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.WalkFR" {
+   Resource "{CA55DB6703E97E33}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_walkFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.WalkL" {
+   Resource "{F37B0A60D7A80B27}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_walkL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.WalkR" {
+   Resource "{EF002ECFAF37E7B1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_walkR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.WalkB" {
+   Resource "{ABDDCD1EA1341ADA}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_walkB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.WalkBL" {
+   Resource "{6849FFC24E8837E6}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_walkBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.WalkBR" {
+   Resource "{714FB3CC54045652}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_walkBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.WalkF" {
+   Resource "{844B7B7310C5FC85}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_walkF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.WalkFL" {
+   Resource "{A6BF17F77F644B56}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_walkFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.WalkFR" {
+   Resource "{CA55DB6703E97E33}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_walkFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.WalkL" {
+   Resource "{F37B0A60D7A80B27}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_walkL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.WalkR" {
+   Resource "{EF002ECFAF37E7B1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_walkR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.RunB" {
+   Resource "{325FA26959816034}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.RunBL" {
+   Resource "{180527A48D4A5B84}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_runBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.RunBR" {
+   Resource "{84F830EBF4CC08A9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_runBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.RunF" {
+   Resource "{33D64B31933F4240}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.RunFL" {
+   Resource "{D481F72A746D3FD4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_runFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.RunFR" {
+   Resource "{A6F3D765A48CCFA2}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_runFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.RunL" {
+   Resource "{AED43D076A976ECD}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_runL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.RunR" {
+   Resource "{74BD144164BCF59F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_runR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.SprintF" {
+   Resource "{B7D535D76E28F65D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_sprintF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.SprintFL" {
+   Resource "{868832AF9FE26600}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_sprintFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.SprintFR" {
+   Resource "{5A8E95B4F4DEB2DB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_sprintFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunB" {
+   Resource "{DEDC998680379F4B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunBL" {
+   Resource "{EAD01A9B572A395B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_runBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunBR" {
+   Resource "{55A258AB9A04BB37}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_runBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunF" {
+   Resource "{9CA6A704E91BA059}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunFL" {
+   Resource "{9BF1D9395EC1CB2B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_runFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunFR" {
+   Resource "{EA277F7BE11236CF}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_runFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkB" {
+   Resource "{884297384CE5FD6B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_walkB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkBL" {
+   Resource "{7B8A779799AA3F49}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_walkBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkBR" {
+   Resource "{4E0DD0401E22AA90}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_walkBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkF" {
+   Resource "{6E6F444FEA35D71A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_walkF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkFL" {
+   Resource "{7F835CA96AE27376}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_walkFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkFR" {
+   Resource "{FF9C198462625B23}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_walkFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunB" {
+   Resource "{65AC6DA3F0D7E705}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunBL" {
+   Resource "{0753A54FB1FCD825}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_runBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunBR" {
+   Resource "{E531417B0F3AE720}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_runBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunF" {
+   Resource "{634ED10F83162BA1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunFL" {
+   Resource "{441950CA0EB0B0C3}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_runFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunFR" {
+   Resource "{8A1280A83922C335}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_runFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkB" {
+   Resource "{1955A481988EEB56}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkBL" {
+   Resource "{F7750F0E3A1FE149}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkBR" {
+   Resource "{198D634240EB866F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkF" {
+   Resource "{5E7E532A5AFA84B7}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkFL" {
+   Resource "{A88BB7E58DEA2BEB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkFR" {
+   Resource "{C9CA4929DAEA8E0B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroLow.Idle" {
+   Resource "{DC46D06DAC79264F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_idle_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroLow.Turn0" {
+   Resource "{58C1794C056DB3C6}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_turn_0_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroLow.TurnL180" {
+   Resource "{F558F9042DBD80A4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_turnL_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroLow.TurnL90" {
+   Resource "{2B71AF56B9DA2573}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_turnL_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroLow.TurnR180" {
+   Resource "{1100BFB9D7F1BB42}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_turnR_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroLow.TurnR90" {
+   Resource "{DF58CD3E979624A1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_turnR_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcLow.Idle" {
+   Resource "{B83CA50481F9755F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_idle_low_breath.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcLow.Turn0" {
+   Resource "{AC349CA3B66F9178}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_turn_0_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcLow.TurnL180" {
+   Resource "{B1C67B72A7A71E4F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_turnL_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcLow.TurnL90" {
+   Resource "{A2D1B1D0DCE4489F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_turnL_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcLow.TurnR180" {
+   Resource "{0009D0F017682D73}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_turnR_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcLow.TurnR90" {
+   Resource "{74200C94498D0684}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_turnR_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.GoCrouch" {
+   Resource "{A626D36A05F27BEE}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_trans_cro_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneADS.GoCrouch" {
+   Resource "{8E8B2003EB3B3CDC}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_cro_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.GoCrouch" {
+   Resource "{8E8B2003EB3B3CDC}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_cro_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.GoCrouchMove" {
+   Resource "{441AC5A49CF47FAC}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_transMove_cro_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.GoErect" {
+   Resource "{A9BDABFBDC2A285F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_trans_erc_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneADS.GoErect" {
+   Resource "{F526811BA4081A27}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_erc_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.GoErect" {
+   Resource "{F526811BA4081A27}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_erc_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.GoErectMove" {
+   Resource "{F526811BA4081A27}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_erc_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.GoProne" {
+   Resource "{1F70B0DCC04196D9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_trans_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.GoProne" {
+   Resource "{422B6A4286312CAB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_trans_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.GoProneMove" {
+   Resource "{C2927288F1B91291}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_transMove_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.PneLow.Idle" {
+   Resource "{40A1F255399DFB17}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_idle_breath.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.PneLow.Turn0" {
+   Resource "{26841385E46CF168}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_turn_0_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.PneRas.Turn0" {
+   Resource "{26841385E46CF168}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_turn_0_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.PneLow.TurnL180" {
+   Resource "{AE734EF0F13CAA9E}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_turnL_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.PneRas.TurnL180" {
+   Resource "{AE734EF0F13CAA9E}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_turnL_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.PneLow.TurnL90" {
+   Resource "{0107B266F283C68F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_turnL_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.PneRas.TurnL90" {
+   Resource "{0107B266F283C68F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_turnL_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.PneLow.TurnR180" {
+   Resource "{D237747FB4BF3AB0}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_turnR_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.PneRas.TurnR180" {
+   Resource "{D237747FB4BF3AB0}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_turnR_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.PneLow.TurnR90" {
+   Resource "{028ACC7EF07DD9FD}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_turnR_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.PneRas.TurnR90" {
+   Resource "{028ACC7EF07DD9FD}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_turnR_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "MeleeAttacks.CroLow.MeleeAttack01" {
+   Resource "{49F8806D9D81C8CD}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_attack_slash_melee_low.anm"
+  }
+  AnimSetInstanceSource_Line "MeleeAttacks.ErcLow.MeleeAttack01" {
+   Resource "{805D7FE27AA3D4CF}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_attack_slash_melee_low.anm"
+  }
+  AnimSetInstanceSource_Line "WeaponSwitching.PneLow.Hide01" {
+   Resource "{FB2503A004AF655F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_slot_backL_hide_low.anm"
+  }
+  AnimSetInstanceSource_Line "WeaponSwitching.PneLow.Hide02" {
+   Resource "{4A461E1FE63C98D2}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_slot_backR_hide_low.anm"
+  }
+  AnimSetInstanceSource_Line "WeaponSwitching.PneLow.Show01" {
+   Resource "{43C166527B6106CE}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_slot_backL_show_low.anm"
+  }
+  AnimSetInstanceSource_Line "WeaponSwitching.PneLow.Show02" {
+   Resource "{5932A722C5EA542D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_slot_backR_show_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcLow.IdleVar01" {
+   Resource "{8844B199E8A129B1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_idle_low_var01.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcLow.IdleVar02" {
+   Resource "{99439C367466DE67}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_idle_low_var02.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcLow.IdleVar03" {
+   Resource "{1BB01FB1C82E54FF}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_idle_low_var03.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcLow.IdleVar04" {
+   Resource "{F5BEB3B1D0D88533}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_idle_low_var04.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcLow.IdleVar05" {
+   Resource "{2B9FE36F5056BFB6}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_idle_low_var05.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.Climb110" {
+   Resource "{A58F61DAD6793353}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_140_low_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.Climb150" {
+   Resource "{47F6BA1979847A8B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_150_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.Climb190" {
+   Resource "{F12A9BF7B236595C}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_190_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.Climb20" {
+   Resource "{F79BFFCE8FE84974}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_20_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.Climb80" {
+   Resource "{BD1BD0637DD5A3A4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_80_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.ClimbOver110In" {
+   Resource "{8991D6C65E78FFDB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_140_low_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.ClimbOver110Out" {
+   Resource "{B05302C6876CF5C9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_140_low_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.ClimbOver150In" {
+   Resource "{44510E9945284B3E}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_150_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.ClimbOver150Out" {
+   Resource "{270217A3F866BC70}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_150_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.ClimbOver190In" {
+   Resource "{6F094C61E1F6DA9A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_190_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.ClimbOver190Out" {
+   Resource "{05C6514FDBDE395E}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_190_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.ClimbOver20In" {
+   Resource "{DE78D56BA7B2B9D3}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_20_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.ClimbOver20Out" {
+   Resource "{FF42E68EA6966588}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_20_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.ClimbOver80In" {
+   Resource "{E5ACD35625680193}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_80_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.ClimbOver80Out" {
+   Resource "{C64C779726B98DAF}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_80_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcADS.SprintF" {
+   Resource "{FB65E00442114C68}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_sprintF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.SprintF" {
+   Resource "{FB65E00442114C68}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_sprintF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.SprintF" {
+   Resource "{FB65E00442114C68}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_sprintF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroADS.SprintF" {
+   Resource "{F9983621F77DDBAB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_sprintF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.SprintF" {
+   Resource "{F9983621F77DDBAB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_sprintF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.SprintF" {
+   Resource "{F9983621F77DDBAB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_sprintF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroADS.SprintFL" {
+   Resource "{5551D441BF1C8531}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_sprintFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.SprintFL" {
+   Resource "{5551D441BF1C8531}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_sprintFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.SprintFL" {
+   Resource "{5551D441BF1C8531}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_sprintFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroADS.SprintFR" {
+   Resource "{E5D417ED28823822}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_sprintFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.SprintFR" {
+   Resource "{E5D417ED28823822}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_sprintFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.SprintFR" {
+   Resource "{E5D417ED28823822}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_sprintFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcADS.SprintFL" {
+   Resource "{EC43CA1A7216357C}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_sprintFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.SprintFL" {
+   Resource "{EC43CA1A7216357C}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_sprintFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.SprintFL" {
+   Resource "{EC43CA1A7216357C}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_sprintFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcADS.SprintFR" {
+   Resource "{DF7B2278CE412350}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_sprintFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.SprintFR" {
+   Resource "{DF7B2278CE412350}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_sprintFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.SprintFR" {
+   Resource "{DF7B2278CE412350}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_sprintFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.AdjLow.Idle" {
+   Resource "{020F8FCB3B3D7C42}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_idle_low_breath_ADD.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.AdjLow.Turn0" {
+   Resource "{1A769A881630A6E8}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_turn_0_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.AdjLow.TurnL180" {
+   Resource "{58318A9803D93477}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_turnL_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.AdjLow.TurnL90" {
+   Resource "{BEFD221FAAC8AD22}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_turnL_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.AdjLow.TurnR180" {
+   Resource "{CA6A4983CC6D9212}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_turnR_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.AdjLow.TurnR90" {
+   Resource "{9A1909E900DE4874}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_turnR_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.GoCrouchAdj" {
+   Resource "{C1B4A207E04942E2}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_trans_cro_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.GoProneAdj" {
+   Resource "{4FC627C9548913D7}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_trans_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.GoErectAdj" {
+   Resource "{C424BC8C183906D3}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_trans_adj_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.GoErectAdj" {
+   Resource "{798BB8C519170BC2}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_adj_low.anm"
+  }
+  AnimSetInstanceSource_Line "Falling.ErcRas.Forward" {
+   Resource "{A9D9892E5BEF296F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_fall.anm"
+  }
+  AnimSetInstanceSource_Line "Falling.ErcRas.LandHeavy" {
+   Resource "{82EB4F108F2FCCA0}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_land_high.anm"
+  }
+  AnimSetInstanceSource_Line "Falling.ErcRas.LandMedium" {
+   Resource "{0C97E5587F33B52D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_land_med.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunB_Down" {
+   Resource "{47E7D5E70FB55519}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunBL_Down" {
+   Resource "{A4F1894B0CCFB1C3}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_runBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunBR_Down" {
+   Resource "{3818DC68DDA6BC04}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_runBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunF_Down" {
+   Resource "{15846ED4B4183599}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunFL_Down" {
+   Resource "{99BAD9046F3F6F6F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_runFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunFR_Down" {
+   Resource "{3B9E020620ADF5A9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_runFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkB_Down" {
+   Resource "{E4A039C6510178F5}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_walkB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkBL_Down" {
+   Resource "{7042D93D0BD5233E}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_walkBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkBR_Down" {
+   Resource "{500DEE7B6D572781}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_walkBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkF_Down" {
+   Resource "{94E9E281F233CDDE}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_walkF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkFL_Down" {
+   Resource "{9C13DB70BC65E6DB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_walkFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkFR_Down" {
+   Resource "{B2AF19F0520828D4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_walkFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunB_Up" {
+   Resource "{7B90F5B7FC68FAEA}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunBL_Up" {
+   Resource "{532C0BDFE3F76574}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_runBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunBR_Up" {
+   Resource "{8C9C4B68E9F86119}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_runBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunF_Up" {
+   Resource "{5477BE47B3274A17}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunFL_Up" {
+   Resource "{F37D4A91BE547305}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_runFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.RunFR_Up" {
+   Resource "{F23FF54C3FBCDDE1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_runFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkB_Up" {
+   Resource "{53D3CE774364EBDE}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_walkB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkBL_Up" {
+   Resource "{C005B6EB9B0AE926}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_walkBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkBR_Up" {
+   Resource "{653C12D46A40BF68}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_walkBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkF_Up" {
+   Resource "{C33408B75F11F29C}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_walkF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkFL_Up" {
+   Resource "{0AFED157AC58487D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_walkFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroLow.WalkFR_Up" {
+   Resource "{C9E42E74D865507F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_walkFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunB_Down" {
+   Resource "{0293C04BACF77C01}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunBL_Down" {
+   Resource "{4FF2A4246D917066}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_runBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunBR_Down" {
+   Resource "{7535B8F59E50C561}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_runBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunF_Down" {
+   Resource "{4E7C762652C1BABF}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunFL_Down" {
+   Resource "{A8F8AE00CE5E6552}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_runFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunFR_Down" {
+   Resource "{35AE121EB82A15DA}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_runFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkB_Down" {
+   Resource "{3EE5A4392B53BCA0}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_walkB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkBL_Down" {
+   Resource "{A61CD702343A4029}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_walkBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkBR_Down" {
+   Resource "{18091C5AF0939F16}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_walkBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkF_Down" {
+   Resource "{9BB4DAFC1FE60B94}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_walkF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkFL_Down" {
+   Resource "{AD4D09D8A1780353}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_walkFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkFR_Down" {
+   Resource "{F56D7183BEF65875}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_walkFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkB_Up" {
+   Resource "{7E09CD1EB5955935}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_walkB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkBL_Up" {
+   Resource "{55A3AFD02E732A57}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_walkBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkBR_Up" {
+   Resource "{650864D3D85DCB26}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_walkBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkF_Up" {
+   Resource "{333C8A58E69B9D90}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_walkF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkFL_Up" {
+   Resource "{DC5EFA187DA04722}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_walkFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkFR_Up" {
+   Resource "{2FDD9B362F26A673}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_walkFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunB_Up" {
+   Resource "{8A445E443C6CA51D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunBL_Up" {
+   Resource "{AB974B67F28BDFB1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_runBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunBR_Up" {
+   Resource "{E0E0BBD0B639B398}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_runBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunF_Up" {
+   Resource "{17F2FF1318A26A4C}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunFL_Up" {
+   Resource "{7D6B523DB468E02F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_runFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.RunFR_Up" {
+   Resource "{3C754F07BB030AAC}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_runFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.EvadeL" {
+   Resource "{08ACE1FFD0923153}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_roll_L_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneLow.EvadeR" {
+   Resource "{D0D86DC110827323}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_roll_R_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroAdjLow.Turn0" {
+   Resource "{EDF018ACEF74ED32}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_turn_0_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroAdjLow.TurnL180" {
+   Resource "{CA387F8786198EB3}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_turnL_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroAdjLow.TurnL90" {
+   Resource "{1F7C58619DB2D155}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_turnL_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroAdjLow.TurnR180" {
+   Resource "{B6A58981DADE40B6}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_turnR_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroAdjLow.TurnR90" {
+   Resource "{05689AFC199F07AC}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_turnR_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroAdjLow.Idle" {
+   Resource "{DC46D06DAC79264F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_idle_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.ErcLow.GoCro" {
+   Resource "{A626D36A05F27BEE}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_trans_cro_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.PneLow.GoCro" {
+   Resource "{8E8B2003EB3B3CDC}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_cro_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.ErcAdjLow.GoCroAdj" {
+   Resource "{66ECCC4E4F69EA25}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_trans_cro_adj_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.PneLow.GoCroAdj" {
+   Resource "{CE48C339F29FF722}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_cro_adj_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.CroLow.GoErc" {
+   Resource "{A9BDABFBDC2A285F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_trans_erc_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.PneLow.GoErc" {
+   Resource "{F526811BA4081A27}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_erc_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.CroAdjLow.GoErcAdj" {
+   Resource "{A380BFC4FE916E1E}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_trans_adj_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.PneLow.GoErcAdj" {
+   Resource "{798BB8C519170BC2}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_adj_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.ErcAdjLow.GoPne" {
+   Resource "{4FC627C9548913D7}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_trans_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.CroAdjLow.GoPne" {
+   Resource "{C191F658A384799A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_trans_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.CroLow.GoPne" {
+   Resource "{1F70B0DCC04196D9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_trans_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.ErcLow.GoPne" {
+   Resource "{422B6A4286312CAB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_trans_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.CroLow.GoPneMove" {
+   Resource "{FAC6ED36523BFC53}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_transMove_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.CroRas.GoPneMove" {
+   Resource "{FAC6ED36523BFC53}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_transMove_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.ErcLow.GoPneMove" {
+   Resource "{C2927288F1B91291}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_transMove_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.ErcRas.GoPneMove" {
+   Resource "{C2927288F1B91291}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_transMove_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.PneLow.GoCroMove" {
+   Resource "{441AC5A49CF47FAC}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_transMove_cro_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.PneRas.GoCroMove" {
+   Resource "{441AC5A49CF47FAC}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_transMove_cro_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.PneLow.GoErcMove" {
+   Resource "{97BCFB5608DBAF45}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_transMove_erc_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.PneRas.GoErcMove" {
+   Resource "{97BCFB5608DBAF45}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_transMove_erc_low.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroAdjLow.RFootStep_B" {
+   Resource "{455681891C48E820}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_small_RFoot_step_low_B.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroAdjLow.RFootStep_F" {
+   Resource "{57EBFE660AB7DBF4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_small_RFoot_step_low_F.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroAdjLow.RFootStep_L" {
+   Resource "{571BC05498B87250}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_small_RFoot_step_low_L.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroAdjLow.RFootStep_R" {
+   Resource "{857C945E7C83B5C7}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_small_RFoot_step_low_R.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroAdjLow.Step_0" {
+   Resource "{67C8798F2EA2A78F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_small_step_low_0.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroLow.RFootStep_B" {
+   Resource "{6EB45DC81D9EBFD1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_small_RFoot_step_low_B.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroLow.RFootStep_F" {
+   Resource "{248D185EBE4174F5}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_small_RFoot_step_low_F.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroLow.RFootStep_L" {
+   Resource "{59C9B77B077FA79F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_small_RFoot_step_low_L.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroLow.RFootStep_R" {
+   Resource "{1FF341C1E4F1C9BD}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_small_RFoot_step_low_R.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroLow.Step_0" {
+   Resource "{FE0A00B3BED01813}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_small_step_low_0.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcAdjLow.RFootStep_B" {
+   Resource "{157DC19F2C12B95F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_small_RFoot_step_low_B.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcAdjLow.RFootStep_F" {
+   Resource "{9F675A421C59D8A5}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_small_RFoot_step_low_F.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcAdjLow.RFootStep_L" {
+   Resource "{AC01D1E384277052}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_small_RFoot_step_low_L.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcAdjLow.RFootStep_R" {
+   Resource "{DFD4B20130B7A17B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_small_RFoot_step_low_R.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcAdjLow.Step_0" {
+   Resource "{019B3A305585B50A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_small_step_low_0.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcLow.RFootStep_B" {
+   Resource "{660A0D61298A3B5B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_small_RFoot_step_low_B.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcLow.RFootStep_F" {
+   Resource "{7382C8CE84D8516D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_small_RFoot_step_low_F.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcLow.RFootStep_L" {
+   Resource "{472D4DAC723310D6}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_small_RFoot_step_low_L.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcLow.RFootStep_R" {
+   Resource "{F6D6BD8B1205AE79}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_small_RFoot_step_low_R.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcLow.Step_0" {
+   Resource "{C78E171E7E20EB49}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_small_step_low_0.anm"
+  }
+  AnimSetInstanceSource_Line "Falling.ErcRas.ForwardLoop" {
+   Resource "{11BC62D373F5C206}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_fall_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.CroAdjLow.StopB" {
+   Resource "{1C0C4FC00B7D7153}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_stop_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.CroAdjLow.StopF" {
+   Resource "{1328AA4D8B9091D1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_stop_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.CroAdjLow.StopL" {
+   Resource "{825DCD0E7F790C8F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_stop_runL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.CroAdjLow.StopR" {
+   Resource "{799B0061CB13AC19}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_stop_runR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.CroLow.StopB" {
+   Resource "{4CF810F04C2B8E5D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_stop_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.CroLow.StopF" {
+   Resource "{120B123A64712FE1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_stop_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.CroLow.StopL" {
+   Resource "{0FB8A5B5A919C869}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_stop_runL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.CroLow.StopR" {
+   Resource "{F7A6FA4D70338FFF}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_stop_runR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.ErcAdjLow.StopB" {
+   Resource "{E3A15939030F2A1D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_stop_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.ErcAdjLow.StopF" {
+   Resource "{A7536E9A26A3B379}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_stop_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.ErcAdjLow.StopL" {
+   Resource "{C823A081E991AADF}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_stop_runL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.ErcAdjLow.StopR" {
+   Resource "{9FA252E3107BE73F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_stop_runR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.ErcLow.StopB" {
+   Resource "{2345EB692CD8160F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_stop_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.ErcLow.StopF" {
+   Resource "{70D76B8646EB987F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_stop_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.ErcLow.StopL" {
+   Resource "{2A395246FE2E49DF}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_stop_runL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.ErcLow.StopR" {
+   Resource "{8F37FD4870399B0D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_stop_runR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.IdleLow.JumpSpotIn" {
+   Resource "{23201A16F8353E08}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_jump_idle_in.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.IdleLow.JumpSpotOut" {
+   Resource "{83014B9871682F6F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_jump_idle_out.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.Movement.JumpForwardIn" {
+   Resource "{03392E10A0BEFD9E}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpF_L_50_in.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.Movement.JumpForwardOut" {
+   Resource "{3A2A198866CA34EB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpF_L_50_out.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.Movement.JumpBackOut" {
+   Resource "{7DAAE661E8CAD69A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpB_50_out.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.Movement.JumpBackIn" {
+   Resource "{FADB83E8E27A01C9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpB_50_in.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.Movement.JumpBLIn" {
+   Resource "{C1086C939D37D796}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpB_L_50_in.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.Movement.JumpBLOut" {
+   Resource "{51B77B0C30B71FA7}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpB_L_50_out.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.Movement.JumpFLIn" {
+   Resource "{A7D4E76888CC735D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpL_L_50_in.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.Movement.JumpFLOut" {
+   Resource "{5B0F86E5A3C26433}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpL_L_50_out.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.Movement.JumpBRIn" {
+   Resource "{AF9A02F92439B11A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpR_R_50_in.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.Movement.JumpBROut" {
+   Resource "{E8E6A35C8D5B2238}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpR_R_50_out.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.Movement.JumpFRIn" {
+   Resource "{AF9A02F92439B11A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpR_R_50_in.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.Movement.JumpFROut" {
+   Resource "{E8E6A35C8D5B2238}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpR_R_50_out.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.Movement.JumpSprintIn" {
+   Resource "{7C82B497C81387D4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_sprint_jumpF_L_50_in.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.MovementRas.JumpSprintIn" {
+   Resource "{7C82B497C81387D4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_sprint_jumpF_L_50_in.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.Movement.JumpSprintOut" {
+   Resource "{C78BA03BDF327AA4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_sprint_jumpF_L_50_out.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.MovementRas.JumpSprintOut" {
+   Resource "{C78BA03BDF327AA4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_sprint_jumpF_L_50_out.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.Climb140" {
+   Resource "{81D16F541CF3C77D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_140_high_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.ClimbOver140In" {
+   Resource "{3653E2A8240D7B48}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_140_high_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunLow.ClimbOver140Out" {
+   Resource "{9EB2134686493695}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_140_high_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.Climb140" {
+   Resource "{7CEC0A4851944596}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_140_high_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.ClimbOver140In" {
+   Resource "{715545CBB4C69726}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_140_high_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.ClimbOver140Out" {
+   Resource "{B1C7C6F8BDC19B62}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_140_high_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.Climb110" {
+   Resource "{33BDC109E53054CB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_140_low_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.ClimbOver110In" {
+   Resource "{91AA1FE76A54799B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_140_low_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.ClimbOver110Out" {
+   Resource "{2F5AF118769115A6}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_140_low_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.Climb150" {
+   Resource "{EE7B97B411D086F1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_150_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.ClimbOver150In" {
+   Resource "{4278B295ADE76F83}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_150_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.ClimbOver150Out" {
+   Resource "{06D554B8E4C48144}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_150_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.Climb190" {
+   Resource "{BD3A7AD082356AF1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_190_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.ClimbOver190In" {
+   Resource "{12C3282C8F98BEC7}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_190_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.ClimbOver190Out" {
+   Resource "{305649EB12FDFB3F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_190_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.Climb20" {
+   Resource "{7012BBD8E774E9C5}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_20_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.ClimbOver20In" {
+   Resource "{38DC71C443D54D7B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_20_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.ClimbOver20Out" {
+   Resource "{8936C4FB4E067A04}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_20_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.Climb80" {
+   Resource "{31D8298A16CEA98F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_80_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.ClimbOver80In" {
+   Resource "{1BDEB31F62A1B42E}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_80_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkLow.ClimbOver80Out" {
+   Resource "{A5C056CFCBC439C9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_80_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcRas.Idle_Water_High" {
+   Resource "{FCABB71A888E5308}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_idle_water.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcLow.Idle_Water_High" {
+   Resource "{FCABB71A888E5308}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_idle_water.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkB_WaterHigh" {
+   Resource "{2996FC6654DF2E5B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkB_waterHigh_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkB_WaterLow" {
+   Resource "{C4C9A4E3BC8FC906}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkB_waterLow_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkF_WaterHigh" {
+   Resource "{A17FDE1D898E6F33}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkF_waterHigh_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcLow.WalkF_WaterLow" {
+   Resource "{783E2280D2ECBFE4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkF_waterLow_low.anm"
+  }
+  AnimSetInstanceSource_Line "ProneTurns.LOW.Idle" {
+   Resource "{46B06217173375B4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_ras_turn_0_low.anm"
+  }
+  AnimSetInstanceSource_Line "ProneTurns.LOW.RightFWD" {
+   Resource "{40666B4F1A120A0C}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_low_idle_turn_right.anm"
+  }
+  AnimSetInstanceSource_Line "ProneTurns.LOW.LeftFWD" {
+   Resource "{2894663D0A0D87D9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_low_idle_turn_left.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.RunF" {
+   Resource "{634ED10F83162BA1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.RunF_Up" {
+   Resource "{17F2FF1318A26A4C}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.RunF_Down" {
+   Resource "{4E7C762652C1BABF}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "WeaponSwitching.ErcRas.Hide01" {
+   Resource "{A713CBEAEA4ACB1B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slot_backL_hide_low.anm"
+  }
+  AnimSetInstanceSource_Line "WeaponSwitching.ErcRas.Show01" {
+   Resource "{C012AF599B456D7A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slot_backL_show_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.AdjRas.Idle" {
+   Resource "{020F8FCB3B3D7C42}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_idle_low_breath_ADD.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.AdjRas.Turn0" {
+   Resource "{1A769A881630A6E8}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_turn_0_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.AdjRas.TurnL180" {
+   Resource "{58318A9803D93477}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_turnL_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.AdjRas.TurnL90" {
+   Resource "{BEFD221FAAC8AD22}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_turnL_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.AdjRas.TurnR180" {
+   Resource "{CA6A4983CC6D9212}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_turnR_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.AdjRas.TurnR90" {
+   Resource "{9A1909E900DE4874}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_turnR_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.WalkFR" {
+   Resource "{FF9C198462625B23}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_walkFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroRas.Idle" {
+   Resource "{DC46D06DAC79264F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_idle_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroRas.Turn0" {
+   Resource "{58C1794C056DB3C6}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_turn_0_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroRas.TurnL180" {
+   Resource "{F558F9042DBD80A4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_turnL_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroRas.TurnL90" {
+   Resource "{2B71AF56B9DA2573}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_turnL_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroRas.TurnR180" {
+   Resource "{1100BFB9D7F1BB42}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_turnR_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroRas.TurnR90" {
+   Resource "{DF58CD3E979624A1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_turnR_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.WalkFL" {
+   Resource "{7F835CA96AE27376}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_walkFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcRas.Idle" {
+   Resource "{B83CA50481F9755F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_idle_low_breath.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcRas.Turn0" {
+   Resource "{AC349CA3B66F9178}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_turn_0_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcRas.TurnL180" {
+   Resource "{B1C67B72A7A71E4F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_turnL_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcRas.TurnL90" {
+   Resource "{A2D1B1D0DCE4489F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_turnL_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcRas.TurnR180" {
+   Resource "{0009D0F017682D73}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_turnR_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.ErcRas.TurnR90" {
+   Resource "{74200C94498D0684}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_turnR_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.GoCrouch" {
+   Resource "{A626D36A05F27BEE}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_trans_cro_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.GoCrouch" {
+   Resource "{8E8B2003EB3B3CDC}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_cro_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.GoErect" {
+   Resource "{A9BDABFBDC2A285F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_trans_erc_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.GoErect" {
+   Resource "{F526811BA4081A27}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_erc_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.GoProne" {
+   Resource "{1F70B0DCC04196D9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_trans_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.GoProne" {
+   Resource "{422B6A4286312CAB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_trans_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.RunB" {
+   Resource "{DEDC998680379F4B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.RunBL" {
+   Resource "{EAD01A9B572A395B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_runBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.RunBR" {
+   Resource "{55A258AB9A04BB37}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_runBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.RunF" {
+   Resource "{9CA6A704E91BA059}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.RunFL" {
+   Resource "{9BF1D9395EC1CB2B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_runFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.RunFR" {
+   Resource "{EA277F7BE11236CF}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_runFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.RunB" {
+   Resource "{65AC6DA3F0D7E705}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.RunBL" {
+   Resource "{0753A54FB1FCD825}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_runBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.RunBR" {
+   Resource "{E531417B0F3AE720}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_runBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.RunFL" {
+   Resource "{441950CA0EB0B0C3}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_runFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.RunFR" {
+   Resource "{8A1280A83922C335}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_runFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkB" {
+   Resource "{1955A481988EEB56}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkBL" {
+   Resource "{F7750F0E3A1FE149}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkBR" {
+   Resource "{198D634240EB866F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkF" {
+   Resource "{5E7E532A5AFA84B7}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkFL" {
+   Resource "{A88BB7E58DEA2BEB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkFL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkFR" {
+   Resource "{C9CA4929DAEA8E0B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.WalkB" {
+   Resource "{884297384CE5FD6B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_walkB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.WalkBL" {
+   Resource "{7B8A779799AA3F49}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_walkBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.WalkBR" {
+   Resource "{4E0DD0401E22AA90}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_walkBR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.WalkF" {
+   Resource "{6E6F444FEA35D71A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_walkF_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.PneRas.Idle" {
+   Resource "{40A1F255399DFB17}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_idle_breath.anm"
+  }
+  AnimSetInstanceSource_Line "MeleeAttacks.CroRas.MeleeAttack01" {
+   Resource "{49F8806D9D81C8CD}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_attack_slash_melee_low.anm"
+  }
+  AnimSetInstanceSource_Line "MeleeAttacks.ErcRas.MeleeAttack01" {
+   Resource "{805D7FE27AA3D4CF}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_attack_slash_melee_low.anm"
+  }
+  AnimSetInstanceSource_Line "WeaponSwitching.PneRas.Hide01" {
+   Resource "{FB2503A004AF655F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_slot_backL_hide_low.anm"
+  }
+  AnimSetInstanceSource_Line "WeaponSwitching.ErcRas.Hide02" {
+   Resource "{8107E21FD2B5B6D1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slot_backR_hide_low.anm"
+  }
+  AnimSetInstanceSource_Line "WeaponSwitching.PneRas.Hide02" {
+   Resource "{4A461E1FE63C98D2}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_slot_backR_hide_low.anm"
+  }
+  AnimSetInstanceSource_Line "WeaponSwitching.PneRas.Show01" {
+   Resource "{43C166527B6106CE}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_slot_backL_show_low.anm"
+  }
+  AnimSetInstanceSource_Line "WeaponSwitching.ErcRas.Show02" {
+   Resource "{6B9D8F335A36DD59}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slot_backR_show_low.anm"
+  }
+  AnimSetInstanceSource_Line "WeaponSwitching.PneRas.Show02" {
+   Resource "{5932A722C5EA542D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_slot_backR_show_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.GoCrouchAdj" {
+   Resource "{C1B4A207E04942E2}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_trans_cro_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.GoProneAdj" {
+   Resource "{4FC627C9548913D7}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_trans_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.GoErectAdj" {
+   Resource "{C424BC8C183906D3}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_trans_adj_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.GoErectAdj" {
+   Resource "{798BB8C519170BC2}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_adj_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.EvadeL" {
+   Resource "{08ACE1FFD0923153}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_roll_L_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.PneRas.EvadeR" {
+   Resource "{D0D86DC110827323}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_roll_R_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroAdjRas.Idle" {
+   Resource "{DC46D06DAC79264F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_idle_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroAdjRas.Turn0" {
+   Resource "{EDF018ACEF74ED32}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_turn_0_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroAdjRas.TurnL180" {
+   Resource "{CA387F8786198EB3}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_turnL_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroAdjRas.TurnL90" {
+   Resource "{1F7C58619DB2D155}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_turnL_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroAdjRas.TurnR180" {
+   Resource "{B6A58981DADE40B6}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_turnR_180_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroAdjRas.TurnR90" {
+   Resource "{05689AFC199F07AC}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_turnR_90_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.ErcRas.GoCro" {
+   Resource "{A626D36A05F27BEE}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_trans_cro_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.PneRas.GoCro" {
+   Resource "{8E8B2003EB3B3CDC}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_cro_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.ErcAdjRas.GoCroAdj" {
+   Resource "{66ECCC4E4F69EA25}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_trans_cro_adj_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.PneRas.GoCroAdj" {
+   Resource "{CE48C339F29FF722}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_cro_adj_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.CroRas.GoErc" {
+   Resource "{A9BDABFBDC2A285F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_trans_erc_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.PneRas.GoErc" {
+   Resource "{F526811BA4081A27}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_erc_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.CroAdjRas.GoErcAdj" {
+   Resource "{A380BFC4FE916E1E}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_trans_adj_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.PneRas.GoErcAdj" {
+   Resource "{798BB8C519170BC2}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_trans_adj_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.ErcAdjRas.GoPne" {
+   Resource "{4FC627C9548913D7}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_adj_trans_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.CroAdjRas.GoPne" {
+   Resource "{C191F658A384799A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_trans_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.CroRas.GoPne" {
+   Resource "{1F70B0DCC04196D9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_trans_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "StanceTransitions.ErcRas.GoPne" {
+   Resource "{422B6A4286312CAB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_trans_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroAdjRas.RFootStep_B" {
+   Resource "{455681891C48E820}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_small_RFoot_step_low_B.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroAdjRas.RFootStep_F" {
+   Resource "{57EBFE660AB7DBF4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_small_RFoot_step_low_F.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroAdjRas.RFootStep_L" {
+   Resource "{571BC05498B87250}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_small_RFoot_step_low_L.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroAdjRas.RFootStep_R" {
+   Resource "{857C945E7C83B5C7}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_small_RFoot_step_low_R.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroAdjRas.Step_0" {
+   Resource "{67C8798F2EA2A78F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_small_step_low_0.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroRas.RFootStep_B" {
+   Resource "{6EB45DC81D9EBFD1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_small_RFoot_step_low_B.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroRas.RFootStep_F" {
+   Resource "{248D185EBE4174F5}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_small_RFoot_step_low_F.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroRas.RFootStep_L" {
+   Resource "{59C9B77B077FA79F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_small_RFoot_step_low_L.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroRas.RFootStep_R" {
+   Resource "{1FF341C1E4F1C9BD}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_small_RFoot_step_low_R.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.CroRas.Step_0" {
+   Resource "{FE0A00B3BED01813}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_small_step_low_0.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcAdjRas.RFootStep_B" {
+   Resource "{157DC19F2C12B95F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_small_RFoot_step_low_B.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcAdjRas.RFootStep_F" {
+   Resource "{9F675A421C59D8A5}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_small_RFoot_step_low_F.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcAdjRas.RFootStep_L" {
+   Resource "{AC01D1E384277052}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_small_RFoot_step_low_L.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcAdjRas.RFootStep_R" {
+   Resource "{DFD4B20130B7A17B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_small_RFoot_step_low_R.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcAdjRas.Step_0" {
+   Resource "{019B3A305585B50A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_small_step_low_0.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcRas.RFootStep_B" {
+   Resource "{660A0D61298A3B5B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_small_RFoot_step_low_B.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcRas.RFootStep_F" {
+   Resource "{7382C8CE84D8516D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_small_RFoot_step_low_F.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcRas.RFootStep_L" {
+   Resource "{472D4DAC723310D6}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_small_RFoot_step_low_L.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcRas.RFootStep_R" {
+   Resource "{F6D6BD8B1205AE79}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_small_RFoot_step_low_R.anm"
+  }
+  AnimSetInstanceSource_Line "SmallSteps.ErcRas.Step_0" {
+   Resource "{C78E171E7E20EB49}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_small_step_low_0.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.WalkB_Down" {
+   Resource "{E4A039C6510178F5}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_walkB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.WalkBL_Down" {
+   Resource "{7042D93D0BD5233E}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_walkBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.WalkF_Down" {
+   Resource "{94E9E281F233CDDE}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_walkF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.WalkFR_Down" {
+   Resource "{B2AF19F0520828D4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_walkFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.RunB_Down" {
+   Resource "{47E7D5E70FB55519}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.RunBL_Down" {
+   Resource "{A4F1894B0CCFB1C3}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_runBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.RunF_Down" {
+   Resource "{15846ED4B4183599}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.RunFR_Down" {
+   Resource "{3B9E020620ADF5A9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_down_runFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.RunB_Down" {
+   Resource "{0293C04BACF77C01}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.RunBL_Down" {
+   Resource "{4FF2A4246D917066}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_runBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.RunFR_Down" {
+   Resource "{35AE121EB82A15DA}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_runFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkB_Down" {
+   Resource "{3EE5A4392B53BCA0}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_walkB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkBL_Down" {
+   Resource "{A61CD702343A4029}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_walkBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkF_Down" {
+   Resource "{9BB4DAFC1FE60B94}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_walkF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkFR_Down" {
+   Resource "{F56D7183BEF65875}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_walkFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.RunB_Up" {
+   Resource "{7B90F5B7FC68FAEA}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.RunBL_Up" {
+   Resource "{532C0BDFE3F76574}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_runBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.RunF_Up" {
+   Resource "{5477BE47B3274A17}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.RunFR_Up" {
+   Resource "{F23FF54C3FBCDDE1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_runFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.WalkB_Up" {
+   Resource "{53D3CE774364EBDE}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_walkB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.WalkBL_Up" {
+   Resource "{C005B6EB9B0AE926}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_walkBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.WalkF_Up" {
+   Resource "{C33408B75F11F29C}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_walkF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.CroRas.WalkFR_Up" {
+   Resource "{C9E42E74D865507F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_slope_up_walkFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.RunB_Up" {
+   Resource "{8A445E443C6CA51D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.RunBL_Up" {
+   Resource "{AB974B67F28BDFB1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_runBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.RunFR_Up" {
+   Resource "{3C754F07BB030AAC}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_runFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkB_Up" {
+   Resource "{7E09CD1EB5955935}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_walkB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkBL_Up" {
+   Resource "{55A3AFD02E732A57}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_walkBL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkF_Up" {
+   Resource "{333C8A58E69B9D90}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_walkF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkFR_Up" {
+   Resource "{2FDD9B362F26A673}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_up_walkFR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.CroAdjRas.StopB" {
+   Resource "{1C0C4FC00B7D7153}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_stop_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.CroAdjRas.StopF" {
+   Resource "{1328AA4D8B9091D1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_stop_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.CroAdjRas.StopL" {
+   Resource "{825DCD0E7F790C8F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_stop_runL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.CroAdjRas.StopR" {
+   Resource "{799B0061CB13AC19}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_adj_stop_runR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.CroRas.StopB" {
+   Resource "{4CF810F04C2B8E5D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_stop_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.CroRas.StopF" {
+   Resource "{120B123A64712FE1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_stop_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.CroRas.StopL" {
+   Resource "{0FB8A5B5A919C869}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_stop_runL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.CroRas.StopR" {
+   Resource "{F7A6FA4D70338FFF}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_stop_runR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.ErcAdjRas.StopB" {
+   Resource "{E3A15939030F2A1D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_stop_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.ErcAdjRas.StopF" {
+   Resource "{A7536E9A26A3B379}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_stop_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.ErcAdjRas.StopL" {
+   Resource "{C823A081E991AADF}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_stop_runL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.ErcAdjRas.StopR" {
+   Resource "{9FA252E3107BE73F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_adj_stop_runR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.ErcRas.StopB" {
+   Resource "{2345EB692CD8160F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_stop_runB_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.ErcRas.StopF" {
+   Resource "{70D76B8646EB987F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_stop_runF_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.ErcRas.StopL" {
+   Resource "{2A395246FE2E49DF}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_stop_runL_low.anm"
+  }
+  AnimSetInstanceSource_Line "Inertia.ErcRas.StopR" {
+   Resource "{8F37FD4870399B0D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_stop_runR_low.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.IdleRas.JumpSpotIn" {
+   Resource "{23201A16F8353E08}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_jump_idle_in.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.IdleRas.JumpSpotOut" {
+   Resource "{83014B9871682F6F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_jump_idle_out.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.MovementRas.JumpBackOut" {
+   Resource "{7DAAE661E8CAD69A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpB_50_out.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.MovementRas.JumpBackIn" {
+   Resource "{FADB83E8E27A01C9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpB_50_in.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.MovementRas.JumpBLIn" {
+   Resource "{C1086C939D37D796}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpB_L_50_in.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.MovementRas.JumpBLOut" {
+   Resource "{51B77B0C30B71FA7}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpB_L_50_out.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.MovementRas.JumpForwardIn" {
+   Resource "{03392E10A0BEFD9E}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpF_L_50_in.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.MovementRas.JumpForwardOut" {
+   Resource "{3A2A198866CA34EB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpF_L_50_out.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.MovementRas.JumpFLIn" {
+   Resource "{A7D4E76888CC735D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpL_L_50_in.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.MovementRas.JumpFLOut" {
+   Resource "{5B0F86E5A3C26433}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpL_L_50_out.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.MovementRas.JumpBRIn" {
+   Resource "{AF9A02F92439B11A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpR_R_50_in.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.MovementRas.JumpBROut" {
+   Resource "{E8E6A35C8D5B2238}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpR_R_50_out.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.MovementRas.JumpFRIn" {
+   Resource "{AF9A02F92439B11A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpR_R_50_in.anm"
+  }
+  AnimSetInstanceSource_Line "Jumping.MovementRas.JumpFROut" {
+   Resource "{E8E6A35C8D5B2238}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpR_R_50_out.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.ClimbOver110In" {
+   Resource "{8991D6C65E78FFDB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_140_low_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.ClimbOver110Out" {
+   Resource "{B05302C6876CF5C9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_140_low_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.ClimbOver150In" {
+   Resource "{44510E9945284B3E}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_150_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.ClimbOver150Out" {
+   Resource "{270217A3F866BC70}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_150_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.ClimbOver190In" {
+   Resource "{6F094C61E1F6DA9A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_190_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.ClimbOver190Out" {
+   Resource "{05C6514FDBDE395E}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_190_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.ClimbOver20In" {
+   Resource "{DE78D56BA7B2B9D3}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_20_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.ClimbOver20Out" {
+   Resource "{FF42E68EA6966588}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_20_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.ClimbOver80In" {
+   Resource "{E5ACD35625680193}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_80_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.ClimbOver80Out" {
+   Resource "{C64C779726B98DAF}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_80_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.Climb80" {
+   Resource "{BD1BD0637DD5A3A4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_80_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.Climb20" {
+   Resource "{F79BFFCE8FE84974}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_20_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.Climb190" {
+   Resource "{F12A9BF7B236595C}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_190_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.Climb150" {
+   Resource "{47F6BA1979847A8B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_150_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.Climb110" {
+   Resource "{A58F61DAD6793353}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_140_low_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.ClimbOver140In" {
+   Resource "{3653E2A8240D7B48}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_140_high_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.ClimbOver140Out" {
+   Resource "{9EB2134686493695}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_140_high_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcRunRas.Climb140" {
+   Resource "{81D16F541CF3C77D}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_climb_140_high_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.ClimbOver140In" {
+   Resource "{715545CBB4C69726}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_140_high_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.ClimbOver140Out" {
+   Resource "{B1C7C6F8BDC19B62}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_140_high_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.Climb140" {
+   Resource "{7CEC0A4851944596}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_140_high_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.ClimbOver110In" {
+   Resource "{91AA1FE76A54799B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_140_low_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.ClimbOver110Out" {
+   Resource "{2F5AF118769115A6}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_140_low_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.Climb110" {
+   Resource "{33BDC109E53054CB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_140_low_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.ClimbOver150In" {
+   Resource "{4278B295ADE76F83}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_150_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.ClimbOver150Out" {
+   Resource "{06D554B8E4C48144}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_150_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.Climb150" {
+   Resource "{EE7B97B411D086F1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_150_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.ClimbOver190In" {
+   Resource "{12C3282C8F98BEC7}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_190_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.ClimbOver190Out" {
+   Resource "{305649EB12FDFB3F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_190_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.Climb190" {
+   Resource "{BD3A7AD082356AF1}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_190_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.ClimbOver20In" {
+   Resource "{38DC71C443D54D7B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_20_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.ClimbOver20Out" {
+   Resource "{8936C4FB4E067A04}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_20_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.Climb20" {
+   Resource "{7012BBD8E774E9C5}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_20_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.ClimbOver80In" {
+   Resource "{1BDEB31F62A1B42E}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_80_over_in_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.ClimbOver80Out" {
+   Resource "{A5C056CFCBC439C9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_80_over_out_low.anm"
+  }
+  AnimSetInstanceSource_Line "VerticalMovement.ErcWalkRas.Climb80" {
+   Resource "{31D8298A16CEA98F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walk_climb_80_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkB_WaterHigh" {
+   Resource "{2996FC6654DF2E5B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkB_waterHigh_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkB_WaterLow" {
+   Resource "{C4C9A4E3BC8FC906}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkB_waterLow_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkF_WaterHigh" {
+   Resource "{A17FDE1D898E6F33}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkF_waterHigh_low.anm"
+  }
+  AnimSetInstanceSource_Line "Locomotion.ErcRas.WalkF_WaterLow" {
+   Resource "{783E2280D2ECBFE4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_walkF_waterLow_low.anm"
+  }
+  AnimSetInstanceSource_Line "ProneTurns.RAS.Idle" {
+   Resource "{46B06217173375B4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_ras_turn_0_low.anm"
+  }
+  AnimSetInstanceSource_Line "ProneTurns.RAS.LeftFWD" {
+   Resource "{2894663D0A0D87D9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_low_idle_turn_left.anm"
+  }
+  AnimSetInstanceSource_Line "ProneTurns.RAS.RightFWD" {
+   Resource "{40666B4F1A120A0C}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_low_idle_turn_right.anm"
+  }
+  AnimSetInstanceSource_Line "Falling.PneRas.Forward" {
+   Resource "{65AF5BFAA5CCEAA7}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_fall.anm"
+  }
+  AnimSetInstanceSource_Line "Falling.PneRas.LandHeavy" {
+   Resource "{384046B097EA7011}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_land_heavy.anm"
+  }
+  AnimSetInstanceSource_Line "Falling.PneRas.LandMedium" {
+   Resource "{C4E25D29483310CD}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_land_medium.anm"
+  }
+  AnimSetInstanceSource_Line "Falling.PneRas.ForwardLoop" {
+   Resource "{B7643A94516F37D9}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_fall_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.CroRas.HeavyB" {
+   Resource "{3B26224E4015FC0A}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_hit_heavy_ras_B.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.CroRas.HeavyF" {
+   Resource "{61BF55B3DBC7752C}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_hit_heavy_ras_F.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.CroRas.HeavyL" {
+   Resource "{BF3CBF4A535E8F71}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_hit_heavy_ras_L.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.CroRas.HeavyR" {
+   Resource "{5A82F30A69835076}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_hit_heavy_ras_R.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.ErcRas.HeavyB" {
+   Resource "{C42B849A7D171C87}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_hit_heavy_ras_B.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.ErcRas.HeavyF" {
+   Resource "{CA273B09A766EB63}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_hit_heavy_ras_F.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.ErcRas.HeavyL" {
+   Resource "{F4DE7953925BA403}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_hit_heavy_ras_L.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.ErcRas.HeavyR" {
+   Resource "{462D9E222FEAC2BB}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_hit_heavy_ras_R.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.PneRas.HeavyB" {
+   Resource "{2E0350FA213BEF7B}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_hit_heavy_ras_B.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.PneRas.HeavyF" {
+   Resource "{9397B3E895632D63}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_hit_heavy_ras_F.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.PneRas.HeavyL" {
+   Resource "{9397B3E895632D63}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_hit_heavy_ras_F.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.PneRas.HeavyR" {
+   Resource "{9397B3E895632D63}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_hit_heavy_ras_F.anm"
+  }
+  AnimSetInstanceSource_Line "BreathingADD.CroAdjRas.Breath_01" {
+   Resource "{4C46674611E9A365}anims/anm/player/layered/breath/p_m72_breathing_cro_adj_low.anm"
+  }
+  AnimSetInstanceSource_Line "BreathingADD.CroRas.Breath_01" {
+   Resource "{846D95C02A410FAA}anims/anm/player/layered/breath/p_m72_breathing_cro_low.anm"
+  }
+  AnimSetInstanceSource_Line "BreathingADD.ErcAdjRas.Breath_01" {
+   Resource "{6BE23966BC186B53}anims/anm/player/layered/breath/p_m72_breathing_erc_adj_low.anm"
+  }
+  AnimSetInstanceSource_Line "BreathingADD.ErcRas.Breath_01" {
+   Resource "{E85CCBA73041FC9C}anims/anm/player/layered/breath/p_m72_breathing_erc_low.anm"
+  }
+  AnimSetInstanceSource_Line "BreathingADD.PneRas.Breath_01" {
+   Resource "{2A1DAAA577CB2670}anims/anm/player/layered/breath/p_m72_breathing_pne_low.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.CroRas.LightB" {
+   Resource "{A38C5A6C06F3FEE1}anims/anm/player/hits/light/p_M72_cro_hit_light_low_B_01.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.CroRas.LightF" {
+   Resource "{584842E37A9E7252}anims/anm/player/hits/light/p_M72_cro_hit_light_low_F_01.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.CroRas.LightL" {
+   Resource "{31AAEEA4416C80B7}anims/anm/player/hits/light/p_M72_cro_hit_light_low_L_01.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.CroRas.LightR" {
+   Resource "{8B8D1A6D0D7B9798}anims/anm/player/hits/light/p_M72_cro_hit_light_low_R_01.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.ErcRas.LightB" {
+   Resource "{82D6413AE7034861}anims/anm/player/hits/light/p_M72_erc_hit_light_low_B_01.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.ErcRas.LightF" {
+   Resource "{791259B59B6EC4D2}anims/anm/player/hits/light/p_M72_erc_hit_light_low_F_01.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.ErcRas.LightL" {
+   Resource "{10F0F5F2A09C3637}anims/anm/player/hits/light/p_M72_erc_hit_light_low_L_01.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.ErcRas.LightR" {
+   Resource "{AAD7013BEC8B2118}anims/anm/player/hits/light/p_M72_erc_hit_light_low_R_01.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.PneRas.LightB" {
+   Resource "{253DF2B404E959E6}anims/anm/player/hits/light/p_M72_pne_hit_light_low_B_01.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.PneRas.LightF" {
+   Resource "{DEF9EA3B7884D555}anims/anm/player/hits/light/p_M72_pne_hit_light_low_F_01.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.PneRas.LightL" {
+   Resource "{B71B467C437627B0}anims/anm/player/hits/light/p_M72_pne_hit_light_low_L_01.anm"
+  }
+  AnimSetInstanceSource_Line "Damage.PneRas.LightR" {
+   Resource "{0D3CB2B50F61309F}anims/anm/player/hits/light/p_M72_pne_hit_light_low_R_01.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroAdjRas.Aimspace" {
+   Resource "{BCEA29F9C02169EC}anims/anm/player/locomotion/M72/IdleTurns/p_M72_cro_adj_aimspace_body_low.anm"
+  }
+  AnimSetInstanceSource_Line "IdleTurn.CroRas.Aimspace" {
+   Resource "{69A96008813222B6}anims/anm/player/locomotion/M72/IdleTurns/p_M72_cro_aimspace_body_low.anm"
+  }
+ }
+}

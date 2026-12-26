@@ -1,0 +1,16 @@
+AnimSetInstanceSource "{D0AD1842AE39DF9E}" {
+ Template "{C99A1F82F2ADA038}Assets/Weapons/Mortars/SKV_M2/workspaces/SKV_M2Mortar.ast"
+ Lines {
+  AnimSetInstanceSource_Line "Mortar.Default.Aiming" {
+   Resource "{44383AA2B4563F09}Assets/Weapons/Mortars/SKV_M2/Anims/w_skv_m2mortar_aiming.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.FiringADDLow" {
+   Resource "{402155F7663775EE}Assets/Weapons/Mortars/SKV_M2/Anims/w_skv_m2mortar_fire_low.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.FiringADDHigh" {
+   Resource "{44A9E92D72E5303B}Assets/Weapons/Mortars/SKV_M2/Anims/w_skv_m2mortar_fire_high.anm"
+  }
+ }
+ RBF AnimSetInstanceSourceRBFArray "{7E4A77CE61DAD744}" {
+ }
+}

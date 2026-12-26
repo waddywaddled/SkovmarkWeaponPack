@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{4C5FF80CF2BBFA2E}Prefabs/Weapons/Ammo/SKV_Ammo_Shell_60mm_HE_M49A2.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{E8E6A35C8D5B2238}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_run_jumpR_R_50_out.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_M2Mortar.blend"
+   SourceProfile "501_IK"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

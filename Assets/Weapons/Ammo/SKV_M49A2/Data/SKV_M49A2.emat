@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{B5153AE28E771BDC}Assets/Weapons/Ammo/SKV_M49A2/Textures/SKV_M49A2_BCR.edds"
+ NMOMap "{5DF09A3DDCF593F8}Assets/Weapons/Ammo/SKV_M49A2/Textures/SKV_M49A2_NMO.edds"
+}

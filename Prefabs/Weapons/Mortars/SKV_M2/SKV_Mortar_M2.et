@@ -1,0 +1,218 @@
+Turret : "{89BB7489D53FBB6C}Prefabs/Weapons/Core/Mortar_Base.et" {
+ ID "5CF87D15B3D0A976"
+ components {
+  WeaponSoundComponent "{5CF87D14CB58AACA}" {
+   Filenames + {
+    "{BAFA286ACB945CF7}Sounds/Weapons/Mortars/M252/Weapons_Mortars_M252_Shot.acp" "{1B4D2E3FE51ABC31}Sounds/Weapons/_SharedData/CSW/Weapons_CSW_Deploy.acp"
+   }
+  }
+  LongRangeSoundComponent "{6188B6F21280DC32}" {
+   SoundDataName "Weapons_Mortars_M252_Shot"
+  }
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Object "{AE9436891967DCE0}Assets/Weapons/Mortars/SKV_M2/SKV_M2Mortar.xob"
+  }
+  SCR_AIStaticArtilleryVehicleUsageComponent "{6198B1F775D79BED}" {
+   m_sAmmoHighExplosive "{4C5FF80CF2BBFA2E}Prefabs/Weapons/Ammo/SKV_Ammo_Shell_60mm_HE_M49A2.et"
+  }
+  SCR_BaseHUDComponent "{51ACD09C5E194510}" {
+   InfoDisplays {
+    SCR_MortarInfo "{60C2FC7821C6E18B}" {
+     InfoDisplays {
+      SKV_MortarAzimuthDisplay "{60DEAB9C0F58EA52}" : "{9B10E7F9AFB2BB03}Configs/UI/BaseWeaponAzimuthDisplay.conf" {
+       m_sParentSlot "m_Azimuth"
+      }
+      SKV_MortarElevationDisplay "{60DEAB9DDA1BC0E8}" : "{B75B44C782E3602C}Configs/UI/BaseWeaponElevationDisplay.conf" {
+       m_sParentSlot "m_Elevation"
+      }
+      SCR_BallisticTableDisplay "{60F2FA4DBC3CE379}" {
+       m_aRangeListWidgetNames {
+        "Range1" "Range2" "Range3"
+       }
+       m_iBallisticDataOffset -1
+       m_aBallisticConfigs {
+        SCR_BaseBallisticConfig "{66DCA2AAD1515E24}" : "{652221D101D79EEA}Configs/Weapons/Ammo/SKV_BallisticConfig_M49A2_HE.conf" {
+         m_sDisplayedText "M49A2 - 4 charges"
+         m_fProjectileInitSpeedCoef 2.741
+        }
+        SCR_BaseBallisticConfig "{D0470DBA93168ED1}" : "{652221D101D79EEA}Configs/Weapons/Ammo/SKV_BallisticConfig_M49A2_HE.conf" {
+         m_sDisplayedText "M49A2 - 3 charges"
+         m_fProjectileInitSpeedCoef 2.376
+        }
+        SCR_BaseBallisticConfig "{B758E04191F66350}" : "{652221D101D79EEA}Configs/Weapons/Ammo/SKV_BallisticConfig_M49A2_HE.conf" {
+         m_sDisplayedText "M49A2 - 2 charges"
+         m_fProjectileInitSpeedCoef 1.995
+        }
+        SCR_BaseBallisticConfig "{9F0CC6D0D1DC84DE}" : "{652221D101D79EEA}Configs/Weapons/Ammo/SKV_BallisticConfig_M49A2_HE.conf" {
+         m_sDisplayedText "M49A2 - 1 charge"
+         m_fProjectileInitSpeedCoef 1.545
+        }
+        SCR_BaseBallisticConfig "{16E61F0A3407029D}" : "{652221D101D79EEA}Configs/Weapons/Ammo/SKV_BallisticConfig_M49A2_HE.conf" {
+         m_sDisplayedText "M49A2 - 0 charges"
+         m_iRangeStep 25
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5CF87D1B836398E3}" {
+   Attributes SCR_ItemAttributeCollection "{60D0E9D9A001FEF6}" {
+    ItemDisplayName WeaponUIInfo "{5D16730CE134417D}" {
+     Name "M2 Mortar"
+    }
+   }
+  }
+  SCR_WeaponBlastComponent "{6262C5CDEA485E69}" {
+   m_fBlastConeAngle 35
+   m_BlastOrigin PointInfo "{6262C5CDE9890356}" {
+    PivotID "context_fire"
+    Offset 0 -0.06 0
+    Angles 90 0 0
+   }
+  }
+  TurretComponent "{5CF87D146CDE4A81}" {
+   components {
+    SightsComponent "{5CF87D1B9209EB97}" {
+     SightsPosition PointInfo "{6424674072D976F0}" {
+      PivotID "w_sight"
+      Offset -0.0015 0.0610 -0.1500
+     }
+     SightsRanges {
+      SightRangeInfo "{89804E99119C23F6}" {
+       Range 100 1
+      }
+     }
+     SightsPointFront PointInfo "{B44E29BB8923A5FA}" {
+      PivotID "w_sight"
+      Offset -0.0015 0.0610 0.0400
+     }
+     SightsPointRear PointInfo "{4E7E1B0091460FAE}" {
+      PivotID "w_sight"
+      Offset -0.0015 0.0610 -0.0200
+     }
+    }
+   }
+   ikTargets {
+    AnimationIKTargetInfo "{79C8CC5FEF76EE55}" {
+     BindingName "LHandIKTarget"
+     PositionInfo PointInfo "{FB01635EC44218C3}" {
+      PivotID "w_sight_vertical_adjust"
+     }
+    }
+    AnimationIKTargetInfo "{647F41A91AA985E5}" {
+     BindingName "RHandIKTarget"
+     PositionInfo PointInfo "{079B2E207F3E9CEE}" {
+      PivotID "w_holder_lock"
+     }
+    }
+   }
+  }
+  WeaponComponent "{5D56B131A6921887}" {
+   components {
+    SCR_MortarMuzzleComponent "{5D56B131AD7ED6AB}" {
+     components {
+      SCR_MuzzleEffectComponent "{5D56BC114BFAB75F}" {
+       EffectPosition EntitySlotInfo EffectPosition {
+        PivotID "w_cannon"
+        Offset 0 0.7096 0
+       }
+      }
+     }
+     MuzzleEndPositions {
+      PointInfo "{73A2E04AB8E6F5F7}" {
+       PivotID "w_cannon"
+       Offset 0 0.6636 0
+       Angles 90 0 0
+      }
+     }
+     ProjectileSpawnPositions {
+      PointInfo "{9487EC3BBC21B1AA}" {
+       PivotID "w_cannon"
+       Offset 0 0.5736 0
+       Angles 90 0 0
+      }
+     }
+     MagazineWell MagazineWellSKV_Mortar60mm "{60D0E9DEE6580B9D}" {
+     }
+     ReloadDuration 2
+     ProjectilePosition InventoryStorageSlot "{60D0E9DF5890F38D}" {
+      PivotID "w_cannon"
+      Offset 0 0.2 0
+      Angles 90 0 0
+      Prefab "{4C5FF80CF2BBFA2E}Prefabs/Weapons/Ammo/SKV_Ammo_Shell_60mm_HE_M49A2.et"
+     }
+     AmmoTemplate "{4C5FF80CF2BBFA2E}Prefabs/Weapons/Ammo/SKV_Ammo_Shell_60mm_HE_M49A2.et"
+     "Fire Delay" 0.35
+     m_LoaderPosition PointInfo "{616E899C7D83AF11}" {
+      PivotID "operator_idle_02"
+      Angles 90 180 0
+     }
+     m_LoaderPositionLeft PointInfo "{624C797308DACC95}" {
+      PivotID "operator_idle_03"
+      Angles 90 90 -90
+     }
+    }
+   }
+  }
+  SCR_MultiPartDeployableItemComponent "{A7B38B9EE87364DD}" {
+   m_aVariants {
+    SCR_DeployableVariantContainer "{E42441A359DFF751}" {
+     m_sReplacementPrefab "{1A577ED2D831A47D}Prefabs/Items/Equipment/Mortars/SKV_M2/SKV_Part_M2_Baseplate.et"
+     m_aAdditionalPrefabs {
+      SCR_AdditionalDeployablePart "{AAC85CBD237099DB}" {
+       m_sPrefab "{2C7F2E20A4249439}Prefabs/Items/Equipment/Mortars/SKV_M2/SKV_Part_M2_Barrel.et"
+      }
+     }
+     m_bUsePartRotationAndPosition 1
+    }
+   }
+   m_eSurfaceObservationBehaviour DISMANTLE
+  }
+  ActionsManagerComponent "{51ACD09C7181BA0B}" {
+   ActionContexts {
+    UserActionContext "{51ACFBB064390C6E}" {
+     ContextName "default"
+     Position PointInfo "{51ACFBB061993925}" {
+     }
+    }
+    UserActionContext "{60D0E9DB069E3C1C}" {
+     Position PointInfo "{5D16732A2C5AB707}" {
+      PivotID "context_fire"
+      Angles 0 90 0
+     }
+    }
+    UserActionContext "{623CD3E2012B7078}" {
+     Position PointInfo "{5D16732A2C5AB707}" {
+      PivotID "context_fire"
+      Angles 0 -90 0
+     }
+    }
+    UserActionContext "{60D0E9DB74356E76}" {
+     ContextName "sight"
+     Position PointInfo "{5D5727EBCC92A590}" {
+      PivotID "w_sight"
+     }
+     Height 0
+    }
+   }
+   additionalActions {
+    SCR_DeployMultiPartInventoryItemAction "{F28416EB1EA5BB11}" : "{53ACE069C87D43A3}Prefabs/Weapons/Core/Configs/Actions/DismantleMultipartInventoryItemAction.conf" {
+     UIInfo SCR_ActionUIInfo "{61B48E9F567C096C}" {
+      Description "M2 Mortar"
+     }
+     m_bCheckStorage 1
+    }
+   }
+  }
+  MortarAnimationComponent "{5242E42C7B4B2CEE}" {
+   AnimGraph "{148970214992564C}Assets/Weapons/Mortars/SKV_M2/workspaces/SKV_M2Mortar.agr"
+   AnimInstance "{76E0DCCC5B60395E}Assets/Weapons/Mortars/SKV_M2/workspaces/SKV_M2Mortar_weapon.asi"
+   AnimInjection AnimationAttachmentInfo "{5242E42C74AC2BF7}" {
+    AnimGraph "{148970214992564C}Assets/Weapons/Mortars/SKV_M2/workspaces/SKV_M2Mortar.agr"
+    AnimInstance "{CF3586F0EBB3F91B}Assets/Weapons/Mortars/SKV_M2/workspaces/SKV_M2Mortar_player.asi"
+   }
+  }
+ }
+}

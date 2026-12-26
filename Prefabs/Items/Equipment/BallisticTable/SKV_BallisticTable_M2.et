@@ -1,0 +1,72 @@
+GameEntity : "{35D7F1189BE00E94}Prefabs/Items/Equipment/BallisticTable/BallisticTable_base.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName UIInfo "{5222EB4D07D865FA}" {
+     Name "Skovmark Mortar Ballistic Manual"
+     Description "Range book of the Skovmark army for the M2 60 mm mortar and the M49A2 shell, one page for each of the charges 0 to 4."
+    }
+   }
+  }
+  MeshObject "{60CA7A7326F832F8}" {
+   Materials {
+    MaterialAssignClass "{7F5B14555145A0C6}" {
+     SourceMaterial "RangeTable_01"
+     AssignedMaterial "{C1EA820834E7B0A2}Assets/Items/Misc/SKV_RangeBook/Data/SKV_RangeBook_M2.emat"
+    }
+    MaterialAssignClass "{1AE21ABDE539FD40}" {
+     SourceMaterial "RangeTable_01_2B14_MLOD"
+     AssignedMaterial "{847286F9853223DA}Assets/Items/Misc/SKV_RangeBook/Data/SKV_RangeBook_M2_MLOD.emat"
+    }
+   }
+  }
+  SCR_BallisticTableComponent "{60CAB3ECC903C006}" {
+   m_aPages {
+    SCR_StaticDataPageConfig "{A8B020DD84DF0867}" {
+     m_sLayoutName "{E9D05B6FB6D8FC65}UI/layouts/Gadgets/BallisticTable/SKV_BallisticTable_Manual.layout"
+    }
+    SCR_VisualisedBallisticConfig "{89CBFC876B76D535}" : "{0BE204D13FF4E32F}Configs/Weapons/Ammo/SKV_ExtendedBallisticConfig_M49A2_HE.conf" {
+     m_sDisplayedText "GRANAT M49A2 - LADNING 4"
+     m_iRangeStep 50
+     m_fProjectileInitSpeedCoef 2.741
+     m_fStandardDispersion 42
+     m_iMinRange 500
+     m_iMaxRange 1750
+    }
+    SCR_VisualisedBallisticConfig "{EE26D76DECE4FE72}" : "{0BE204D13FF4E32F}Configs/Weapons/Ammo/SKV_ExtendedBallisticConfig_M49A2_HE.conf" {
+     m_sDisplayedText "GRANAT M49A2 - LADNING 3"
+     m_iRangeStep 50
+     m_fProjectileInitSpeedCoef 2.376
+     m_fStandardDispersion 34
+     m_iMinRange 300
+     m_iMaxRange 1400
+    }
+    SCR_VisualisedBallisticConfig "{856AF66CD3F6C93E}" : "{0BE204D13FF4E32F}Configs/Weapons/Ammo/SKV_ExtendedBallisticConfig_M49A2_HE.conf" {
+     m_sDisplayedText "GRANAT M49A2 - LADNING 2"
+     m_iRangeStep 50
+     m_fProjectileInitSpeedCoef 1.995
+     m_fStandardDispersion 26
+     m_iMinRange 200
+     m_iMaxRange 1050
+    }
+    SCR_VisualisedBallisticConfig "{F5A67259C175BAF2}" : "{0BE204D13FF4E32F}Configs/Weapons/Ammo/SKV_ExtendedBallisticConfig_M49A2_HE.conf" {
+     m_sDisplayedText "GRANAT M49A2 - LADNING 1"
+     m_iRangeStep 50
+     m_fProjectileInitSpeedCoef 1.545
+     m_fStandardDispersion 17
+     m_iMinRange 150
+     m_iMaxRange 700
+    }
+    SCR_VisualisedBallisticConfig "{C195AA0DD517C71D}" : "{0BE204D13FF4E32F}Configs/Weapons/Ammo/SKV_ExtendedBallisticConfig_M49A2_HE.conf" {
+     m_sDisplayedText "GRANAT M49A2 - LADNING 0"
+     m_iRangeStep 25
+     m_fProjectileInitSpeedCoef 1
+     m_fStandardDispersion 7
+     m_iMinRange 75
+     m_iMaxRange 300
+    }
+   }
+  }
+ }
+}

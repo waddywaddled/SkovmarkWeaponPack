@@ -1,0 +1,142 @@
+AnimSetInstanceSource "{BDF83EAE051ACD0A}" {
+ Template "{C99A1F82F2ADA038}Assets/Weapons/Mortars/SKV_M2/workspaces/SKV_M2Mortar.ast"
+ Lines {
+  AnimSetInstanceSource_Line "Mortar.Default.Aiming" {
+   Resource "{ECD830163D948F5E}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_aiming.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.AimingCrank" {
+   Resource "{5E9CC14A19D8B340}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_aiming_crank.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.AimingReach" {
+   Resource "{C7A09ADAEDB207CB}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_aiming_reach.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.GunnerIdle" {
+   Resource "{122DC677AFD5BDED}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_idle_ADD.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.GunnerFire" {
+   Resource "{4BEFF1563C2085D6}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_ADD.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.LoadErc45" {
+   Resource "{B50419ACBEFFAA1C}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_erc_R_45.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.LoadErc55" {
+   Resource "{05A26D0ED8928BB6}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_erc_R_55.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.LoadErc65" {
+   Resource "{55CEA784684DFA36}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_erc_R_65.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.LoadErc75" {
+   Resource "{C2D29B35A4C02440}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_erc_R_75.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.LoadErc85" {
+   Resource "{C3FA7CE732D08F10}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_erc_R_85.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.LoadCro45" {
+   Resource "{F28B24C2B0A6C0FD}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_cro_R_45.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.LoadCro55" {
+   Resource "{52A4ED4B8499D89A}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_cro_R_55.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.LoadCro65" {
+   Resource "{52252DFF474DDC1E}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_cro_R_65.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.LoadCro75" {
+   Resource "{8BB12AEDE1DBE3ED}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_cro_R_75.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.LoadCro85" {
+   Resource "{061EACD82A182965}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_cro_R_85.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.DropErc45" {
+   Resource "{AA8B1678E4A8CD1C}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_erc_R_45.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.DropErc55" {
+   Resource "{3082D736BEB8A115}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_erc_R_55.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.DropErc65" {
+   Resource "{79A3E9C31F4102E2}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_erc_R_65.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.DropErc75" {
+   Resource "{B07F60FDCEF04BD1}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_erc_R_75.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.DropErc85" {
+   Resource "{19D874860701D788}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_erc_R_85.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.DropCro45" {
+   Resource "{A4DB6C1D3C8973E8}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_cro_R_45.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.DropCro55" {
+   Resource "{5F586ADE72692E78}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_cro_R_55.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.DropCro65" {
+   Resource "{A12F8970E9C34EC1}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_cro_R_65.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.DropCro75" {
+   Resource "{F5402BD90EB5EEE2}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_cro_R_75.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Default.DropCro85" {
+   Resource "{6408A455CCBED5B3}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_cro_R_85.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.LoadErc45" {
+   Resource "{78317011BF913691}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_erc_L_45.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.LoadErc55" {
+   Resource "{98296BFC36072547}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_erc_L_55.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.LoadErc65" {
+   Resource "{6BDD6EDB87C6A16D}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_erc_L_65.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.LoadErc75" {
+   Resource "{3A48232CF3052C49}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_erc_L_75.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.LoadErc85" {
+   Resource "{BDE9D1429E03F4CC}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_erc_L_85.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.LoadCro45" {
+   Resource "{CD2B89E2E4BC9822}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_cro_L_45.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.LoadCro55" {
+   Resource "{4971DB20A5694FC1}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_cro_L_55.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.LoadCro65" {
+   Resource "{846DB58ADD2B5CA9}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_cro_L_65.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.LoadCro75" {
+   Resource "{92F00D1483B65487}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_cro_L_75.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.LoadCro85" {
+   Resource "{AC0376678FFFBC53}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_load_cro_L_85.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.DropErc45" {
+   Resource "{D3793B2715293A31}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_erc_L_45.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.DropErc55" {
+   Resource "{497D5323D305FD93}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_erc_L_55.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.DropErc65" {
+   Resource "{BD73117E0D604E2E}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_erc_L_65.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.DropErc75" {
+   Resource "{A4069EF88E9D6C14}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_erc_L_75.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.DropErc85" {
+   Resource "{6E967B3E71652D33}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_erc_L_85.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.DropCro45" {
+   Resource "{7BBB1910E685ACCD}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_cro_L_45.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.DropCro55" {
+   Resource "{C47B53F6E3222918}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_cro_L_55.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.DropCro65" {
+   Resource "{671969CEF9D380CD}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_cro_L_65.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.DropCro75" {
+   Resource "{33D9FAB7467B06C4}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_cro_L_75.anm"
+  }
+  AnimSetInstanceSource_Line "Mortar.Fire_Left.DropCro85" {
+   Resource "{1C5136EE95C42BB3}Assets/Weapons/Mortars/SKV_M2/Anims/p_skv_m2mortar_fire_cro_L_85.anm"
+  }
+ }
+ RBF AnimSetInstanceSourceRBFArray "{89F8777006EDAF23}" {
+ }
+}

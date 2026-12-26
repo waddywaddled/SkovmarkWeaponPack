@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{46B06217173375B4}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_pne_ras_turn_0_low.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_M2Mortar.blend"
+   SourceProfile "501_IK"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

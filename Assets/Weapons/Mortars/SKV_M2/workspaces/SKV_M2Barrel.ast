@@ -1,0 +1,16 @@
+AnimSetTemplateSource {
+ Groups {
+  AnimSetTemplateSource_AnimationGroup "{3AC8C2DB48010F0A}" {
+   Name "Carry"
+   Animations {
+    "Idle"
+    "Lift"
+    "Lower"
+    "Shoulder"
+   }
+   Columns {
+    "Default"
+   }
+  }
+ }
+}

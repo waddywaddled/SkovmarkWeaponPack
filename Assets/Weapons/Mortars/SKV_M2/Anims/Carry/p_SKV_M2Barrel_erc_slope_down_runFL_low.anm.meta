@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{A8F8AE00CE5E6552}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_erc_slope_down_runFL_low.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_M2Mortar.blend"
+   SourceProfile "501_IK"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

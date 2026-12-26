@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{44383AA2B4563F09}Assets/Weapons/Mortars/SKV_M2/Anims/w_skv_m2mortar_aiming.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_M2Mortar.blend"
+   SourceProfile "999_Empty"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

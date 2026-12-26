@@ -1,0 +1,117 @@
+GenericEntity : "{E1F14DB52DBFBC57}Prefabs/Weapons/Core/Weapon_Base.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponSoundComponent "{5A8685198A9AEEDD}" {
+   Filenames {
+    "{98E0914D023CFBCC}Sounds/Weapons/_SharedData/Melee/Weapons_Melee_Launcher.acp" "{BE75864A922B37C0}Sounds/Weapons/_SharedData/PickUp/Weapons_PickUp_Launcher.acp" "{06D3A8F7F0A920C2}Sounds/Weapons/_SharedData/Drop/Weapons_Drop_Launcher.acp" "{EDDAFD7BFDC9098A}Sounds/Weapons/_SharedData/Drop/Weapons_Drop_Physical_Launcher.acp"
+   }
+  }
+  MeshObject "{CFBAA4B701F95D69}" {
+   Object "{1A885569B444BF89}Assets/Weapons/Mortars/SKV_M2/SKV_M2Mortar_BarrelBipod.xob"
+  }
+  RigidBody "{E9FA132394CF7C95}" {
+   Mass 13.2
+   SimState None
+   ModelGeometry 1
+  }
+  SKV_CarriedLoadComponent "{270664045D249266}" {
+   m_vOffset 0 0 0.145
+  }
+  SCR_MeleeWeaponProperties "{7A84E46C624BCE55}" {
+   m_fDamage 45
+  }
+  SCR_WeaponAttachmentsStorageComponent "{51F080D5CE45A1A2}" {
+   Attributes SCR_ItemAttributeCollection "{51F080D5C64F12C5}" {
+    ItemDisplayName WeaponUIInfo "{5222CB047B845168}" {
+     Name "M2 Mortar Barrel"
+     Description "Barrel, folded bipod and sight of the M2 mortar. Goes in a primary weapon slot. Put the baseplate on the ground and use a shovel on it with the barrel slung or lying close by."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{D5C1B6E10FBA9219}" {
+     Weight 13.2
+     SizeSetupStrategy Manual
+     ItemDimensions 36 18 72
+     ItemVolume 25000
+    }
+    ItemAnimationAttributes ItemAnimationAttributes "{D120F25043ECB5C6}" {
+     IkSettings {
+      ItemIKSettings "{BF58337CD447812E}" {
+       MovementSpeedRange 0 1
+       IkSettingsStand 0x6 0
+       IkSettingsCrouch 0x6 0
+       IkSettingsProne 0x6 0
+      }
+      ItemIKSettings "{6095B1F0D7C914A0}" {
+       MovementSpeedRange 1 2.04
+       IkSettingsStand 0x6 0
+       IkSettingsCrouch 0x6 0
+       IkSettingsProne 0x6 0
+      }
+      ItemIKSettings "{F3A32B4E203F852B}" {
+       MovementSpeedRange 2.04 5
+       IkSettingsStand 0x0 0
+       IkSettingsCrouch 0x6 0
+       IkSettingsProne 0x6 0
+      }
+      ItemIKSettings "{C05F0B37FF49C9F5}" {
+       MovementSpeedRange 0 2.2
+       IkSettingsStand 0x7 0
+       IkSettingsCrouch 0x7 0
+       IkSettingsProne 0x4 0
+       Lowered 1
+       InAds 0
+       OutAds 0
+      }
+      ItemIKSettings "{F7EAC3D6F6E8CCC4}" {
+       MovementSpeedRange 2.2 5
+       IkSettingsStand 0x0 0
+       IkSettingsCrouch 0x7 0
+       IkSettingsProne 0x4 0
+       Lowered 1
+       InAds 0
+       OutAds 0
+      }
+     }
+     AnimationInstance "{7E4F8D6213689D27}Assets/Weapons/Mortars/SKV_M2/workspaces/SKV_M2Barrel_player_main.asi"
+     AnimationIKPose "{D6C0FC9649BD3FFB}Assets/Weapons/Mortars/SKV_M2/Anims/p_SKV_M2Barrel_ik.anm"
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{6627CC0A0FD00D42}" {
+      CameraPreset Right
+      CameraDistanceToItem 1
+      FOV 20
+      AnimationInstance "{A99BA5D249B525FD}anims/workspaces/player/player_inventory_M72.asi"
+     }
+    }
+   }
+  }
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    WeaponAnimationComponent "{60B4EA76EB15F6E0}" {
+     AnimGraph "{75C2D39DE6D90FDA}Assets/Weapons/Launchers/workspaces/m72.agr"
+     AnimInstance "{5361656AEE5B2839}Assets/Weapons/Launchers/workspaces/m72_weapon.asi"
+     AnimInjection AnimationAttachmentInfo "{2CFF79B42359FDF8}" {
+      AnimGraph "{7F23AD8AE95891A9}Assets/Weapons/Mortars/SKV_M2/workspaces/SKV_M2Barrel.agr"
+      AnimInstance "{7FAAD737015E5C6F}Assets/Weapons/Mortars/SKV_M2/workspaces/SKV_M2Barrel_player.asi"
+      BindingName "Weapon"
+     }
+     BindWithInjection 1
+    }
+   }
+   obstructionTestAddedLength 0.15
+   UIInfo WeaponUIInfo "{CC3BA6A2C42F09F4}" {
+    Name "M2 Mortar Barrel"
+    Description "Barrel, folded bipod and sight of the M2 mortar"
+   }
+  }
+  ActionsManagerComponent "{A29AE67FF4D82B0F}" {
+   ActionContexts {
+    UserActionContext "{5086F9ADF588DCA4}" {
+     Position PointInfo "{5086F9ADE97650DF}" {
+      Offset 0 0.05 0.05
+     }
+     Radius 0.3
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1082 @@
+SCR_BaseGameMode "6B344972BC2DB1FC" : "{1B76F75A3175E85C}Prefabs/MP/Modes/Plain/GameMode_Plain.et" {
+ components {
+  SCR_RespawnSystemComponent "{56B2B4793051E7C9}" {
+   m_SpawnLogic SCR_AutoSpawnLogic "{5D36888CC966608A}" {
+    m_sForcedFaction "US"
+    m_sForcedLoadout "#AR-Role_Rifleman"
+   }
+  }
+ }
+ coords 630.656 39 2598.562
+ angles 0 74 0
+}
+SCR_FactionManager "6B344972BC2D0CE8" : "{589540B35EBA8CDC}Prefabs/MP/Managers/Factions/FactionManager_USxUSSR.et" {
+ coords 630.656 39 2598.562
+ angles 0 74 0
+}
+GenericEntity : "{06B68C58B72EAAC6}Prefabs/Items/Equipment/Backpacks/Backpack_ALICE_Medium.et" {
+ coords 639.763 39 2591.563
+}
+GenericEntity : "{0CF54B9A85D8E0D4}Prefabs/Items/Equipment/Binoculars/Binoculars_M22/Binoculars_M22.et" {
+ coords 638.161 39.02 2593.068
+ angles 0 74 0
+}
+GenericEntity : "{1561E794AD0397D4}Prefabs/Structures/Military/Training/TargetVehicles/TargetT72_front.et" {
+ coords 1405.044 38.986 2828.897
+ angles 0 -107 0
+}
+GenericEntity : "{17949DCC8E993B49}Prefabs/Structures/Military/Training/TargetVehicles/TargetZSU_flank.et" {
+ coords 1605.926 39 2853.819
+ angles 0 -105 0
+}
+GenericEntity : "{1A577ED2D831A47D}Prefabs/Items/Equipment/Mortars/SKV_M2/SKV_Part_M2_Baseplate.et" {
+ coords 639.3 39.02 2597.5
+ angles 0 74 0
+}
+$grp GenericEntity : "{21D83950DF36F250}Prefabs/Props/Military/Sandbags/Sandbag_01_long_burlap.et" {
+ {
+  coords 661.126 39.167 2593.278
+ }
+ {
+  coords 661.08 39.746 2594.255
+ }
+}
+$grp GenericEntity : "{2C7F2E20A4249439}Prefabs/Items/Equipment/Mortars/SKV_M2/SKV_Part_M2_Barrel.et" {
+ {
+  coords 638.3 39.08 2597.6
+  angles 0 74 0
+ }
+ {
+  coords 388.113 0.771 2270.983
+ }
+}
+GenericEntity : "{3FEC7020D6289114}Prefabs/Structures/Military/Training/TargetVehicles/TargetBRDM_front.et" {
+ coords 827.939 39.504 2663.404
+ angles 0 -110 0
+}
+GameEntity : "{4C390A8B9C2E1348}Prefabs/Items/Equipment/BallisticTable/SKV_BallisticTable_M2.et" {
+ coords 639.396 39.002 2593.662
+ angles 0 74 0
+}
+$grp Projectile : "{4C5FF80CF2BBFA2E}Prefabs/Weapons/Ammo/SKV_Ammo_Shell_60mm_HE_M49A2.et" {
+ {
+  coords 639.981 39.02 2593.434
+  angles 0 74 0
+ }
+ {
+  coords 640.025 39.02 2593.28
+  angles 0 74 0
+ }
+ {
+  coords 640.069 39.02 2593.126
+  angles 0 74 0
+ }
+ {
+  coords 640.113 39.02 2592.973
+  angles 0 74 0
+ }
+ {
+  coords 640.157 39.02 2592.819
+  angles 0 74 0
+ }
+ {
+  coords 640.201 39.02 2592.665
+  angles 0 74 0
+ }
+ {
+  coords 640.246 39.02 2592.511
+  angles 0 74 0
+ }
+ {
+  coords 640.29 39.02 2592.357
+  angles 0 74 0
+ }
+ {
+  coords 640.334 39.02 2592.204
+  angles 0 74 0
+ }
+ {
+  coords 639.673 39.02 2593.346
+  angles 0 74 0
+ }
+ {
+  coords 639.717 39.02 2593.192
+  angles 0 74 0
+ }
+ {
+  coords 639.761 39.02 2593.038
+  angles 0 74 0
+ }
+ {
+  coords 639.806 39.02 2592.884
+  angles 0 74 0
+ }
+ {
+  coords 639.85 39.02 2592.731
+  angles 0 74 0
+ }
+ {
+  coords 639.894 39.02 2592.577
+  angles 0 74 0
+ }
+ {
+  coords 639.938 39.02 2592.423
+  angles 0 74 0
+ }
+ {
+  coords 639.982 39.02 2592.269
+  angles 0 74 0
+ }
+ {
+  coords 640.026 39.02 2592.115
+  angles 0 74 0
+ }
+ {
+  coords 639.366 39.02 2593.258
+  angles 0 74 0
+ }
+ {
+  coords 639.41 39.02 2593.104
+  angles 0 74 0
+ }
+ {
+  coords 639.454 39.02 2592.95
+  angles 0 74 0
+ }
+ {
+  coords 639.498 39.02 2592.796
+  angles 0 74 0
+ }
+ {
+  coords 639.542 39.02 2592.642
+  angles 0 74 0
+ }
+ {
+  coords 639.586 39.02 2592.489
+  angles 0 74 0
+ }
+ {
+  coords 639.63 39.02 2592.335
+  angles 0 74 0
+ }
+ {
+  coords 639.674 39.02 2592.181
+  angles 0 74 0
+ }
+ {
+  coords 639.718 39.02 2592.027
+  angles 0 74 0
+ }
+ {
+  coords 639.058 39.02 2593.169
+  angles 0 74 0
+ }
+ {
+  coords 639.102 39.02 2593.016
+  angles 0 74 0
+ }
+ {
+  coords 639.146 39.02 2592.862
+  angles 0 74 0
+ }
+ {
+  coords 639.19 39.02 2592.708
+  angles 0 74 0
+ }
+ {
+  coords 639.234 39.02 2592.554
+  angles 0 74 0
+ }
+ {
+  coords 639.279 39.02 2592.4
+  angles 0 74 0
+ }
+ {
+  coords 639.323 39.02 2592.247
+  angles 0 74 0
+ }
+ {
+  coords 639.367 39.02 2592.093
+  angles 0 74 0
+ }
+ {
+  coords 639.411 39.02 2591.939
+  angles 0 74 0
+ }
+}
+SCR_SpawnPoint : "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et" {
+ coords 636.675 39 2595.711
+ angles 0 74 0
+}
+GenericEntity : "{5E354F5DFD5FAFC4}Prefabs/Structures/Military/Training/TargetVehicles/TargetT72_flank.et" {
+ coords 2016.557 45.897 2850.13
+ angles 0 -100.5 0
+}
+GenericEntity : "{6D23A74151533374}Prefabs/Items/Equipment/Kits/MortarRearmingKit/MortarRearmingKit_FIA.et" {
+ coords 638.893 39 2595.438
+}
+GenericEntity : "{6DC231B93D42AF21}Prefabs/Items/Equipment/Kits/MortarRearmingKit/MortarRearmingKit_USSR.et" {
+ coords 639.138 39 2596.355
+}
+$grp GenericEntity : "{74EF3F7B90C793AF}Prefabs/Structures/Military/Training/TargetVehicles/TargetUral_flank.et" {
+ {
+  coords 1020.423 39.856 2718.607
+  angles 0 -108 0
+ }
+ {
+  coords 2299.703 62.929 2962.947
+  angles 0 -102.5 0
+ }
+}
+GameEntity : "{792F06155BEBD71D}Prefabs/Items/Equipment/BallisticTable/BallisticTable_US_base.et" {
+ coords 638.418 39 2592.183
+}
+GenericEntity : "{8A89D3F70713E55B}Prefabs/Items/Equipment/Accessories/ETool_MPL50/ETool_MPL50.et" {
+ coords 638.9 39.03 2598.3
+ angles 0 74 0
+}
+GenericEntity : "{8F126533C9197CFF}Prefabs/Items/Equipment/Kits/MortarRearmingKit/MortarRearmingKit_base.et" {
+ coords 639.038 39 2594.992
+}
+GenericEntity : "{905F6CCA37A82DDB}Prefabs/Items/Equipment/Kits/MortarRearmingKit/MortarRearmingKit_US.et" {
+ coords 638.624 39 2596.032
+}
+GenericEntity : "{94803C603CF5651B}Prefabs/Structures/Military/Training/TargetVehicles/TargetBTR_flank.et" {
+ coords 1793.514 39.81 2925.765
+ angles 0 -106 0
+}
+SCR_LoadoutManager : "{97EF4C1A41F63DDB}Prefabs/MP/Managers/Loadouts/LoadoutManager_USxUSSR.et" {
+ coords 630.656 39 2598.562
+ angles 0 74 0
+}
+$grp GenericEntity : "{A9D9DDBB0BE09BD3}Prefabs/Props/Agriculture/Scarecrow_01/Scarecrow_01.et" {
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 832.47 39.334 2661.291
+  angles 0 -110 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 825.825 39.307 2658.872
+  angles 0 -110 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 823.407 39.729 2665.517
+  angles 0 -110 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 830.052 39.714 2667.936
+  angles 0 -110 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 839.215 39.466 2667.508
+  angles 0 -110 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 837.131 39.053 2655.691
+  angles 0 -110 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 825.855 39.025 2651.586
+  angles 0 -110 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 816.662 39.477 2659.3
+  angles 0 -110 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 818.746 40.203 2671.117
+  angles 0 -110 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 830.022 40.087 2675.222
+  angles 0 -110 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 937.638 39 2654.65
+  angles 0 -102 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 930.721 39 2653.18
+  angles 0 -102 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 929.251 39 2660.097
+  angles 0 -102 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 936.167 39 2661.567
+  angles 0 -102 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 945.182 39 2659.868
+  angles 0 -102 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 941.474 39 2648.456
+  angles 0 -102 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 929.736 39 2645.961
+  angles 0 -102 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 921.707 39 2654.879
+  angles 0 -102 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 925.415 39 2666.291
+  angles 0 -102 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 937.152 39 2668.786
+  angles 0 -102 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1024.878 39.716 2716.337
+  angles 0 -108 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1018.153 39.692 2714.152
+  angles 0 -108 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1015.968 39.952 2720.877
+  angles 0 -108 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1022.693 39.954 2723.062
+  angles 0 -108 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1031.835 39.887 2722.315
+  angles 0 -108 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1029.34 39.305 2710.577
+  angles 0 -108 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1017.928 39.275 2706.869
+  angles 0 -108 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1009.01 39.856 2714.899
+  angles 0 -108 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1011.505 40.062 2726.636
+  angles 0 -108 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1022.918 40.031 2730.345
+  angles 0 -108 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1226.463 39 2737.578
+  angles 0 -104 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1219.602 39 2735.867
+  angles 0 -104 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1217.892 39 2742.728
+  angles 0 -104 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1224.753 39 2744.439
+  angles 0 -104 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1233.821 39 2743.056
+  angles 0 -104 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1230.513 39 2731.521
+  angles 0 -104 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1218.87 39 2728.618
+  angles 0 -104 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1210.534 39 2737.25
+  angles 0 -104 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1213.842 39 2748.785
+  angles 0 -104 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1225.485 39 2751.688
+  angles 0 -104 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1409.459 39 2826.55
+  angles 0 -107 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1402.696 39 2824.483
+  angles 0 -107 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1400.629 38.949 2831.245
+  angles 0 -107 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1407.391 38.948 2833.312
+  angles 0 -107 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1416.519 38.994 2832.406
+  angles 0 -107 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1413.82 39 2820.713
+  angles 0 -107 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1402.344 39 2817.205
+  angles 0 -107 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1393.568 38.993 2825.389
+  angles 0 -107 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1396.268 38.81 2837.081
+  angles 0 -107 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1407.743 38.794 2840.59
+  angles 0 -107 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1610.256 39 2851.319
+  angles 0 -105 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1603.426 39 2849.489
+  angles 0 -105 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1601.596 39 2856.319
+  angles 0 -105 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1608.426 39 2858.149
+  angles 0 -105 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1617.517 39 2856.925
+  angles 0 -105 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1614.411 39 2845.334
+  angles 0 -105 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1602.82 39 2842.228
+  angles 0 -105 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1594.335 39 2850.713
+  angles 0 -105 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1597.441 38.995 2862.304
+  angles 0 -105 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1609.032 39 2865.41
+  angles 0 -105 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1797.887 40.075 2923.341
+  angles 0 -106 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1791.09 39.59 2921.392
+  angles 0 -106 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1789.141 39.608 2928.189
+  angles 0 -106 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1795.938 40.093 2930.138
+  angles 0 -106 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1805.049 40.786 2929.072
+  angles 0 -106 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1802.146 40.317 2917.429
+  angles 0 -106 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1790.611 39.446 2914.121
+  angles 0 -106 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1781.979 39.162 2922.457
+  angles 0 -106 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1784.882 39.494 2934.101
+  angles 0 -106 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 1796.417 40.327 2937.408
+  angles 0 -106 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2020.678 46.073 2847.298
+  angles 0 -100.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2013.725 45.475 2846.009
+  angles 0 -100.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2012.436 45.883 2852.962
+  angles 0 -100.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2019.389 46.366 2854.25
+  angles 0 -100.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2028.356 46.782 2852.317
+  angles 0 -100.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2024.35 46.288 2841.005
+  angles 0 -100.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2012.551 45.517 2838.818
+  angles 0 -100.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2004.758 45.071 2847.943
+  angles 0 -100.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2008.763 46.392 2859.255
+  angles 0 -100.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2020.563 46.858 2861.441
+  angles 0 -100.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2303.92 63.214 2960.261
+  angles 0 -102.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2297.017 62.653 2958.73
+  angles 0 -102.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2295.486 62.681 2965.634
+  angles 0 -102.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2302.39 63.1 2967.164
+  angles 0 -102.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2311.419 63.634 2965.545
+  angles 0 -102.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2307.81 63.456 2954.1
+  angles 0 -102.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2296.095 62.368 2951.503
+  angles 0 -102.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2287.988 61.953 2960.35
+  angles 0 -102.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2291.596 62.481 2971.795
+  angles 0 -102.5 0
+ }
+ {
+  components {
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 40
+   }
+  }
+  coords 2303.312 62.998 2974.392
+  angles 0 -102.5 0
+ }
+}
+GenericEntity : "{ADA72BDCEF79C40A}Prefabs/MP/CombatOps/Cain/COCain_Ammo_MortarBox.et" {
+ coords 638.629 39 2594.478
+ angles 0 0 0
+}
+GenericEntity : "{CC5453CCC311603B}Prefabs/Props/Military/Sandbags/Sandbag_01_end_burlap.et" {
+ coords 663.803 39.136 2593.359
+}
+GenericEntity : "{DFD494A96CA95D0B}Prefabs/Structures/Military/Training/TargetVehicles/TargetBTR_front.et" {
+ coords 933.444 39 2657.374
+ angles 0 -102 0
+}
+GenericEntity : "{E1EDC3CC5421436F}Prefabs/Structures/Military/Training/TargetVehicles/TargetBMP_flank.et" {
+ coords 1222.177 39 2740.153
+ angles 0 -104 0
+}
+Turret : "{E7EB6A58E9D9AE7B}Prefabs/Weapons/Mortars/SKV_M2/SKV_Mortar_M2.et" {
+ coords 640 39 2595
+ angles 0 74 0
+}

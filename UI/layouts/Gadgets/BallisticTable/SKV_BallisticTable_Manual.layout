@@ -1,0 +1,212 @@
+FrameWidgetClass : "{21EBD81BCE6E763B}UI/layouts/Gadgets/BallisticTable/BallisticTable_US_MortarManual.layout" {
+ {
+  VerticalLayoutWidgetClass "{689EB4F0BB65EE5A}" {
+   Prefab "{689EB4F0BB65EE5A}"
+   {
+    VerticalLayoutWidgetClass "{689EB4F0BB658F4A}" {
+     Prefab "{689EB4F0BB658F4A}"
+     {
+      OverlayWidgetClass "{689EB4F033C86ACF}" {
+       Prefab "{689EB4F033C86ACF}"
+       {
+        ImageWidgetClass "{689EB4F36D67A973}" {
+         Prefab "{689EB4F36D67A973}"
+         Texture "{DB3D5C9986B3572F}UI/Textures/HUD/MortarInfo/SKV_RangeBook_Shot_UI.edds"
+         Mask "{DB3D5C9986B3572F}UI/Textures/HUD/MortarInfo/SKV_RangeBook_Shot_UI.edds"
+        }
+        FrameWidgetClass "{68AAA32251A8DD11}" {
+         Prefab "{68AAA32251A8DD11}"
+         {
+          ImageWidgetClass "{68AAA321EE794324}" {
+           Prefab "{68AAA321EE794324}"
+           Slot FrameWidgetSlot "{68AAA3220891A7A1}" {
+ PositionX 138
+ OffsetLeft 138
+ PositionY 7
+ OffsetTop 7
+ SizeX 32
+ OffsetRight -170
+ SizeY 32
+ OffsetBottom -39
+}
+          }
+          ImageWidgetClass "{68AAA321E8987881}" {
+           Prefab "{68AAA321E8987881}"
+           Slot FrameWidgetSlot "{68AAA3220891A7A1}" {
+ PositionX 93
+ OffsetLeft 93
+ PositionY 136
+ OffsetTop 136
+ SizeX 32
+ OffsetRight -125
+ SizeY 32
+ OffsetBottom -168
+}
+          }
+          ImageWidgetClass "{68AAA321EAAA44FB}" {
+           Prefab "{68AAA321EAAA44FB}"
+           Slot FrameWidgetSlot "{68AAA3220891A7A1}" {
+ PositionX 571
+ OffsetLeft 571
+ PositionY 92
+ OffsetTop 92
+ SizeX 32
+ OffsetRight -603
+ SizeY 32
+ OffsetBottom -124
+}
+          }
+         }
+        }
+       }
+      }
+      OverlayWidgetClass "{68AAA329081C754B}" {
+       Prefab "{68AAA329081C754B}"
+       {
+        ImageWidgetClass "{68AAA329081C7575}" {
+         Prefab "{68AAA329081C7575}"
+         Texture "{150B4C88BB6F0F0C}UI/Textures/HUD/MortarInfo/SKV_RangeBook_Wind_UI.edds"
+        }
+       }
+      }
+      SizeLayoutWidgetClass "{689EB4F2A44A7BE6}" {
+       Prefab "{689EB4F2A44A7BE6}"
+       {
+        HorizontalLayoutWidgetClass "{689EB4F2A44A7BE9}" {
+         Prefab "{689EB4F2A44A7BE9}"
+         {
+          RichTextWidgetClass "{689EB4F2A44A7BEB}" {
+           Prefab "{689EB4F2A44A7BEB}"
+           Text "AFSTAND"
+          }
+         }
+        }
+       }
+      }
+      SizeLayoutWidgetClass "{689EB4F2A55FD4E6}" {
+       Prefab "{689EB4F2A55FD4E6}"
+       {
+        HorizontalLayoutWidgetClass "{689EB4F2A55FD4E9}" {
+         Prefab "{689EB4F2A55FD4E9}"
+         {
+          RichTextWidgetClass "{689EB4F2A55FF73A}" {
+           Prefab "{689EB4F2A55FF73A}"
+           Text "ELEV"
+          }
+         }
+        }
+       }
+      }
+      SizeLayoutWidgetClass "{68AAA322EADF5BFB}" {
+       Prefab "{68AAA322EADF5BFB}"
+       {
+        HorizontalLayoutWidgetClass "{68AAA322EADF5BE5}" {
+         Prefab "{68AAA322EADF5BE5}"
+         {
+          RichTextWidgetClass "{68AAA322EADF5BE7}" {
+           Prefab "{68AAA322EADF5BE7}"
+           Text "FLYVETID"
+          }
+         }
+        }
+       }
+      }
+      SizeLayoutWidgetClass "{68AAA32320C151CD}" {
+       Prefab "{68AAA32320C151CD}"
+       {
+        HorizontalLayoutWidgetClass "{68AAA32320C151CE}" {
+         Prefab "{68AAA32320C151CE}"
+         {
+          RichTextWidgetClass "{68AAA32320C151C9}" {
+           Prefab "{68AAA32320C151C9}"
+           Text "Δ ELEV PR. 100 M HØJDE"
+          }
+         }
+        }
+       }
+      }
+      SizeLayoutWidgetClass "{68AAA322F7FCC1E3}" {
+       Prefab "{68AAA322F7FCC1E3}"
+       {
+        HorizontalLayoutWidgetClass "{68AAA322F7FCC1ED}" {
+         Prefab "{68AAA322F7FCC1ED}"
+         {
+          RichTextWidgetClass "{68AAA322F7FCC1EF}" {
+           Prefab "{68AAA322F7FCC1EF}"
+           Text "Δ TID PR. 100 M HØJDE"
+          }
+         }
+        }
+       }
+      }
+      SizeLayoutWidgetClass "{68AAA322AAA65B4B}" {
+       Prefab "{68AAA322AAA65B4B}"
+       {
+        HorizontalLayoutWidgetClass "{68AAA322AAA65B74}" {
+         Prefab "{68AAA322AAA65B74}"
+         {
+          RichTextWidgetClass "{68AAA322AAA65B76}" {
+           Prefab "{68AAA322AAA65B76}"
+           Text "TOPHØJDE"
+          }
+         }
+        }
+       }
+      }
+      SizeLayoutWidgetClass "{68AAA3217E83BAB8}" {
+       Prefab "{68AAA3217E83BAB8}"
+       {
+        HorizontalLayoutWidgetClass "{68AAA3217E83BABA}" {
+         Prefab "{68AAA3217E83BABA}"
+         {
+          RichTextWidgetClass "{68AAA3217E83BAA4}" {
+           Prefab "{68AAA3217E83BAA4}"
+           Text "NEDSLAGSVINKEL"
+          }
+         }
+        }
+       }
+      }
+      SizeLayoutWidgetClass "{68AAA3292017A908}" {
+       Prefab "{68AAA3292017A908}"
+       {
+        HorizontalLayoutWidgetClass "{68AAA3292017A916}" {
+         Prefab "{68AAA3292017A916}"
+         {
+          RichTextWidgetClass "{68AAA3292017A914}" {
+           Prefab "{68AAA3292017A914}"
+           Text "SIDE"
+          }
+         }
+        }
+       }
+      }
+      SizeLayoutWidgetClass "{68AAA328A2ACFDD3}" {
+       Prefab "{68AAA328A2ACFDD3}"
+       {
+        HorizontalLayoutWidgetClass "{68AAA328A2ACFDD0}" {
+         Prefab "{68AAA328A2ACFDD0}"
+         {
+          RichTextWidgetClass "{68AAA328A2ACFDDE}" {
+           Prefab "{68AAA328A2ACFDDE}"
+           Text "LANGS"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    HorizontalLayoutWidgetClass "{689EB4F0BB65EE5B}" {
+     Prefab "{689EB4F0BB65EE5B}"
+     {
+      RichTextWidgetClass "{689EB4F0BB658F4C}" {
+       Prefab "{689EB4F0BB658F4C}"
+       Text "SKYDETABEL 60 MM MORTÉR M2"
+      }
+     }
+    }
+   }
+  }
+ }
+}

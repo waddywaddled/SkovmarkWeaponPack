@@ -1,0 +1,70 @@
+Projectile : "{EEF8495A9A6787A6}Prefabs/Weapons/Core/Ammo_MortarShell_Base.et" {
+ ID "5098E3DEA78F878B"
+ components {
+  CollisionTriggerComponent "{60AC9441243E3504}" {
+   PROJECTILE_EFFECTS {
+    ExplosionEffect "{66448E9CBD7626AB}" {
+     EffectPrefab "{40AEADBD4906CF77}Prefabs/Weapons/Warheads/SKV_Warhead_Shell_60mm_HE_M49A2.et"
+     ParticleEffect "{318510C6FB1633D9}Particles/Weapon/Explosion_Mortar_Base.ptc"
+     SoundEvent "SOUND_EXPLOSION"
+    }
+    SCR_ExplosionAmmoEffect "{BFDE6AF86790F03F}" {
+    }
+   }
+  }
+  MagazineComponent "{51A2B9D6DA866EF0}" {
+   MagazineWell MagazineWellSKV_Mortar60mm "{395AA77BA4C513EF}" {
+   }
+   UIInfo MagazineUIInfo "{60AC9440C81EC976}" {
+    Name "60 mm HE M49A2"
+    Description "High-explosive shell for the M2 mortar with a point-detonating fuze. Range 300 to 1800 m with 0 to 4 charges."
+    m_sAmmoCaliber "60 mm"
+    m_sAmmoType "HE"
+   }
+  }
+  MeshObject "{5098E3DEA78F87BE}" {
+   Object "{14A29F2B3FDC21A0}Assets/Weapons/Ammo/SKV_M49A2/SKV_M49A2.xob"
+  }
+  RigidBody "{60AC9440016FD3D4}" {
+   Mass 1.39
+  }
+  SCR_MortarShellGadgetComponent "{60AC94402A1A228B}" {
+   m_aChargeRingConfig {
+    0 1 0 1 1.545 0 2 1.995 0 3 2.376 0 4 2.741 1
+   }
+  }
+  SCR_VisibleInventoryItemComponent "{52627A115A9FDADB}" {
+   Attributes SCR_ItemAttributeCollection "{52627A1159C64CDD}" {
+    ItemDisplayName UIInfo "{60AC944172F0F118}" {
+     Name "60 mm HE M49A2"
+     Description "High-explosive shell for the M2 mortar with a point-detonating fuze. Range 300 to 1800 m with 0 to 4 charges."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{60AC94417B58CB7F}" {
+     Weight 1.39
+     ItemDimensions 6 6 24
+     ItemVolume 700
+    }
+    ItemAnimationAttributes ItemAnimationAttributes "{61267CEBCD285422}" {
+     AnimationAttachments {
+      AnimationAttachmentInfo "{5D2AE4CEE3FC959E}" {
+       AnimGraph "{A5EA68B1344023BE}Assets/Weapons/Ammo/Shells/workspaces/Shell_Mortar_81mm_US.agr"
+       AnimInstance "{2AB705A268301ECD}Assets/Weapons/Ammo/Shells/workspaces/Shell_Mortar_81mm_US_player.asi"
+      }
+     }
+    }
+   }
+  }
+  ShellMoveComponent "{5098E3DEA78F87A3}" {
+   InitSpeed 57.6
+   InitSpeedVariation 2.6
+   Mass 1.39
+   BallisticTableConfig "{2AEA8FE165C28A42}Configs/Weapons/Ammo/SKV_M49A2_Shell_60mm_HE.conf"
+   ProjectileWindTableConfig "{6CF03D6A28BB3B20}Configs/Weapons/Ammo/SKV_WindData_M49A2_HE.conf"
+   AirDrag 0.000313
+   Diameter 60
+   Length 244
+  }
+ }
+ ProjectileModel "{14A29F2B3FDC21A0}Assets/Weapons/Ammo/SKV_M49A2/SKV_M49A2.xob"
+ CartridgeModel "{14A29F2B3FDC21A0}Assets/Weapons/Ammo/SKV_M49A2/SKV_M49A2.xob"
+}

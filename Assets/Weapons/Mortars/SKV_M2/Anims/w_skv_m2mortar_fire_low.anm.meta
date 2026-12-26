@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{402155F7663775EE}Assets/Weapons/Mortars/SKV_M2/Anims/w_skv_m2mortar_fire_low.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_M2Mortar_Animations.blend"
+   SourceProfile "additive"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{847286F9853223DA}Assets/Items/Misc/SKV_RangeBook/Data/SKV_RangeBook_M2_MLOD.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

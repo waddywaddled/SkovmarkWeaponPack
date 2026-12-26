@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{59C9B77B077FA79F}Assets/Weapons/Mortars/SKV_M2/Anims/Carry/p_SKV_M2Barrel_cro_small_RFoot_step_low_L.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_M2Mortar.blend"
+   SourceProfile "501_IK"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

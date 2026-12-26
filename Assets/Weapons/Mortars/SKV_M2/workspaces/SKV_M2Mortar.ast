@@ -1,0 +1,40 @@
+AnimSetTemplateSource {
+ Groups {
+  AnimSetTemplateSource_AnimationGroup "{00291449763B3F52}" {
+   Name "Mortar"
+   Animations {
+    "Aiming"
+    "AimingCrank"
+    "AimingReach"
+    "DropCro45"
+    "DropCro55"
+    "DropCro65"
+    "DropCro75"
+    "DropCro85"
+    "DropErc45"
+    "DropErc55"
+    "DropErc65"
+    "DropErc75"
+    "DropErc85"
+    "FiringADDHigh"
+    "FiringADDLow"
+    "GunnerFire"
+    "GunnerIdle"
+    "LoadCro45"
+    "LoadCro55"
+    "LoadCro65"
+    "LoadCro75"
+    "LoadCro85"
+    "LoadErc45"
+    "LoadErc55"
+    "LoadErc65"
+    "LoadErc75"
+    "LoadErc85"
+   }
+   Columns {
+    "Default"
+    "Fire_Left"
+   }
+  }
+ }
+}

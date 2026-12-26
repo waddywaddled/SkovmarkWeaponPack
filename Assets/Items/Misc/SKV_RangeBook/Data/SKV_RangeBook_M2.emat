@@ -1,0 +1,5 @@
+MatPBRBasic {
+ MetalnessScale 0
+ BCRMap "{1EB9AD47FC36942A}Assets/Items/Misc/SKV_RangeBook/Textures/SKV_RangeBook_M2_BCR.edds"
+ NMOMap "{EF0A4713D1E39A35}Assets/Items/Misc/BallisticTable/Data/RangeTable_01_M252_NMO.edds"
+}

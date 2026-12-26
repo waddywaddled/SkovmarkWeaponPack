@@ -1,0 +1,69 @@
+AnimSrcGraph {
+ AnimSetTemplate "{C99A1F82F2ADA038}Assets/Weapons/Mortars/SKV_M2/workspaces/SKV_M2Mortar.ast"
+ ControlTemplate AnimSrcGCT "{2E2EF54E58FBC09D}" {
+  Variables {
+   AnimSrcGCTVarFloat AimY {
+    DefaultValue 45
+    MinValue 45
+    MaxValue 85
+   }
+   AnimSrcGCTVarBool Firing {
+   }
+   AnimSrcGCTVarBool InCompartment {
+   }
+   AnimSrcGCTVarFloat Recoil {
+    DefaultValue 1
+    MaxValue 1
+   }
+   AnimSrcGCTVarFloat AimX {
+    MinValue -360
+    MaxValue 360
+   }
+   AnimSrcGCTVarBool IsLeftSide {
+   }
+   AnimSrcGCTVarInt Stance {
+    DefaultValue 0
+    MaxValue 2
+   }
+  }
+  Commands {
+   AnimSrcGCTCmd CMD_Item_Action {
+   }
+  }
+  IkChains {
+   AnimSrcGCTIkChain LeftArm {
+    Joints {
+     "leftarm"
+     "leftarmtwist"
+     "leftforearm"
+     "leftforearmtwist"
+     "lefthand"
+    }
+    MiddleJoint "leftforearm"
+    ChainAxis "+y"
+   }
+   AnimSrcGCTIkChain RightArm {
+    Joints {
+     "rightarm"
+     "rightarmtwist"
+     "rightforearm"
+     "rightforearmtwist"
+     "righthand"
+    }
+    MiddleJoint "rightforearm"
+    ChainAxis "-y"
+   }
+  }
+  GlobalTags {
+   "TURRET"
+   "MORTAR"
+   "M252"
+  }
+ }
+ Debug AnimSrcGD "{FE7A925B50DE47A9}" {
+ }
+ GraphFilesResourceNames {
+  "{D41B904C9B0DABF8}Assets/Weapons/Mortars/SKV_M2/workspaces/SKV_M2Mortar.agf"
+ }
+ DefaultRunNode "MasterControl"
+}

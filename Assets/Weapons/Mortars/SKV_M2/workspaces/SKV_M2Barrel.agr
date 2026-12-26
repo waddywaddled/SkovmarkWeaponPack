@@ -1,0 +1,26 @@
+AnimSrcGraph {
+ AnimSetTemplate "{37F9F05C2E773CE1}Assets/Weapons/Mortars/SKV_M2/workspaces/SKV_M2Barrel.ast"
+ AnimSyncTable "{1441CB0682DD58CE}Assets/Items/Fuel/workspaces/Jerrycan_SyncTable.asy"
+ ControlTemplate AnimSrcGCT "{A1B1525A0F2F6A5F}" {
+  Variables {
+   AnimSrcGCTVarInt Stance {
+    DefaultValue 0
+    MinValue 0
+    MaxValue 2
+   }
+   AnimSrcGCTVarFloat MovementSpeed {
+    MaxValue 3
+   }
+  }
+  GlobalTags {
+   "WEAPON"
+   "LAUNCHER"
+  }
+ }
+ Debug AnimSrcGD "{1683ECA833C8CC6F}" {
+ }
+ GraphFilesResourceNames {
+  "{3CAACC23B7FBA147}Assets/Weapons/Mortars/SKV_M2/workspaces/SKV_M2Barrel.agf"
+ }
+ DefaultRunNode "MasterControl"
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6CF03D6A28BB3B20}Configs/Weapons/Ammo/SKV_WindData_M49A2_HE.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}

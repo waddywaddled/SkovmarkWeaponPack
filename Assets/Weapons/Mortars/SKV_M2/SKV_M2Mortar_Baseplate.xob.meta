@@ -1,0 +1,53 @@
+MetaFileClass {
+ Name "{46A1BF6ED527E715}Assets/Weapons/Mortars/SKV_M2/SKV_M2Mortar_Baseplate.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSceneHierarchy 1
+   MaterialAssigns {
+    MaterialAssignClass "{D69577B055421934}" {
+     SourceMaterial "SKV_M2Mortar"
+     AssignedMaterial "{B45D8CC97CC2E982}Assets/Weapons/Mortars/SKV_M2/Data/SKV_M2Mortar.emat"
+    }
+   }
+   MeshParams {
+    MeshParam M2_Baseplate {
+    }
+   }
+   GeometryParams {
+    GeometryParam UCX_VFV_M2_plate {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{CE9253778DD8FBDE}Common/Materials/Game/metal.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{C8FEA9D4D9073B2A}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.17 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{C8FEA9D4D9073B2A}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{C8FEA9D4D9073B2A}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{C8FEA9D4D9073B2A}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{C8FEA9D4D9073B2A}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{C8FEA9D4D9073B2A}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

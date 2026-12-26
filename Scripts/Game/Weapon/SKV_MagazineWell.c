@@ -46,3 +46,11 @@ MagazineWellSKV_EnergaClass MagazineWellSKV_EnergaSource;
 class MagazineWellSKV_Energa : BaseMagazineWell
 {
 }
+
+// 60 mm mortar shells: the M2 mortar takes only these, and the game's 81/82 mm mortars do not take ours
+class MagazineWellSKV_Mortar60mmClass {}
+MagazineWellSKV_Mortar60mmClass MagazineWellSKV_Mortar60mmSource;
+
+class MagazineWellSKV_Mortar60mm : MagazineWellMortar
+{
+}
