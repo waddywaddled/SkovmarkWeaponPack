@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{0DE3F1949B147A33}Sounds/Weapons/MachineGuns/SKV_M1919A4/Samples/SKV_M1919A4_Far_02.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

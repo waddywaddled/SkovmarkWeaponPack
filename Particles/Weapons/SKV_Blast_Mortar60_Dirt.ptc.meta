@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{C89DF6103BAA1FB3}Particles/Weapons/SKV_Blast_Mortar60_Dirt.ptc"
+ Configurations {
+  PTCResourceClass PC {
+  }
+  PTCResourceClass XBOX_ONE : PC {
+  }
+  PTCResourceClass XBOX_SERIES : PC {
+  }
+  PTCResourceClass PS4 : PC {
+  }
+  PTCResourceClass PS5 : PC {
+  }
+  PTCResourceClass HEADLESS : PC {
+  }
+ }
+}

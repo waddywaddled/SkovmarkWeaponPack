@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{4EC5A884F6EBAC7A}Sounds/Weapons/MachineGuns/SKV_MadsenSaetter/Samples/SKV_MadsenSaetter_FP_05.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

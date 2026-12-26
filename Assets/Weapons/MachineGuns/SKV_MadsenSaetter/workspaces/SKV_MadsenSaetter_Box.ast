@@ -1,0 +1,25 @@
+AnimSetTemplateSource {
+ Groups {
+  AnimSetTemplateSource_AnimationGroup "{53049245E359E7B4}" {
+   Name "Reload"
+   Animations {
+    "Bipod"
+    "Fire"
+    "Fire_Last"
+    "Idle"
+    "Reload_InsertMag"
+    "Reload_removeMag"
+    "Reload_RemoveMagClose"
+    "Reload_RemoveMagOpen"
+    "Reload_RemoveMagSweep"
+    "ReloadActionBolt"
+    "Sight"
+    "Trigger"
+   }
+   Columns {
+    "Erc"
+    "Pne"
+   }
+  }
+ }
+}

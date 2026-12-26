@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{ABD32E6801F399EF}Sounds/Weapons/Handguns/SKV_PPK/Samples/SKV_PPK_FP_04.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

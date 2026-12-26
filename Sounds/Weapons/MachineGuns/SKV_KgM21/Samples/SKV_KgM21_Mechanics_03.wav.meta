@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{EE026B59F5FEF7A8}Sounds/Weapons/MachineGuns/SKV_KgM21/Samples/SKV_KgM21_Mechanics_03.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

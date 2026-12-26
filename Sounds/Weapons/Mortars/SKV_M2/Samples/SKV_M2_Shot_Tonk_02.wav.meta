@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{708220B758D86D9F}Sounds/Weapons/Mortars/SKV_M2/Samples/SKV_M2_Shot_Tonk_02.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

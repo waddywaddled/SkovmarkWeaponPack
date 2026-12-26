@@ -36,7 +36,7 @@ GenericEntity : "{F9E1A46E3ABA116F}Prefabs/Weapons/Core/Magazine_Base.et" {
    WeightPerAmmo 0.029
   }
   MeshObject "{CA6BE4D6A23F8EF0}" {
-   Object "{29A054AD05F291B0}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/SKV_MadsenSaetter_Box.xob"
+   Object "{F48CD4230DB53AF3}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/SKV_MadsenSaetter_BoxBelt.xob"
   }
   RigidBody "{571B0382401B1385}" {
    Mass 2.5
@@ -79,6 +79,15 @@ GenericEntity : "{F9E1A46E3ABA116F}Prefabs/Weapons/Core/Magazine_Base.et" {
       Offset 0 0.05 0
      }
     }
+   }
+  }
+  MagazineAnimationComponent "{563EE6312D8EF1A7}" {
+   AnimGraph "{62B98C21B3E3F791}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/workspaces/SKV_MadsenSaetter_Box.agr"
+   AnimInstance "{AD81AE47471F596E}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/workspaces/SKV_MadsenSaetter_Box.asi"
+   AutoVariablesBind 1
+   AnimatedMesh "{F48CD4230DB53AF3}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/SKV_MadsenSaetter_BoxBelt.xob"
+   BulletMeshesToHide {
+    "bullet_low_01" "bullet_low_02" "bullet_low_03" "bullet_low_04" "bullet_low_05" "bullet_low_06" "bullet_low_07" "bullet_low_08" "bullet_low_09" "bullet_low_10" "bullet_low_11" "bullet_low_12" "bullet_low_13" "bullet_low_14"
    }
   }
   SCR_MagazineGadgetComponent "{69573613C4159608}" : "{C83ECE834B026D12}Prefabs/Weapons/Core/Configs/CarryableMagazineGadgetComponent.ct" {

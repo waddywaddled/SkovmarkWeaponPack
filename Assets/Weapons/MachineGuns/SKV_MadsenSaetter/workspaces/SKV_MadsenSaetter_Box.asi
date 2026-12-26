@@ -1,0 +1,79 @@
+AnimSetInstanceSource "{5E0473252D1B07A4}" {
+ Template "{5AF0C4783B57B1B0}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/workspaces/SKV_MadsenSaetter_Box.ast"
+ Lines {
+  AnimSetInstanceSource_Line "Reload.Erc.Bipod" {
+   Resource "{CFC560FEAE801302}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Bipod" {
+   Resource "{CFC560FEAE801302}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Fire" {
+   Resource "{B3BF43CD143C6139}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_fire.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Fire" {
+   Resource "{B3BF43CD143C6139}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_fire.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Fire_Last" {
+   Resource "{28C9E57B5AA998FC}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_fire_last.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Fire_Last" {
+   Resource "{28C9E57B5AA998FC}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_fire_last.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Idle" {
+   Resource "{CFC560FEAE801302}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Idle" {
+   Resource "{CFC560FEAE801302}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Reload_InsertMag" {
+   Resource "{A622EAC7FF92E91D}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_insert_box.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Reload_InsertMag" {
+   Resource "{A622EAC7FF92E91D}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_insert_box.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Reload_removeMag" {
+   Resource "{3833496951902596}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_remove_box.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Reload_removeMag" {
+   Resource "{3833496951902596}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_remove_box.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Reload_RemoveMagClose" {
+   Resource "{B1A3EDC75CCD3DBB}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_remove_box_close.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Reload_RemoveMagClose" {
+   Resource "{B1A3EDC75CCD3DBB}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_remove_box_close.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Reload_RemoveMagOpen" {
+   Resource "{2772059C46C64974}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_remove_box_open.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Reload_RemoveMagOpen" {
+   Resource "{2772059C46C64974}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_remove_box_open.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Reload_RemoveMagSweep" {
+   Resource "{0D6FDD5F44B408E5}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_remove_box_sweep.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Reload_RemoveMagSweep" {
+   Resource "{0D6FDD5F44B408E5}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_remove_box_sweep.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.ReloadActionBolt" {
+   Resource "{AD029C41A659F7F3}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_rack_bolt.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.ReloadActionBolt" {
+   Resource "{AD029C41A659F7F3}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_rack_bolt.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Sight" {
+   Resource "{CFC560FEAE801302}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Sight" {
+   Resource "{CFC560FEAE801302}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Erc.Trigger" {
+   Resource "{A3369494A59A4AAF}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_trigger.anm"
+  }
+  AnimSetInstanceSource_Line "Reload.Pne.Trigger" {
+   Resource "{A3369494A59A4AAF}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/m_skv_madsensaetter_trigger.anm"
+  }
+ }
+ RBF AnimSetInstanceSourceRBFArray "{4A70B1D2523740E5}" {
+ }
+}

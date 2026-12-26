@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{50D23E497088985B}Sounds/Weapons/MachineGuns/SKV_MadsenSaetter/Samples/SKV_MadsenSaetter_Far_02.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

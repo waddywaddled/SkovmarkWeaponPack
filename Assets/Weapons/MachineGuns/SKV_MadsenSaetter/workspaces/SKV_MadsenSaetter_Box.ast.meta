@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{5AF0C4783B57B1B0}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/workspaces/SKV_MadsenSaetter_Box.ast"
+ Configurations {
+  AnimSetTemplateResourceClass PC {
+  }
+  AnimSetTemplateResourceClass XBOX_ONE : PC {
+  }
+  AnimSetTemplateResourceClass XBOX_SERIES : PC {
+  }
+  AnimSetTemplateResourceClass PS4 : PC {
+  }
+  AnimSetTemplateResourceClass PS5 : PC {
+  }
+  AnimSetTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

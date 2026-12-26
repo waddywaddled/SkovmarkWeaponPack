@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{BF9DE42C8C41D58C}Sounds/Weapons/Rifles/SKV_LAR/Samples/SKV_LAR_DMRClose_01.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

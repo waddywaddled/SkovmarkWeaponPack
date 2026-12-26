@@ -8,16 +8,16 @@ AnimSetInstanceSource "{0E410595C4EBFF8B}" {
    Resource "{6CA36F2A3CB50FC3}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/w_skv_madsensaetter_bipod.anm"
   }
   AnimSetInstanceSource_Line "Reload.Erc.Fire" {
-   Resource "{BA0E20834B1B2913}Assets/Weapons/MachineGuns/M60/anims/anm/w_lmg_M60_erc_fire.anm"
+   Resource "{721C7F1A58EDAFCF}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/w_skv_madsensaetter_fire.anm"
   }
   AnimSetInstanceSource_Line "Reload.Pne.Fire" {
-   Resource "{BA0E20834B1B2913}Assets/Weapons/MachineGuns/M60/anims/anm/w_lmg_M60_erc_fire.anm"
+   Resource "{721C7F1A58EDAFCF}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/w_skv_madsensaetter_fire.anm"
   }
   AnimSetInstanceSource_Line "Reload.Erc.Reload_InsertMag" {
-   Resource "{34AE089E9341D217}Assets/Weapons/MachineGuns/M60/anims/anm/w_lmg_M60_erc_insert_box.anm"
+   Resource "{B0E1CC06055E755A}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/w_skv_madsensaetter_insert_box.anm"
   }
   AnimSetInstanceSource_Line "Reload.Pne.Reload_InsertMag" {
-   Resource "{34AE089E9341D217}Assets/Weapons/MachineGuns/M60/anims/anm/w_lmg_M60_erc_insert_box.anm"
+   Resource "{B0E1CC06055E755A}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/w_skv_madsensaetter_insert_box.anm"
   }
   AnimSetInstanceSource_Line "Reload.Erc.Reload_RemoveMag" {
    Resource "{FFCA776A5537E07D}Assets/Weapons/MachineGuns/M60/anims/anm/w_lmg_M60_erc_remove_box.anm"
@@ -26,10 +26,10 @@ AnimSetInstanceSource "{0E410595C4EBFF8B}" {
    Resource "{FFCA776A5537E07D}Assets/Weapons/MachineGuns/M60/anims/anm/w_lmg_M60_erc_remove_box.anm"
   }
   AnimSetInstanceSource_Line "Reload.Erc.ReloadActionBolt" {
-   Resource "{BF92BF0073FB8C85}Assets/Weapons/MachineGuns/M60/anims/anm/w_lmg_M60_erc_rack_bolt.anm"
+   Resource "{2119A61B85D1850D}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/w_skv_madsensaetter_rack_bolt.anm"
   }
   AnimSetInstanceSource_Line "Reload.Pne.ReloadActionBolt" {
-   Resource "{BF92BF0073FB8C85}Assets/Weapons/MachineGuns/M60/anims/anm/w_lmg_M60_erc_rack_bolt.anm"
+   Resource "{2119A61B85D1850D}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/w_skv_madsensaetter_rack_bolt.anm"
   }
   AnimSetInstanceSource_Line "Reload.Erc.Sight" {
    Resource "{C01D2883AE80DA18}Assets/Weapons/MachineGuns/M60/anims/anm/w_lmg_M60_erc_sight.anm"
@@ -86,16 +86,16 @@ AnimSetInstanceSource "{0E410595C4EBFF8B}" {
    Resource "{F9A8844F171C381B}Assets/Weapons/MachineGuns/M60/anims/anm/w_lmg_M60_erc_remove_box_close.anm"
   }
   AnimSetInstanceSource_Line "Reload.Erc.Reload_RemoveMagOpen" {
-   Resource "{8E95B94E5969C4A3}Assets/Weapons/MachineGuns/M60/anims/anm/w_lmg_M60_erc_remove_box_open.anm"
+   Resource "{4D73279E67EB2EDB}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/w_skv_madsensaetter_remove_box_open.anm"
   }
   AnimSetInstanceSource_Line "Reload.Pne.Reload_RemoveMagOpen" {
-   Resource "{8E95B94E5969C4A3}Assets/Weapons/MachineGuns/M60/anims/anm/w_lmg_M60_erc_remove_box_open.anm"
+   Resource "{4D73279E67EB2EDB}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/w_skv_madsensaetter_remove_box_open.anm"
   }
   AnimSetInstanceSource_Line "Reload.Erc.Reload_RemoveMagSweep" {
-   Resource "{40C2CFC168EF1EBE}Assets/Weapons/MachineGuns/M60/anims/anm/w_lmg_M60_erc_remove_box_sweep.anm"
+   Resource "{C946F1EF803D0840}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/w_skv_madsensaetter_remove_box_sweep.anm"
   }
   AnimSetInstanceSource_Line "Reload.Pne.Reload_RemoveMagSweep" {
-   Resource "{40C2CFC168EF1EBE}Assets/Weapons/MachineGuns/M60/anims/anm/w_lmg_M60_erc_remove_box_sweep.anm"
+   Resource "{C946F1EF803D0840}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/w_skv_madsensaetter_remove_box_sweep.anm"
   }
  }
  RBF AnimSetInstanceSourceRBFArray "{59BA83C3438A92D8}" {

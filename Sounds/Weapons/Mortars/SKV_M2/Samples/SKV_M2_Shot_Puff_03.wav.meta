@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{5D8ED5B0D304561F}Sounds/Weapons/Mortars/SKV_M2/Samples/SKV_M2_Shot_Puff_03.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

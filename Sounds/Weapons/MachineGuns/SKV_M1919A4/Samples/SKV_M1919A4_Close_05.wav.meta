@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{E382A4E4243B3D60}Sounds/Weapons/MachineGuns/SKV_M1919A4/Samples/SKV_M1919A4_Close_05.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

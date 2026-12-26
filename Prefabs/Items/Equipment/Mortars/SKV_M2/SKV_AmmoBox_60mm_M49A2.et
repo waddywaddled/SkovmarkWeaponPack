@@ -1,0 +1,22 @@
+GenericEntity : "{7DF4266A58BF088F}Prefabs/Props/Military/AmmoBoxes/AmmoBox_82mm_mortar_3rnd.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  SCR_FilteredInventoryStorageComponent "{5476A2F100DF4EFF}" {
+   Attributes SCR_ItemAttributeCollection "{5476CDB2EAD8225E}" {
+    ItemDisplayName SCR_InventoryUIInfo "{61B06A582CA2F38B}" {
+     Name "60 mm Mortar Ammo Box"
+     Description "Box for six 60 mm rounds M49A2 for the M2 mortar."
+    }
+   }
+   MaxItemSize 8 8 26
+   MultiSlots {
+    MultiSlotConfiguration "{A10187D94494506A}" {
+     SlotTemplate InventoryStorageSlot Round {
+      Prefab "{4C5FF80CF2BBFA2E}Prefabs/Weapons/Ammo/SKV_Ammo_Shell_60mm_HE_M49A2.et"
+     }
+     NumSlots 6
+    }
+   }
+  }
+ }
+}

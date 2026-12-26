@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{423AEC504FEC85B1}Sounds/Weapons/Attachments/Underbarrel/SKV_Energa/Samples/SKV_Energa_Mid_04.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

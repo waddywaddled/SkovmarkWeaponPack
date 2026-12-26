@@ -3,11 +3,11 @@ Turret : "{89BB7489D53FBB6C}Prefabs/Weapons/Core/Mortar_Base.et" {
  components {
   WeaponSoundComponent "{5CF87D14CB58AACA}" {
    Filenames + {
-    "{BAFA286ACB945CF7}Sounds/Weapons/Mortars/M252/Weapons_Mortars_M252_Shot.acp" "{1B4D2E3FE51ABC31}Sounds/Weapons/_SharedData/CSW/Weapons_CSW_Deploy.acp"
+    "{CA522C9684FF0F7F}Sounds/Weapons/Mortars/SKV_M2/SKV_M2_Shot.acp" "{1B4D2E3FE51ABC31}Sounds/Weapons/_SharedData/CSW/Weapons_CSW_Deploy.acp"
    }
   }
   LongRangeSoundComponent "{6188B6F21280DC32}" {
-   SoundDataName "Weapons_Mortars_M252_Shot"
+   SoundDataName "SKV_M2_Shot"
   }
   MeshObject "{51ACD09C4E0B7D16}" {
    Object "{AE9436891967DCE0}Assets/Weapons/Mortars/SKV_M2/SKV_M2Mortar.xob"

@@ -1,6 +1,11 @@
 GenericEntity : "{D584F2FFFDC7DE49}Prefabs/Weapons/Warheads/Warhead_Shell_HE.et" {
  ID "9D9BE68EA2672F76"
  components {
+  SoundComponent "{D092A75ECEFAE456}" {
+   Filenames {
+    "{23C580A2117409FE}Sounds/Weapons/Ammo/SKV_M49A2/SKV_M49A2_Explosion.acp"
+   }
+  }
   BaseTriggerComponent "{55129E81CBAA1390}" {
    PROJECTILE_EFFECTS {
     ExplosionDamageContainer "{5D38C8F8C6A477C7}" : "{0CE1927888BD98BA}Prefabs/Weapons/Core/Damage/ExplosionContainer_HEF.conf" {
@@ -9,19 +14,22 @@ GenericEntity : "{D584F2FFFDC7DE49}Prefabs/Weapons/Warheads/Warhead_Shell_HE.et"
        DamageDistance 1
       }
       ExplosionFragmentationEffect "{567CBC1D7AB652C7}" {
-       DamageFragmentCount 1000
-       GurneyConstant 2440
-       CaseWeight 1230
+       DamageFragmentCount 784
+       GurneyConstant 2600
+       CaseWeight 932.4
       }
      }
-     ChargeWeight 154
-     TntEquivalent 1
+     ChargeWeight 190.4
+     TntEquivalent 1.456
     }
     SpawnDecalEffect "{5D5727F06F70F2E3}" {
-     FarPlane 1.7
-     Scale 1.7
+     FarPlane 1.8
+     Scale 1.8
     }
    }
+  }
+  HitEffectComponent "{9D9BE68D6F65A10F}" {
+   ParticleEffect "{420DA487901E6A7A}Particles/Weapons/SKV_Explosion_Mortar_60mm.ptc"
   }
  }
 }

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{D29A955F6F6D8954}Sounds/Weapons/Attachments/Underbarrel/SKV_Energa/Samples/SKV_Energa_M203Close_02.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,19 @@
+GenericEntity {
+ ID "DE469B6E8D4D9D04"
+ components {
+  MeshObject "{63469C8CFCCB3F8E}" {
+   Enabled 0
+   Object "{FF35BE9795BA3797}system/wbdata/Gizmo3D/sphere.xob"
+  }
+  SKV_GroundBurstComponent "{9A8F8E8F84EFC537}" {
+   m_bPlayParticle 0
+   m_iGameMaterialEffect BLAST
+   m_iEffectIndex 5
+   m_bFirstContactOnly 1
+   m_bParticleOriented 0
+   m_aBursts {
+    "{27E68019F8017CDA}Particles/Weapons/SKV_Blast_Mortar60_Default.ptc" "{C89DF6103BAA1FB3}Particles/Weapons/SKV_Blast_Mortar60_Dirt.ptc" "{AE4838258935534B}Particles/Weapons/SKV_Blast_Mortar60_Solid.ptc" "{5E306D307D00F540}Particles/Weapons/SKV_Blast_Mortar60_Sand.ptc" "{9037647258DA7EEB}Particles/Weapons/SKV_Blast_Mortar60_Snow.ptc" "{951782BA2AC4D954}Particles/Weapons/SKV_Blast_Mortar60_Water.ptc"
+   }
+  }
+ }
+}

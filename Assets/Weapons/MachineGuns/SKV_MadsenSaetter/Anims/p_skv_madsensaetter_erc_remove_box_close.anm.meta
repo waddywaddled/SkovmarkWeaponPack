@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{A1A488BD0753372F}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/p_skv_madsensaetter_erc_remove_box_close.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_MadsenSaetter.blend"
+   SourceProfile "501_IK"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

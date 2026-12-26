@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{17AEE0FE4E64EF75}Sounds/Weapons/MachineGuns/SKV_MadsenSaetter/Samples/SKV_MadsenSaetter_Mid_04.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{17B0BFB474E72DB4}Sounds/Weapons/Ammo/SKV_Energa/SKV_Energa_Explosion.acp"
+ Configurations {
+  AudioProjectResourceClass PC {
+  }
+  AudioProjectResourceClass XBOX_ONE : PC {
+  }
+  AudioProjectResourceClass XBOX_SERIES : PC {
+  }
+  AudioProjectResourceClass PS4 : PC {
+  }
+  AudioProjectResourceClass PS5 : PC {
+  }
+  AudioProjectResourceClass HEADLESS : PC {
+  }
+ }
+}

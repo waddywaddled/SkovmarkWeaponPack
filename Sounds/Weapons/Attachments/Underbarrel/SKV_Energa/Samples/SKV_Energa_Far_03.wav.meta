@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{5753294EAA1164D2}Sounds/Weapons/Attachments/Underbarrel/SKV_Energa/Samples/SKV_Energa_Far_03.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

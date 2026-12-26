@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{1105A8074C199CD0}Sounds/Weapons/Ammo/SKV_M49A2/Samples/SKV_M49A2_Explosion_Close_05.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

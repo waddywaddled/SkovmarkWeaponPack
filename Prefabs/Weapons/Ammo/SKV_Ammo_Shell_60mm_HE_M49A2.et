@@ -5,7 +5,7 @@ Projectile : "{EEF8495A9A6787A6}Prefabs/Weapons/Core/Ammo_MortarShell_Base.et" {
    PROJECTILE_EFFECTS {
     ExplosionEffect "{66448E9CBD7626AB}" {
      EffectPrefab "{40AEADBD4906CF77}Prefabs/Weapons/Warheads/SKV_Warhead_Shell_60mm_HE_M49A2.et"
-     ParticleEffect "{318510C6FB1633D9}Particles/Weapon/Explosion_Mortar_Base.ptc"
+     ParticleEffect "{420DA487901E6A7A}Particles/Weapons/SKV_Explosion_Mortar_60mm.ptc"
      SoundEvent "SOUND_EXPLOSION"
     }
     SCR_ExplosionAmmoEffect "{BFDE6AF86790F03F}" {

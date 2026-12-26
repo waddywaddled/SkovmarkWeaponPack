@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{D29F0C601B5C4FB3}Sounds/Weapons/Ammo/SKV_Energa/Samples/SKV_Energa_Explosion_Close_04.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

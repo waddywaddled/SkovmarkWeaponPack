@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{417125400B7A5BD3}Sounds/Weapons/Ammo/SKV_Energa/Samples/SKV_Energa_Explosion_Far_05.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

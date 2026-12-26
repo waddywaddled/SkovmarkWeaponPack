@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{5A1EFCC61509B7E5}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/p_skv_madsensaetter_insp_erc_left_loop.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_MadsenSaetter.blend"
+   SourceProfile "501_IK"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

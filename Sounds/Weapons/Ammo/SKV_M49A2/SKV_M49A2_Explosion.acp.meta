@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{23C580A2117409FE}Sounds/Weapons/Ammo/SKV_M49A2/SKV_M49A2_Explosion.acp"
+ Configurations {
+  AudioProjectResourceClass PC {
+  }
+  AudioProjectResourceClass XBOX_ONE : PC {
+  }
+  AudioProjectResourceClass XBOX_SERIES : PC {
+  }
+  AudioProjectResourceClass PS4 : PC {
+  }
+  AudioProjectResourceClass PS5 : PC {
+  }
+  AudioProjectResourceClass HEADLESS : PC {
+  }
+ }
+}

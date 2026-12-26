@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{3F12639A73D2208A}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/p_skv_madsensaetter_pne_rack_bolt.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_MadsenSaetter.blend"
+   SourceProfile "501_IK"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

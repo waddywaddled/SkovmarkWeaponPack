@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{CFBD1657B8D23777}Sounds/Weapons/MachineGuns/SKV_MadsenSaetter/Samples/SKV_MadsenSaetter_M60Close_03.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

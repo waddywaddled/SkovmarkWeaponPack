@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{62B98C21B3E3F791}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/workspaces/SKV_MadsenSaetter_Box.agr"
+ Configurations {
+  AnimGraphResourceClass PC {
+  }
+  AnimGraphResourceClass XBOX_ONE : PC {
+  }
+  AnimGraphResourceClass XBOX_SERIES : PC {
+  }
+  AnimGraphResourceClass PS4 : PC {
+  }
+  AnimGraphResourceClass PS5 : PC {
+  }
+  AnimGraphResourceClass HEADLESS : PC {
+  }
+ }
+}

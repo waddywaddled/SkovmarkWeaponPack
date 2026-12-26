@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{0ECFA8F9D0DA7A79}Sounds/Weapons/Rifles/SKV_LAR/Samples/SKV_LAR_DMRFar_02.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

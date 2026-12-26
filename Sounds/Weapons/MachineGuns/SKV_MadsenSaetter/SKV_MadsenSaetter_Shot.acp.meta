@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{30DA3113188F4250}Sounds/Weapons/MachineGuns/SKV_MadsenSaetter/SKV_MadsenSaetter_Shot.acp"
+ Configurations {
+  AudioProjectResourceClass PC {
+  }
+  AudioProjectResourceClass XBOX_ONE : PC {
+  }
+  AudioProjectResourceClass XBOX_SERIES : PC {
+  }
+  AudioProjectResourceClass PS4 : PC {
+  }
+  AudioProjectResourceClass PS5 : PC {
+  }
+  AudioProjectResourceClass HEADLESS : PC {
+  }
+ }
+}

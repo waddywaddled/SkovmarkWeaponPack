@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{85EEFEE896DD8DF8}Sounds/Weapons/Rifles/SKV_LAR/Samples/SKV_LAR_FP_02.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

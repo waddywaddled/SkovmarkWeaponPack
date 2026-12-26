@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{F70CDC8158C040B9}Sounds/Weapons/SMGs/SKV_CarlGustavM45/Samples/SKV_CarlGustavM45_FP_02.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

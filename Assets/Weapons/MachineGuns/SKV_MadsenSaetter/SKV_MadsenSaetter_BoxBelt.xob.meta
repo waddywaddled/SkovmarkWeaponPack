@@ -1,0 +1,83 @@
+MetaFileClass {
+ Name "{F48CD4230DB53AF3}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/SKV_MadsenSaetter_BoxBelt.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MergeMeshes 0
+   ExportSkinning 1
+   ExportSceneHierarchy 1
+   MaterialAssigns {
+    MaterialAssignClass "{BA07CF29A5905D97}" {
+     SourceMaterial "SKV_MadsenSaetter_Box"
+     AssignedMaterial "{482C4DA2C065C37A}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Data/SKV_MadsenSaetter_Box.emat"
+    }
+   }
+   MeshParams {
+    MeshParam Box {
+    }
+    MeshParam bullet_low_01 {
+    }
+    MeshParam bullet_low_02 {
+    }
+    MeshParam bullet_low_03 {
+    }
+    MeshParam bullet_low_04 {
+    }
+    MeshParam bullet_low_05 {
+    }
+    MeshParam bullet_low_06 {
+    }
+    MeshParam bullet_low_07 {
+    }
+    MeshParam bullet_low_08 {
+    }
+    MeshParam bullet_low_09 {
+    }
+    MeshParam bullet_low_10 {
+    }
+    MeshParam bullet_low_11 {
+    }
+    MeshParam bullet_low_12 {
+    }
+    MeshParam bullet_low_13 {
+    }
+    MeshParam bullet_low_14 {
+    }
+   }
+   GeometryParams {
+    GeometryParam UCX_MagazineBelt {
+     LayerPreset "ItemFireView"
+     SurfaceProperties {
+      "{3B2D2687F56BB4EF}Common/Materials/Game/WeaponParts/weapon_metal.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{7916D3DBF1E147FD}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.18 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{7A6DAFD442BC8755}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{381A79EB643464A3}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{E59B510BFC76948A}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{F698C30791A77454}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{823AD208D5825FB8}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

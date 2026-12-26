@@ -1,0 +1,91 @@
+AnimSrcGraph {
+ AnimSetTemplate "{3E19E915D2DF7300}Assets/Weapons/MachineGuns/workspaces/M60.ast"
+ ControlTemplate AnimSrcGCT "{5222E49EB074668E}" {
+  Variables {
+   AnimSrcGCTVarBool TriggerPulled {
+   }
+   AnimSrcGCTVarInt Stance {
+    MaxValue 2
+   }
+   AnimSrcGCTVarBool Firing {
+   }
+   AnimSrcGCTVarBool LastBullet {
+   }
+   AnimSrcGCTVarBool Empty {
+   }
+   AnimSrcGCTVarBool Cocked {
+   }
+   AnimSrcGCTVarFloat AimY {
+    MinValue -90
+    MaxValue 90
+   }
+   AnimSrcGCTVarFloat SightElevation {
+    DefaultValue 0.1
+    MinValue 0
+    MaxValue 1
+   }
+   AnimSrcGCTVarBool Bipod {
+   }
+   AnimSrcGCTVarBool Low {
+   }
+   AnimSrcGCTVarInt State {
+    MinValue -1
+    MaxValue 1
+   }
+   AnimSrcGCTVarInt WeaponInspectionState {
+    MinValue -2
+    MaxValue 2
+   }
+   AnimSrcGCTVarBool WeaponDeployed {
+   }
+   AnimSrcGCTVarFloat ADSAdjust {
+    DefaultValue 1
+    MaxValue 1
+   }
+  }
+  Commands {
+   AnimSrcGCTCmd CMD_Weapon_Action_Interrupt {
+   }
+   AnimSrcGCTCmd CMD_Weapon_Reload {
+   }
+   AnimSrcGCTCmd CMD_Weapon_Change_Hide {
+   }
+  }
+  IkChains {
+   AnimSrcGCTIkChain RightArmProp {
+    Joints {
+     "rightarm"
+     "rightarmtwist"
+     "rightforearm"
+     "rightforearmtwist"
+     "righthand"
+     "righthandprop"
+    }
+    MiddleJoint "rightforearm"
+    ChainAxis "-y"
+   }
+   AnimSrcGCTIkChain LeftArm {
+    Joints {
+     "leftarm"
+     "leftarmtwist"
+     "leftforearm"
+     "leftforearmtwist"
+     "lefthand"
+    }
+    MiddleJoint "leftforearm"
+    ChainAxis "+y"
+   }
+  }
+  GlobalTags {
+   "WEAPON"
+   "MACHINEGUN"
+   "M60"
+  }
+ }
+ Debug AnimSrcGD "{5222E49EB0746630}" {
+ }
+ GraphFilesResourceNames {
+  "{897119B968775485}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/workspaces/SKV_MadsenSaetter.agf"
+ }
+ DefaultRunNode "MasterControl"
+}

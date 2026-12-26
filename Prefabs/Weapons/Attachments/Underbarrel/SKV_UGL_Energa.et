@@ -3,7 +3,7 @@ GameEntity : "{8A820ADCE8D05357}Prefabs/Weapons/Core/UGL_Base.et" {
  components {
   WeaponSoundComponent "{58CED9DB89892C05}" {
    Filenames + {
-    "{1A619AD876DD71BE}Sounds/Weapons/Attachments/Underbarrel/M203/Weapons_Attch_Underbarrel_M203_Shot.acp" "{6DECA775666513C9}Sounds/Weapons/Attachments/Underbarrel/M203/Weapons_Attch_Underbarrel_M203_Handling.acp"
+    "{D03AB224B37405C5}Sounds/Weapons/Attachments/Underbarrel/SKV_Energa/SKV_Energa_Shot.acp" "{6DECA775666513C9}Sounds/Weapons/Attachments/Underbarrel/M203/Weapons_Attch_Underbarrel_M203_Handling.acp"
    }
   }
   InventoryItemComponent "{52627A1F45CD4EB6}" {
@@ -138,7 +138,7 @@ GameEntity : "{8A820ADCE8D05357}Prefabs/Weapons/Core/UGL_Base.et" {
     ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
      Weight 0.15
      SizeSetupStrategy Manual
-     ItemDimensions 15 15 15
+     ItemDimensions 10 10 10
      ItemVolume 200
      ActivePhysicalSimulation None
     }

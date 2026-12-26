@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{C6A2A55B99C70FFD}Sounds/Weapons/MachineGuns/SKV_KgM21/Samples/SKV_KgM21_Far_04.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

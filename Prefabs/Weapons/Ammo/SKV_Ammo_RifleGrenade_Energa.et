@@ -4,7 +4,7 @@ Projectile : "{D40A105437369C1D}Prefabs/Weapons/Core/Ammo_GrenadeLauncher_Base.e
   CollisionTriggerComponent "{2BBE2418FBB7837C}" {
    PROJECTILE_EFFECTS {
     ExplosionEffect "{77C1870537112E43}" {
-     EffectPrefab "{250CCD685336BC19}Prefabs/Weapons/Warheads/Warhead_HEAT_M72A3.et"
+     EffectPrefab "{3C5E0D7A92B6F148}Prefabs/Weapons/Warheads/SKV_Warhead_HEAT_Energa.et"
      ParticleEffect "{D3F38F8AA37B77E8}Particles/Weapon/Explosion_M72LAW.ptc"
      SoundEvent "SOUND_EXPLOSION"
     }

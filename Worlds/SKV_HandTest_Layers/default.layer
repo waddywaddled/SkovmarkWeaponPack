@@ -29,19 +29,19 @@ GenericEntity : "{3E413771E1834D2F}Prefabs/Weapons/Rifles/M16/Rifle_M16A2.et" {
 }
 $grp Projectile : "{4C5FF80CF2BBFA2E}Prefabs/Weapons/Ammo/SKV_Ammo_Shell_60mm_HE_M49A2.et" {
  {
-  coords 1265.30 37.985 2826.6
+  coords 1265.3 37.985 2826.6
  }
  {
   coords 1265.45 37.985 2826.6
  }
  {
-  coords 1265.60 37.985 2826.6
+  coords 1265.6 37.985 2826.6
  }
  {
   coords 1265.75 37.985 2826.6
  }
  {
-  coords 1265.90 37.985 2826.6
+  coords 1265.9 37.985 2826.6
  }
  {
   coords 1266.05 37.985 2826.6
@@ -66,6 +66,14 @@ GenericEntity : "{60CB5DA2D6B53E09}Prefabs/Weapons/Handguns/SKV_Handgun_PPK.et" 
 }
 SCR_DestructibleEntity : "{60E5729BEA18F875}Prefabs/Structures/Walls/Concrete/ConcreteWall_01/ConcreteWall_01_3m.et" {
  coords 1279 38.076 2830
+}
+$grp GenericEntity : "{72E64806FBFD59CF}Prefabs/Weapons/Magazines/SKV_Box_762x51_MadsenSaetter_100rnd.et" {
+ {
+  coords 1268.148 37.961 2827.485
+ }
+ {
+  coords 1268.72 37.96 2827.445
+ }
 }
 GenericEntity : "{8CD95B6B2A6F9A3F}Prefabs/Weapons/MachineGuns/SKV_MG_MadsenSaetter.et" {
  coords 1268.47 37.967 2827.858

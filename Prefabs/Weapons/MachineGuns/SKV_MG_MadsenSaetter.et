@@ -1,6 +1,11 @@
 GenericEntity : "{6E42C85D9FC0CA5D}Prefabs/Weapons/MachineGuns/M60/MG_M60_base.et" {
  ID "EFD3FAB00DF3A146"
  components {
+  WeaponSoundComponent "{5A8685198A9AEEDD}" {
+   Filenames {
+    "{30DA3113188F4250}Sounds/Weapons/MachineGuns/SKV_MadsenSaetter/SKV_MadsenSaetter_Shot.acp" "{9654992A68125DDF}Sounds/Weapons/Machineguns/M60/Weapons_Machineguns_M60_Handling.acp" "{E08211071D0175E2}Sounds/Weapons/_SharedData/PickUp/Weapons_PickUp_LMG.acp" "{214445E9606EFCD0}Sounds/Weapons/_SharedData/Melee/Weapons_Melee_LMG.acp" "{D8F675F3468362E2}Sounds/Weapons/_SharedData/Weapons_Sights_Actions.acp" "{5DB34B1BB17CA63B}Sounds/Weapons/_SharedData/Drop/Weapons_Drop_LMG.acp" "{10C1421961C34D26}Sounds/Weapons/_SharedData/Weapons_Deployment.acp" "{BDFC85F7540620BA}Sounds/Weapons/_SharedData/Drop/Weapons_Drop_Physical_LMG.acp"
+   }
+  }
   MeshObject "{CFBAA4B701F95D69}" {
    Object "{A43D7C4BAB24CB94}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/SKV_MadsenSaetter.xob"
   }
@@ -12,6 +17,10 @@ GenericEntity : "{6E42C85D9FC0CA5D}Prefabs/Weapons/MachineGuns/M60/MG_M60_base.e
     }
     ItemPhysAttributes ItemPhysicalAttributes "{5534C3B6F2351DF8}" {
      Weight 10.1
+    }
+    ItemAnimationAttributes ItemAnimationAttributes "{5284960E60421307}" {
+     AnimationIKPose "{52448FB720DD966E}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/p_skv_madsensaetter_ik.anm"
+     AnimIKPoseProneOverride "{B8D7F63955E44AF8}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/p_skv_madsensaetter_pne_ik.anm"
     }
     CustomAttributes {
      AimingModifierAttributes "{566C7D15A071B88E}" {
@@ -106,6 +115,10 @@ GenericEntity : "{6E42C85D9FC0CA5D}Prefabs/Weapons/MachineGuns/M60/MG_M60_base.e
      }
      MagazineWell MagazineWellSKV_MadsenSaetter "{5534C3B6F2351D28}" {
      }
+     "LEFT HAND TARGET" DeploymentPointInfo lht {
+      Offset -0.1159 -0.0386 -0.4175
+      Angles 139.20 28.63 -169.60
+     }
      BUTSTOCK_TRANSFORMATION DeploymentPointInfo bt {
       Offset 0 0.044 -0.318
      }
@@ -116,7 +129,12 @@ GenericEntity : "{6E42C85D9FC0CA5D}Prefabs/Weapons/MachineGuns/M60/MG_M60_base.e
      MagazineTemplate "{72E64806FBFD59CF}Prefabs/Weapons/Magazines/SKV_Box_762x51_MadsenSaetter_100rnd.et"
     }
     WeaponAnimationComponent "{60B4EA76EB15F6E0}" {
+     AnimGraph "{60BBCB63B42190CF}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/workspaces/SKV_MadsenSaetter.agr"
      AnimInstance "{DB9B7FC913AE9BA6}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/workspaces/SKV_MadsenSaetter_weapon.asi"
+     AnimInjection AnimationAttachmentInfo "{5534C3B6F2351DE9}" {
+      AnimGraph "{60BBCB63B42190CF}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/workspaces/SKV_MadsenSaetter.agr"
+      AnimInstance "{C60D30D886206ED7}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/workspaces/SKV_MadsenSaetter_player.asi"
+     }
     }
    }
    UIInfo WeaponUIInfo "{CC3BA6A2C42F09F4}" {

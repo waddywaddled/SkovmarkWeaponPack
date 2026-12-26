@@ -1,0 +1,10 @@
+GenericEntity : "{250CCD685336BC19}Prefabs/Weapons/Warheads/Warhead_HEAT_M72A3.et" {
+ ID "9D9BE68EA2672F76"
+ components {
+  SoundComponent "{D092A75ECEFAE456}" {
+   Filenames {
+    "{17B0BFB474E72DB4}Sounds/Weapons/Ammo/SKV_Energa/SKV_Energa_Explosion.acp"
+   }
+  }
+ }
+}

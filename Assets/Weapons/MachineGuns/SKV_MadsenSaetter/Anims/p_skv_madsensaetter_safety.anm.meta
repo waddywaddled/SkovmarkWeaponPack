@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{ED8FFCFF0CDCCF6E}Assets/Weapons/MachineGuns/SKV_MadsenSaetter/Anims/p_skv_madsensaetter_safety.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "SKV_MadsenSaetter.blend"
+   SourceProfile "501_IK"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

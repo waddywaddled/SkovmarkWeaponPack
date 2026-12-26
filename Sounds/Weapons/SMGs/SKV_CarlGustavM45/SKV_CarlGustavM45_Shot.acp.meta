@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{CE028ECEC0DDF690}Sounds/Weapons/SMGs/SKV_CarlGustavM45/SKV_CarlGustavM45_Shot.acp"
+ Configurations {
+  AudioProjectResourceClass PC {
+  }
+  AudioProjectResourceClass XBOX_ONE : PC {
+  }
+  AudioProjectResourceClass XBOX_SERIES : PC {
+  }
+  AudioProjectResourceClass PS4 : PC {
+  }
+  AudioProjectResourceClass PS5 : PC {
+  }
+  AudioProjectResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{7C3F46D082789C32}Sounds/Weapons/MachineGuns/SKV_KgM21/Samples/SKV_KgM21_M60Close_05.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}

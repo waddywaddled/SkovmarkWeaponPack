@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{D03AB224B37405C5}Sounds/Weapons/Attachments/Underbarrel/SKV_Energa/SKV_Energa_Shot.acp"
+ Configurations {
+  AudioProjectResourceClass PC {
+  }
+  AudioProjectResourceClass XBOX_ONE : PC {
+  }
+  AudioProjectResourceClass XBOX_SERIES : PC {
+  }
+  AudioProjectResourceClass PS4 : PC {
+  }
+  AudioProjectResourceClass PS5 : PC {
+  }
+  AudioProjectResourceClass HEADLESS : PC {
+  }
+ }
+}

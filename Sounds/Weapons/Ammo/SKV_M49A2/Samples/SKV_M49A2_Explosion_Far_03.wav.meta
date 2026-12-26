@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{2956917CAA885611}Sounds/Weapons/Ammo/SKV_M49A2/Samples/SKV_M49A2_Explosion_Far_03.wav"
+ Configurations {
+  WAVResourceClass PC {
+  }
+  WAVResourceClass XBOX_ONE : PC {
+  }
+  WAVResourceClass XBOX_SERIES : PC {
+  }
+  WAVResourceClass PS4 : PC {
+  }
+  WAVResourceClass PS5 : PC {
+  }
+  WAVResourceClass HEADLESS : PC {
+  }
+ }
+}
