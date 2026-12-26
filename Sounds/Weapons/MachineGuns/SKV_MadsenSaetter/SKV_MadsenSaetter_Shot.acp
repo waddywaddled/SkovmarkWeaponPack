@@ -2411,14 +2411,14 @@ AudioClass {
    "Disable streaming" 1
    Samples {
     AudioBankSampleClass Sample {
-     Filename "{8817937481CB28D0}Sounds/Weapons/MachineGuns/SKV_MadsenSaetter/Samples/SKV_MadsenSaetter_Mechanics_01.wav"
+     Filename "{6DA04B8B8C0A174F}Sounds/Weapons/Machineguns/M60/Samples/M60_Mechanics_01.wav"
     }
     AudioBankSampleClass Sample {
-     Filename "{9C96DE7BD1AA5060}Sounds/Weapons/MachineGuns/SKV_MadsenSaetter/Samples/SKV_MadsenSaetter_Mechanics_02.wav"
+     Filename "{F4BEF21291ED26DF}Sounds/Weapons/Machineguns/M60/Samples/M60_Mechanics_02.wav"
      Index 1
     }
     AudioBankSampleClass Sample {
-     Filename "{0D1EBAFE07863A91}Sounds/Weapons/MachineGuns/SKV_MadsenSaetter/Samples/SKV_MadsenSaetter_Mechanics_03.wav"
+     Filename "{83B49A9A654FC9AF}Sounds/Weapons/Machineguns/M60/Samples/M60_Mechanics_03.wav"
      Index 2
     }
    }

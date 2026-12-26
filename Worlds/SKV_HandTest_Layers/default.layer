@@ -1,5 +1,10 @@
-GenericEntity : "{0040BDB06F3ED0AE}Prefabs/Weapons/Rifles/SKV_Rifle_LAR_Late.et" {
- coords 1270.469 37.968 2827.956
+$grp GenericEntity : "{0040BDB06F3ED0AE}Prefabs/Weapons/Rifles/SKV_Rifle_LAR_Late.et" {
+ {
+  coords 1270.469 37.968 2827.956
+ }
+ {
+  coords 1256.089 37.6 2933.137
+ }
 }
 GenericEntity : "{21D83950DF36F250}Prefabs/Props/Military/Sandbags/Sandbag_01_long_burlap.et" {
  coords 1270 38.076 2830
@@ -10,11 +15,21 @@ GenericEntity : "{249D0F45CCDA7699}Prefabs/Weapons/Rifles/SKV_Rifle_LAR_LateF.et
 Vehicle BRDM1 : "{254289B9C09904AB}Prefabs/Vehicles/Wheeled/BRDM2/BRDM2.et" {
  coords 1259.457 37.726 2837.031
 }
-GenericEntity : "{31BAE03DDC9F1F88}Prefabs/Weapons/SMGs/SKV_SMG_CarlGustavM45.et" {
- coords 1272 38.1 2827.5
+$grp GenericEntity : "{31BAE03DDC9F1F88}Prefabs/Weapons/SMGs/SKV_SMG_CarlGustavM45.et" {
+ {
+  coords 1272 38.1 2827.5
+ }
+ {
+  coords 1255.419 37.6 2931.955
+ }
 }
-GenericEntity : "{33D31C7B4B0568CE}Prefabs/Weapons/MachineGuns/SKV_MG_KgM21.et" {
- coords 1269.879 37.966 2827.825
+$grp GenericEntity : "{33D31C7B4B0568CE}Prefabs/Weapons/MachineGuns/SKV_MG_KgM21.et" {
+ {
+  coords 1269.879 37.966 2827.825
+ }
+ {
+  coords 1253.398 37.6 2931.885
+ }
 }
 $grp GenericEntity : "{346C2F16577EB914}Prefabs/Weapons/Magazines/SKV_Magazine_9x18_PPK_7rnd.et" {
  {
@@ -60,9 +75,20 @@ $grp GenericEntity : "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_7
  {
   coords 1270.2 38.1 2827
  }
+ {
+  coords 1253.029 37.6 2931.219
+ }
+ {
+  coords 1253.475 37.6 2930.953
+ }
 }
-GenericEntity : "{60CB5DA2D6B53E09}Prefabs/Weapons/Handguns/SKV_Handgun_PPK.et" {
- coords 1275 38.1 2827.5
+$grp GenericEntity : "{60CB5DA2D6B53E09}Prefabs/Weapons/Handguns/SKV_Handgun_PPK.et" {
+ {
+  coords 1275 38.1 2827.5
+ }
+ {
+  coords 1253.002 37.6 2932.906
+ }
 }
 SCR_DestructibleEntity : "{60E5729BEA18F875}Prefabs/Structures/Walls/Concrete/ConcreteWall_01/ConcreteWall_01_3m.et" {
  coords 1279 38.076 2830
@@ -74,9 +100,17 @@ $grp GenericEntity : "{72E64806FBFD59CF}Prefabs/Weapons/Magazines/SKV_Box_762x51
  {
   coords 1268.72 37.96 2827.445
  }
+ {
+  coords 1253.92 37.6 2932.032
+ }
 }
-GenericEntity : "{8CD95B6B2A6F9A3F}Prefabs/Weapons/MachineGuns/SKV_MG_MadsenSaetter.et" {
- coords 1268.47 37.967 2827.858
+$grp GenericEntity : "{8CD95B6B2A6F9A3F}Prefabs/Weapons/MachineGuns/SKV_MG_MadsenSaetter.et" {
+ {
+  coords 1268.47 37.967 2827.858
+ }
+ {
+  coords 1254.353 37.6 2931.796
+ }
 }
 GenericEntity : "{BE16EE8FAA315FE2}Prefabs/Props/Military/Sandbags/Sandbag_01_long_high_burlap.et" {
  coords 1274 38.076 2830
@@ -89,8 +123,13 @@ $grp GenericEntity : "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9
   coords 1272.2 38.1 2827
  }
 }
-GameEntity : "{D16F138A239FF705}Prefabs/Weapons/Attachments/Underbarrel/SKV_UGL_Energa.et" {
- coords 1269.327 37.948 2826.699
+$grp GameEntity : "{D16F138A239FF705}Prefabs/Weapons/Attachments/Underbarrel/SKV_UGL_Energa.et" {
+ {
+  coords 1269.327 37.948 2826.699
+ }
+ {
+  coords 1254.552 37.6 2933.013
+ }
 }
 $grp Projectile : "{E312E74B71327836}Prefabs/Weapons/Ammo/SKV_Ammo_RifleGrenade_Energa.et" {
  {
@@ -101,6 +140,15 @@ $grp Projectile : "{E312E74B71327836}Prefabs/Weapons/Ammo/SKV_Ammo_RifleGrenade_
  }
  {
   coords 1267.959 37.943 2826.338
+ }
+ {
+  coords 1253.971 37.6 2933.003
+ }
+ {
+  coords 1254.446 37.6 2933.29
+ }
+ {
+  coords 1254.919 37.6 2933.456
  }
 }
 Turret : "{E7EB6A58E9D9AE7B}Prefabs/Weapons/Mortars/SKV_M2/SKV_Mortar_M2.et" {
